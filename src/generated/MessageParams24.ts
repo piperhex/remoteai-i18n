@@ -184,6 +184,8 @@ export interface MessageParams24 {
   "client.remoteDesktop.display": Record<string, never>;
   "client.remoteDesktop.displaySettings": Record<string, never>;
   "client.remoteDesktop.displaySettingsOptions": Record<string, never>;
+  "client.remoteDesktop.displayWindowOpen": Record<string, never>;
+  "client.remoteDesktop.displayWindowUnavailable": Record<string, never>;
   "client.remoteDesktop.dragging": Record<string, never>;
   "client.remoteDesktop.dragTheHorizontalGripToMoveTheMousePanel": Record<string, never>;
   "client.remoteDesktop.editSignInDetails": Record<string, never>;
@@ -198,6 +200,4 @@ export interface MessageParams24 {
   "client.remoteDesktop.enterText": Record<string, never>;
   "client.remoteDesktop.enterYourWindowsAccountAndPassword": Record<string, never>;
   "client.remoteDesktop.ethernet": Record<string, never>;
-  "client.remoteDesktop.exitFullscreen": Record<string, never>;
-  "client.remoteDesktop.expandMouseControls": Record<string, never>;
 }
