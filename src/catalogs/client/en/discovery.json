@@ -1,4 +1,5 @@
 {
+  "client.discovery.publishCoze": "Open Coze in Discover and publish the content you want to use.",
   "client.discovery.title": "Discover",
   "client.discovery.twoFactor": "2FA",
   "client.discovery.back": "Back to Discover",

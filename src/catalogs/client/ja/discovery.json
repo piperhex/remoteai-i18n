@@ -1,4 +1,5 @@
 {
+  "client.discovery.publishCoze": "「見つける」から Coze を開き、使用するコンテンツを公開してください。",
   "client.discovery.title": "見つける",
   "client.discovery.twoFactor": "2FA",
   "client.discovery.back": "見つけるに戻る",

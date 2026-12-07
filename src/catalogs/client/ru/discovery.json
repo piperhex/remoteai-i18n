@@ -1,4 +1,5 @@
 {
+  "client.discovery.publishCoze": "Откройте Coze в разделе «Обзор» и опубликуйте нужное содержимое.",
   "client.discovery.title": "Обзор",
   "client.discovery.twoFactor": "2FA",
   "client.discovery.back": "Назад к обзору",

@@ -1,4 +1,9 @@
 {
+  "discovery.sidebarTools": "Ярлыки боковой панели",
+  "discovery.add": "Добавить на боковую панель",
+  "discovery.remove": "Убрать с боковой панели",
+  "discovery.pinned": "На боковой панели",
+  "discovery.sidebarHint": "Нажмите на карточку правой кнопкой мыши или удерживайте её, чтобы добавить или убрать ярлык на боковой панели.",
   "dreamSkin.toast.resumed": "Оформление возобновлено",
   "dreamSkin.toast.reapplied": "Оформление применено повторно",
   "dreamSkin.toast.appearanceChanged": "Тема интерфейса изменена",

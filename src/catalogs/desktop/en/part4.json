@@ -1,4 +1,9 @@
 {
+  "discovery.sidebarTools": "Sidebar shortcuts",
+  "discovery.add": "Add to sidebar",
+  "discovery.remove": "Remove from sidebar",
+  "discovery.pinned": "Shown in sidebar",
+  "discovery.sidebarHint": "Right-click or press and hold a card to add or remove its sidebar shortcut.",
   "accounts.officialTab": "Official accounts",
   "nav.providers": "Providers",
   "nav.codexGui": "Agent Hub",

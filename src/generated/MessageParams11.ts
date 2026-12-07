@@ -79,6 +79,7 @@ export interface MessageParams11 {
   "client.dictation.voiceTranscriptionIsCurrentlyUnavailableForThisAccount": Record<string, never>;
   "client.dictation.yourSessionExpiredSignInAgainAndRetry": Record<string, never>;
   "client.discovery.back": Record<string, never>;
+  "client.discovery.publishCoze": Record<string, never>;
   "client.discovery.ssh": Record<string, never>;
   "client.discovery.sshComputerHint": Record<string, never>;
   "client.discovery.sshViaComputer": { "name": string | number };
@@ -199,5 +200,4 @@ export interface MessageParams11 {
   "client.downloads.source": Record<string, never>;
   "client.downloads.tasks": { "count": string | number };
   "client.downloads.theConnectionWasInterruptedReconnectToResume": Record<string, never>;
-  "client.downloads.theDownloadConnectionHasChangedResumeTheDownload": Record<string, never>;
 }
