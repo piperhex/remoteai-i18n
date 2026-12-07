@@ -177,6 +177,7 @@ export interface MessageParams36 {
   "market.bookmarkSyncing": Record<string, never>;
   "market.browserActiveMappingsHint": Record<string, never>;
   "market.browserAddress": Record<string, never>;
+  "market.browserAgentChrome": Record<string, never>;
   "market.browserAgentHelp": Record<string, never>;
   "market.browserAgentOffline": Record<string, never>;
   "market.browserAgentProfile": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams36 {
   "market.browserDataConflict": Record<string, never>;
   "market.browserDataCookies": Record<string, never>;
   "market.browserDataCookiesHint": Record<string, never>;
-  "market.browserDataCount": { "count": string | number };
 }

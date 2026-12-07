@@ -1,7 +1,8 @@
 {
   "market.browserAgentProfile": "Global browser profile",
   "market.browserAgentSystem": "WebView default",
-  "market.browserAgentOffline": "Could not refresh profiles. Saved profiles are still available.",
+  "market.browserAgentChrome": "Chrome (recommended)",
+  "market.browserAgentOffline": "Could not refresh profiles. Check your connection and try again.",
   "market.browserAgentHelp": "All built-in browser tabs on this device use this profile.",
   "market.browserAnnotateAndReference": "Annotate and add to chat",
   "market.browserDesktopSite": "Desktop site",
