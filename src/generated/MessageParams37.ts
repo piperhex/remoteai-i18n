@@ -32,11 +32,14 @@ export interface MessageParams37 {
   "market.browserHomeMappings": Record<string, never>;
   "market.browserHomeMappingsHint": Record<string, never>;
   "market.browserHomeMappingsWebHint": Record<string, never>;
+  "market.browserIncognito": Record<string, never>;
+  "market.browserIncognitoUnavailable": Record<string, never>;
   "market.browserInvalidUrl": Record<string, never>;
   "market.browserLimit": Record<string, never>;
   "market.browserManageTabs": { "count": string | number };
   "market.browserMoreTabs": Record<string, never>;
   "market.browserNavigation": Record<string, never>;
+  "market.browserNewIncognitoTab": Record<string, never>;
   "market.browserNewTab": Record<string, never>;
   "market.browserNoActiveMappings": Record<string, never>;
   "market.browserNoMatchingTabs": Record<string, never>;
@@ -197,7 +200,4 @@ export interface MessageParams37 {
   "market.inspectorResizeViewport": Record<string, never>;
   "market.inspectorResponsive": Record<string, never>;
   "market.inspectorRight": Record<string, never>;
-  "market.inspectorRotate": Record<string, never>;
-  "market.inspectorTablets": Record<string, never>;
-  "market.inspectorTitle": Record<string, never>;
 }
