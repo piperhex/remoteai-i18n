@@ -1,8 +1,8 @@
 {
-  "market.browserAgentProfile": "User-Agent プロファイル",
-  "market.browserAgentSystem": "システムとエミュレート端末に合わせる",
+  "market.browserAgentProfile": "共通ブラウザープロファイル",
+  "market.browserAgentSystem": "WebView の既定値",
   "market.browserAgentOffline": "更新できませんでした。保存済みのプロファイルは使用できます。",
-  "market.browserAgentHelp": "このコンピューターの内蔵ブラウザーに適用します。端末モードではモバイル UA を使用します。",
+  "market.browserAgentHelp": "この端末の内蔵ブラウザーのすべてのタブに適用されます。",
   "market.browserAnnotateAndReference": "注釈を付けてチャットに追加",
   "market.browserDesktopSite": "PC版サイト",
   "market.browserSearchEngine": "既定の検索エンジン",

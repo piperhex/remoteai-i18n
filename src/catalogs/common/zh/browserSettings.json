@@ -1,8 +1,8 @@
 {
-  "market.browserAgentProfile": "User-Agent 配置",
-  "market.browserAgentSystem": "跟随系统和模拟设备",
+  "market.browserAgentProfile": "全局浏览器配置",
+  "market.browserAgentSystem": "WebView 默认",
   "market.browserAgentOffline": "无法刷新配置，仍可使用已保存的配置。",
-  "market.browserAgentHelp": "应用于这台电脑的内置浏览器。进入设备模拟时使用同组的手机 UA。",
+  "market.browserAgentHelp": "此设备上的所有内置浏览器标签页共用这个配置。",
   "market.browserAnnotateAndReference": "标注并引用",
   "market.browserDesktopSite": "桌面版网站",
   "market.browserSearchEngine": "默认搜索引擎",
