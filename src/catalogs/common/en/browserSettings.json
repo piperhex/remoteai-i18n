@@ -1,4 +1,8 @@
 {
+  "market.browserAgentProfile": "User-Agent profile",
+  "market.browserAgentSystem": "System and simulated devices",
+  "market.browserAgentOffline": "Could not refresh profiles. Saved profiles are still available.",
+  "market.browserAgentHelp": "Applies to the built-in browser on this computer. Device mode uses the mobile UA.",
   "market.browserAnnotateAndReference": "Annotate and add to chat",
   "market.browserDesktopSite": "Desktop site",
   "market.browserSearchEngine": "Default search engine",

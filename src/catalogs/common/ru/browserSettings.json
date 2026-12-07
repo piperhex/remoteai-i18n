@@ -1,4 +1,8 @@
 {
+  "market.browserAgentProfile": "Профиль User-Agent",
+  "market.browserAgentSystem": "Как в системе и эмулируемом устройстве",
+  "market.browserAgentOffline": "Не удалось обновить профили. Сохранённые профили доступны.",
+  "market.browserAgentHelp": "Применяется ко встроенному браузеру этого компьютера. В режиме эмуляции используется мобильный UA.",
   "market.browserAnnotateAndReference": "Добавить в чат с пометками",
   "market.browserDesktopSite": "Версия для компьютера",
   "market.browserSearchEngine": "Поисковая система по умолчанию",

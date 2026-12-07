@@ -4,4 +4,5 @@ import part3 from './en3';
 import { en as browserHome } from './browserHome';
 import { en as browserExtensions } from './browserExtensions';
 import { en as fileSharing } from './fileSharing';
-export default { ...browserExtensions, ...part1, ...part2, ...part3, ...browserHome, ...fileSharing };
+import { en as browserAgents } from './browserAgents';
+export default { ...browserAgents, ...browserExtensions, ...part1, ...part2, ...part3, ...browserHome, ...fileSharing };

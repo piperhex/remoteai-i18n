@@ -4,4 +4,5 @@ import part3 from './zh3';
 import { zh as browserHome } from './browserHome';
 import { zh as browserExtensions } from './browserExtensions';
 import { zh as fileSharing } from './fileSharing';
-export default { ...browserExtensions, ...part1, ...part2, ...part3, ...browserHome, ...fileSharing };
+import { zh as browserAgents } from './browserAgents';
+export default { ...browserAgents, ...browserExtensions, ...part1, ...part2, ...part3, ...browserHome, ...fileSharing };

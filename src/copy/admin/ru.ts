@@ -1,7 +1,8 @@
 import { ru as browserHome } from './browserHome';
 import { ru as browserExtensions } from './browserExtensions';
 import { ru as fileSharing } from './fileSharing';
-export default { ...browserExtensions,
+import { ru as browserAgents } from './browserAgents';
+export default { ...browserAgents, ...browserExtensions,
   ...browserHome,
   ...fileSharing,
   "app.subtitle": "Консоль управления",
