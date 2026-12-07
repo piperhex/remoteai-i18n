@@ -3,7 +3,7 @@
   "discovery.add": "添加到侧栏",
   "discovery.remove": "从侧栏移除",
   "discovery.pinned": "已添加到侧栏",
-  "discovery.sidebarHint": "右键点击或长按卡片，即可添加或移除侧栏快捷入口。",
+  "discovery.sidebarHint": "单击卡片打开功能，右键或长按可管理侧栏快捷入口。",
   "accounts.officialTab": "官方账户",
   "nav.providers": "三方模型及中转",
   "nav.codexGui": "Agent Hub",
