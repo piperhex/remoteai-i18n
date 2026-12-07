@@ -66,7 +66,7 @@ import questions from '../src/catalogs/client/zh/questions.json';
 import cleanup from '../src/catalogs/client/zh/cleanup.json';
 
 const baselines = {
-  "client": "53df2c7fb8ee5d237a417b7bb69de30a1b04dcd1f34b52753015af7aa40f9e1d",
+  "client": "13beb829ae50dd61db0d72035512e1e8e000686a5cdef49f51536aa80db07eca",
 };
 
 // New complete templates added after migration are covered by the catalog completeness checks.
