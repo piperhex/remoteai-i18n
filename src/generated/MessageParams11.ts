@@ -139,6 +139,7 @@ export interface MessageParams11 {
   "client.downloads.deleteSelectedTitle": { "count": string | number };
   "client.downloads.deselectAll": Record<string, never>;
   "client.downloads.download": { "name": string | number };
+  "client.downloads.downloadChatGpt": Record<string, never>;
   "client.downloads.downloadFailed": Record<string, never>;
   "client.downloads.downloadHistoryIsFullRemoveRecordsYouNoLongerNeed": Record<string, never>;
   "client.downloads.downloadIncompleteCheckTheConnectionAndStorageThenRetry": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams11 {
   "client.downloads.retrySettings.title": Record<string, never>;
   "client.downloads.saveAgain": Record<string, never>;
   "client.downloads.savedToDevice": Record<string, never>;
-  "client.downloads.saveIncompleteCheckAvailableSpaceAndPermissionsThenSaveAgain": Record<string, never>;
 }
