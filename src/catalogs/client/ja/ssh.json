@@ -1,4 +1,6 @@
 {
+  "client.ssh.installX11": "X11 をセットアップ",
+  "client.ssh.x11Ready": "X11 の準備完了",
   "client.ssh.openFile": "ファイルを開く",
   "client.ssh.fileContent": "ファイルの内容",
   "client.ssh.saveFile": "ファイルを保存",

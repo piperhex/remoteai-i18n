@@ -1,4 +1,6 @@
 {
+  "client.ssh.installX11": "Set up X11",
+  "client.ssh.x11Ready": "X11 is ready",
   "client.ssh.openFile": "Open file",
   "client.ssh.fileContent": "File content",
   "client.ssh.saveFile": "Save file",

@@ -1,4 +1,6 @@
 {
+  "client.ssh.installX11": "Настроить X11",
+  "client.ssh.x11Ready": "X11 готов",
   "client.ssh.openFile": "Открыть файл",
   "client.ssh.fileContent": "Содержимое файла",
   "client.ssh.saveFile": "Сохранить файл",

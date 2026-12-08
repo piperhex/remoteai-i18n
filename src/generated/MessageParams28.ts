@@ -113,6 +113,7 @@ export interface MessageParams28 {
   "client.ssh.hostKeyChangedTitle": Record<string, never>;
   "client.ssh.hostPlaceholder": Record<string, never>;
   "client.ssh.importKeyFile": Record<string, never>;
+  "client.ssh.installX11": Record<string, never>;
   "client.ssh.invalid": Record<string, never>;
   "client.ssh.invalidName": Record<string, never>;
   "client.ssh.keepBoth": Record<string, never>;
@@ -198,6 +199,5 @@ export interface MessageParams28 {
   "client.ssh.x11Hint": Record<string, never>;
   "client.ssh.x11InvalidDisplay": Record<string, never>;
   "client.ssh.x11Missing": Record<string, never>;
-  "client.ssh.x11Rejected": Record<string, never>;
-  "client.ssh.x11StartFailed": Record<string, never>;
+  "client.ssh.x11Ready": Record<string, never>;
 }
