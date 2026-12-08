@@ -3,7 +3,7 @@
   "discovery.add": "サイドバーに追加",
   "discovery.remove": "サイドバーから削除",
   "discovery.pinned": "サイドバーに表示中",
-  "discovery.sidebarHint": "カードをクリックして開きます。右クリックまたは長押しで、サイドバーのショートカットを追加・削除できます。",
+  "discovery.sidebarHint": "カードをクリックすると機能が開きます。ピンをクリックすると、サイドバーのショートカットを追加・削除できます。",
   "accounts.officialTab": "公式アカウント",
   "nav.providers": "プロバイダー",
   "nav.codexGui": "Agent Hub",
