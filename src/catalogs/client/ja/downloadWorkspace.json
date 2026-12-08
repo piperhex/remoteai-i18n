@@ -1,4 +1,5 @@
 {
+  "client.downloads.downloadChatGpt": "ChatGPT をダウンロード",
   "client.downloads.workspace.search": "ファイル名を検索…",
   "client.downloads.workspace.clearSearch": "検索をクリア",
   "client.downloads.workspace.filter": "ダウンロードを絞り込む",

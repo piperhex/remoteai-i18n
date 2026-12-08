@@ -1,4 +1,5 @@
 {
+  "client.downloads.downloadChatGpt": "下载 ChatGPT",
   "client.downloads.workspace.search": "搜索文件名…",
   "client.downloads.workspace.clearSearch": "清除搜索",
   "client.downloads.workspace.filter": "筛选下载任务",

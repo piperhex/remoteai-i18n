@@ -1,4 +1,5 @@
 {
+  "client.downloads.downloadChatGpt": "Скачать ChatGPT",
   "client.downloads.workspace.search": "Поиск по имени файла…",
   "client.downloads.workspace.clearSearch": "Очистить поиск",
   "client.downloads.workspace.filter": "Фильтр загрузок",

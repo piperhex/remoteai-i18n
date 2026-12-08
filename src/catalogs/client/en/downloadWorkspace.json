@@ -1,4 +1,5 @@
 {
+  "client.downloads.downloadChatGpt": "Download ChatGPT",
   "client.downloads.workspace.search": "Search file names…",
   "client.downloads.workspace.clearSearch": "Clear search",
   "client.downloads.workspace.filter": "Filter downloads",
