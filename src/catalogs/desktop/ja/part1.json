@@ -1,4 +1,10 @@
 {
+  "chatGptUpdate.available": "ChatGPT の更新があります",
+  "chatGptUpdate.download": "更新をダウンロード",
+  "chatGptUpdate.downloaded": "ChatGPT インストーラーのダウンロードが完了しました",
+  "chatGptUpdate.openPrompt": "今すぐインストーラーを開きますか？",
+  "chatGptUpdate.open": "インストーラーを開く",
+  "chatGptUpdate.queueFailed": "ダウンロードを追加できませんでした。もう一度お試しください。",
   "settings.sections.shortcuts.title": "キーボードショートカット",
   "settings.sections.shortcuts.description": "アプリケーションがバックグラウンドで実行されている間も含めて、一般的なアクションに対するグローバルショートカットを設定します。",
   "settings.shortcuts.screenshot": "スクリーンショット",

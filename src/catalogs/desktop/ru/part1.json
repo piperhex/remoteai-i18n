@@ -1,4 +1,10 @@
 {
+  "chatGptUpdate.available": "Доступно обновление ChatGPT",
+  "chatGptUpdate.download": "Скачать обновление",
+  "chatGptUpdate.downloaded": "Установщик ChatGPT загружен",
+  "chatGptUpdate.openPrompt": "Открыть установщик сейчас?",
+  "chatGptUpdate.open": "Открыть установщик",
+  "chatGptUpdate.queueFailed": "Не удалось добавить загрузку. Попробуйте ещё раз.",
   "settings.sections.shortcuts.title": "Горячие клавиши",
   "settings.sections.shortcuts.description": "Настройте глобальные сочетания клавиш для частых действий. Они работают и в фоновом режиме.",
   "settings.shortcuts.screenshot": "Снимок экрана",

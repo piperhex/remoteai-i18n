@@ -91,6 +91,12 @@ export interface MessageParams1 {
   "bubble.refreshingAccounts": Record<string, never>;
   "bubble.refreshingUsage": Record<string, never>;
   "bubble.refreshUsage": Record<string, never>;
+  "chatGptUpdate.available": Record<string, never>;
+  "chatGptUpdate.download": Record<string, never>;
+  "chatGptUpdate.downloaded": Record<string, never>;
+  "chatGptUpdate.open": Record<string, never>;
+  "chatGptUpdate.openPrompt": Record<string, never>;
+  "chatGptUpdate.queueFailed": Record<string, never>;
   "chip.description": Record<string, never>;
   "chip.title": Record<string, never>;
   "claudeCode.launch": Record<string, never>;
@@ -194,10 +200,4 @@ export interface MessageParams1 {
   "client.accountUsage.theComputerDisconnectedPleaseReconnect": Record<string, never>;
   "client.accountUsage.theComputerHasNotConfirmedConsumptionCheckUsageBeforeConsuming": Record<string, never>;
   "client.accountUsage.theComputerHasNotConfirmedTheResultRefreshUsageBefore": Record<string, never>;
-  "client.accountUsage.theComputerIsProcessingAccountUsagePleaseWait": Record<string, never>;
-  "client.accountUsage.theComputerIsProcessingOtherAccountsTryAgainLater": Record<string, never>;
-  "client.accountUsage.theComputerReturnedInvalidUsagePleaseRefreshAgainLater": Record<string, never>;
-  "client.accountUsage.thisAccountIsMissingOnTheComputerSyncAccountsAnd": Record<string, never>;
-  "client.accountUsage.thisAccountIsUnavailableRefreshTheAccountList": Record<string, never>;
-  "client.accountUsage.updateRemoteAiOnYourComputerToManageAccountUsage": Record<string, never>;
 }

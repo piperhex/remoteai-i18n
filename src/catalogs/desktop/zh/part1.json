@@ -1,4 +1,10 @@
 {
+  "chatGptUpdate.available": "有可用的 ChatGPT 更新",
+  "chatGptUpdate.download": "下载更新",
+  "chatGptUpdate.downloaded": "ChatGPT 安装包已下载",
+  "chatGptUpdate.openPrompt": "现在打开安装包吗？",
+  "chatGptUpdate.open": "打开安装包",
+  "chatGptUpdate.queueFailed": "未能添加下载，请重试。",
   "settings.sections.shortcuts.title": "快捷键",
   "settings.sections.shortcuts.description": "设置常用操作的全局快捷键，应用在后台运行时也可使用。",
   "settings.shortcuts.screenshot": "截屏",

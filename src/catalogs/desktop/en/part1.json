@@ -1,4 +1,10 @@
 {
+  "chatGptUpdate.available": "ChatGPT update available",
+  "chatGptUpdate.download": "Download update",
+  "chatGptUpdate.downloaded": "ChatGPT installer downloaded",
+  "chatGptUpdate.openPrompt": "Open the installer now?",
+  "chatGptUpdate.open": "Open installer",
+  "chatGptUpdate.queueFailed": "Could not add the download. Please try again.",
   "settings.sections.shortcuts.title": "Keyboard shortcuts",
   "settings.sections.shortcuts.description": "Set global shortcuts for common actions, including while the app runs in the background.",
   "settings.shortcuts.screenshot": "Screenshot",
