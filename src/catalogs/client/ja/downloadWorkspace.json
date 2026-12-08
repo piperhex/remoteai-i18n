@@ -16,5 +16,10 @@
   "client.downloads.workspace.waitingRetry": "再試行待ち",
   "client.downloads.workspace.retryAttempt": "自動再試行 {count} / {total}",
   "client.downloads.workspace.remainingSeconds": "残り約 {count} 秒",
-  "client.downloads.workspace.remainingMinutes": "残り約 {count} 分"
+  "client.downloads.workspace.remainingMinutes": "残り約 {count} 分",
+  "client.downloads.retrySettings.title": "自動再試行",
+  "client.downloads.retrySettings.attempts": "最大再試行回数",
+  "client.downloads.retrySettings.interval": "再試行間隔（秒）",
+  "client.downloads.retrySettings.hint": "再試行回数はダウンロードごとに数えます。0 回にすると自動再試行を無効にできます。",
+  "client.downloads.retrySettings.saveFailed": "設定を保存できませんでした。もう一度お試しください。"
 }

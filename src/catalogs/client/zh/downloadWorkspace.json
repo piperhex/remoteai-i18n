@@ -16,5 +16,10 @@
   "client.downloads.workspace.waitingRetry": "等待重试",
   "client.downloads.workspace.retryAttempt": "自动重试 {count} / {total}",
   "client.downloads.workspace.remainingSeconds": "约 {count} 秒",
-  "client.downloads.workspace.remainingMinutes": "约 {count} 分钟"
+  "client.downloads.workspace.remainingMinutes": "约 {count} 分钟",
+  "client.downloads.retrySettings.title": "自动重试",
+  "client.downloads.retrySettings.attempts": "最多重试次数",
+  "client.downloads.retrySettings.interval": "重试间隔（秒）",
+  "client.downloads.retrySettings.hint": "每个下载任务单独计数。设为 0 次可关闭自动重试。",
+  "client.downloads.retrySettings.saveFailed": "未能保存设置，请重试。"
 }

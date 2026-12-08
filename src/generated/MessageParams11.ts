@@ -192,12 +192,12 @@ export interface MessageParams11 {
   "client.downloads.removeThisTaskAndItsTemporaryFilesFilesYouHave": Record<string, never>;
   "client.downloads.removeThisWebsiteSCopyAndDownloadRecordFilesSaved": Record<string, never>;
   "client.downloads.resumeDownload": Record<string, never>;
+  "client.downloads.retrySettings.attempts": Record<string, never>;
+  "client.downloads.retrySettings.hint": Record<string, never>;
+  "client.downloads.retrySettings.interval": Record<string, never>;
+  "client.downloads.retrySettings.saveFailed": Record<string, never>;
+  "client.downloads.retrySettings.title": Record<string, never>;
   "client.downloads.saveAgain": Record<string, never>;
   "client.downloads.savedToDevice": Record<string, never>;
   "client.downloads.saveIncompleteCheckAvailableSpaceAndPermissionsThenSaveAgain": Record<string, never>;
-  "client.downloads.saveThisFileToYourDeviceToOpenItWith": Record<string, never>;
-  "client.downloads.saveToDevice": Record<string, never>;
-  "client.downloads.saving": Record<string, never>;
-  "client.downloads.savingHasStartedCheckYourBrowserDownloadsForCompletion": Record<string, never>;
-  "client.downloads.selectAll": Record<string, never>;
 }

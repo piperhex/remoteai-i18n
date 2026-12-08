@@ -16,5 +16,10 @@
   "client.downloads.workspace.waitingRetry": "Waiting to retry",
   "client.downloads.workspace.retryAttempt": "Automatic retry {count} / {total}",
   "client.downloads.workspace.remainingSeconds": "About {count}s left",
-  "client.downloads.workspace.remainingMinutes": "About {count} min left"
+  "client.downloads.workspace.remainingMinutes": "About {count} min left",
+  "client.downloads.retrySettings.title": "Automatic retries",
+  "client.downloads.retrySettings.attempts": "Maximum retries",
+  "client.downloads.retrySettings.interval": "Retry interval (seconds)",
+  "client.downloads.retrySettings.hint": "Retries are counted per download. Set the limit to 0 to turn them off.",
+  "client.downloads.retrySettings.saveFailed": "Couldn’t save your settings. Try again."
 }

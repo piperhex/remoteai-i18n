@@ -16,5 +16,10 @@
   "client.downloads.workspace.waitingRetry": "Ожидание повтора",
   "client.downloads.workspace.retryAttempt": "Автоповтор {count} / {total}",
   "client.downloads.workspace.remainingSeconds": "Осталось около {count} с",
-  "client.downloads.workspace.remainingMinutes": "Осталось около {count} мин"
+  "client.downloads.workspace.remainingMinutes": "Осталось около {count} мин",
+  "client.downloads.retrySettings.title": "Автоповтор",
+  "client.downloads.retrySettings.attempts": "Максимум повторов",
+  "client.downloads.retrySettings.interval": "Интервал между повторами (с)",
+  "client.downloads.retrySettings.hint": "Повторы считаются отдельно для каждой загрузки. Укажите 0, чтобы отключить их.",
+  "client.downloads.retrySettings.saveFailed": "Не удалось сохранить настройки. Попробуйте ещё раз."
 }
