@@ -65,9 +65,12 @@ export interface MessageParams19 {
   "client.mail.awaitingAuthorization": Record<string, never>;
   "client.mail.back": Record<string, never>;
   "client.mail.body": Record<string, never>;
+  "client.mail.bold": Record<string, never>;
+  "client.mail.bulletedList": Record<string, never>;
   "client.mail.cancel": Record<string, never>;
   "client.mail.changed": Record<string, never>;
   "client.mail.chooseProvider": Record<string, never>;
+  "client.mail.clearSearch": Record<string, never>;
   "client.mail.compose": Record<string, never>;
   "client.mail.confirmationCode": Record<string, never>;
   "client.mail.confirmDisconnect": Record<string, never>;
@@ -85,6 +88,7 @@ export interface MessageParams19 {
   "client.mail.failed": Record<string, never>;
   "client.mail.finishConnection": Record<string, never>;
   "client.mail.folders": Record<string, never>;
+  "client.mail.formatting": Record<string, never>;
   "client.mail.fromAccount": Record<string, never>;
   "client.mail.getAuthorizationCode": Record<string, never>;
   "client.mail.gmail": Record<string, never>;
@@ -95,14 +99,18 @@ export interface MessageParams19 {
   "client.mail.imapPort": Record<string, never>;
   "client.mail.inbox": Record<string, never>;
   "client.mail.invalid": Record<string, never>;
+  "client.mail.italic": Record<string, never>;
   "client.mail.limit": Record<string, never>;
   "client.mail.manageGoogleAppPasswords": Record<string, never>;
+  "client.mail.messageCount": { "count": string | number };
   "client.mail.more": Record<string, never>;
   "client.mail.netease126": Record<string, never>;
   "client.mail.netease163": Record<string, never>;
   "client.mail.noProviders": Record<string, never>;
+  "client.mail.noSearchResults": Record<string, never>;
   "client.mail.noSubject": Record<string, never>;
   "client.mail.notFound": Record<string, never>;
+  "client.mail.numberedList": Record<string, never>;
   "client.mail.oauthFailed": Record<string, never>;
   "client.mail.other": Record<string, never>;
   "client.mail.outlook": Record<string, never>;
@@ -111,6 +119,7 @@ export interface MessageParams19 {
   "client.mail.refresh": Record<string, never>;
   "client.mail.reply": Record<string, never>;
   "client.mail.retryInboxes": Record<string, never>;
+  "client.mail.search": Record<string, never>;
   "client.mail.send": Record<string, never>;
   "client.mail.sendFailed": Record<string, never>;
   "client.mail.sent": Record<string, never>;
@@ -124,6 +133,7 @@ export interface MessageParams19 {
   "client.mail.to": Record<string, never>;
   "client.mail.truncated": Record<string, never>;
   "client.mail.unavailable": Record<string, never>;
+  "client.mail.underline": Record<string, never>;
   "client.mail.unread": Record<string, never>;
   "client.mail.useAppPassword": Record<string, never>;
   "client.mappingCertificate.advanced": Record<string, never>;
@@ -190,14 +200,4 @@ export interface MessageParams19 {
   "client.mobile.addDownload": Record<string, never>;
   "client.mobile.addedToDownloadsDownloadingContinuesAfterClosingThisWindow": Record<string, never>;
   "client.mobile.addOfficialAccount": Record<string, never>;
-  "client.mobile.addUpToPhotosPerMessage": { "value1": string | number };
-  "client.mobile.addUser": Record<string, never>;
-  "client.mobile.aDisabledUserCannotSignIn": Record<string, never>;
-  "client.mobile.adminConsole": Record<string, never>;
-  "client.mobile.adminOnline": Record<string, never>;
-  "client.mobile.afterRevokingEnableUnattendedAccessAgainOnTheComputerTo": Record<string, never>;
-  "client.mobile.algorithm": Record<string, never>;
-  "client.mobile.allowCameraAccess": Record<string, never>;
-  "client.mobile.allowCameraAccessToScanA2faQrCode": Record<string, never>;
-  "client.mobile.allowCameraAccessToTakeAPhoto": Record<string, never>;
 }
