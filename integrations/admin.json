@@ -1,6 +1,11 @@
 {
   "mirrors": [
     {
+      "source": "platform/admin/mailbox_callback.go.txt",
+      "target": "internal/mailbox/callback_copy.go",
+      "notice": "Generated from @remoteai/i18n/platform/admin/mailbox_callback.go.txt. Do not edit."
+    },
+    {
       "source": "platform/admin/browser_home_messages.go.txt",
       "target": "internal/browserhome/messages.go",
       "notice": "Generated from @remoteai/i18n/platform/admin/browser_home_messages.go.txt. Do not edit."

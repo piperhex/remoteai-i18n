@@ -64,6 +64,7 @@ import loungeHistoryActions from '../src/catalogs/client/zh/loungeHistoryActions
 import conversationSync from '../src/catalogs/client/zh/conversation-sync.json';
 import questions from '../src/catalogs/client/zh/questions.json';
 import cleanup from '../src/catalogs/client/zh/cleanup.json';
+import mail from '../src/catalogs/client/zh/mail.json';
 
 const baselines = {
   "client": "13beb829ae50dd61db0d72035512e1e8e000686a5cdef49f51536aa80db07eca",
@@ -73,6 +74,7 @@ const baselines = {
 const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(imageEditor),
   ...Object.keys(cleanup),
+  ...Object.keys(mail),
   ...Object.keys(lanWeb),
   'client.terminal.openInSidebarBrowser', 'client.terminal.openInStandaloneBrowser',
   'client.terminal.openInExternalBrowser',
