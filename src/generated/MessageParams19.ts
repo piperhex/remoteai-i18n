@@ -96,6 +96,14 @@ export interface MessageParams19 {
   "client.mail.expiredCode": Record<string, never>;
   "client.mail.failed": Record<string, never>;
   "client.mail.finishConnection": Record<string, never>;
+  "client.mail.folder.all": Record<string, never>;
+  "client.mail.folder.archive": Record<string, never>;
+  "client.mail.folder.drafts": Record<string, never>;
+  "client.mail.folder.flagged": Record<string, never>;
+  "client.mail.folder.important": Record<string, never>;
+  "client.mail.folder.junk": Record<string, never>;
+  "client.mail.folder.sent": Record<string, never>;
+  "client.mail.folder.trash": Record<string, never>;
   "client.mail.folders": Record<string, never>;
   "client.mail.formatting": Record<string, never>;
   "client.mail.fromAccount": Record<string, never>;
@@ -192,12 +200,4 @@ export interface MessageParams19 {
   "client.mobile.2faCloudSyncEnabled": Record<string, never>;
   "client.mobile.2faCloudSyncFailed": { "value1": string | number };
   "client.mobile.5ManagementModules": Record<string, never>;
-  "client.mobile.accountAdded": Record<string, never>;
-  "client.mobile.accountCredentialsAndUserLinks": Record<string, never>;
-  "client.mobile.accountDeleted": Record<string, never>;
-  "client.mobile.accounts": Record<string, never>;
-  "client.mobile.accountsUsersAndMetricsInOnePlace": Record<string, never>;
-  "client.mobile.accountUpdated": Record<string, never>;
-  "client.mobile.accountUsageRefreshed": Record<string, never>;
-  "client.mobile.actionFailedTryAgainLater": Record<string, never>;
 }
