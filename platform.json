@@ -6,6 +6,10 @@
   },
   "mirrors": [
     {
+      "source": "platform/desktop/src-tauri/src/codex_gui/conversation_tools/remote_copy.rs",
+      "target": "apps/desktop/src-tauri/src/codex_gui/conversation_tools/remote_copy.rs"
+    },
+    {
       "source": "platform/desktop/src-tauri/src/codex_gui/computer_reference_copy.rs",
       "target": "apps/desktop/src-tauri/src/codex_gui/computer_reference_copy.rs"
     },
