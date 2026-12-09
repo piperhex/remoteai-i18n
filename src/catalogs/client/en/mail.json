@@ -1,4 +1,5 @@
 {
+  "client.mail.retryInboxes": "Retry",
   "client.mail.allAccounts": "All mailboxes",
   "client.mail.fromAccount": "Sending account",
   "client.mail.sourceAccount": "Received by {email}",

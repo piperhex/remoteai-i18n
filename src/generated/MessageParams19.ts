@@ -100,6 +100,7 @@ export interface MessageParams19 {
   "client.mail.qq": Record<string, never>;
   "client.mail.refresh": Record<string, never>;
   "client.mail.reply": Record<string, never>;
+  "client.mail.retryInboxes": Record<string, never>;
   "client.mail.send": Record<string, never>;
   "client.mail.sendFailed": Record<string, never>;
   "client.mail.sent": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams19 {
   "client.mobile.authorizationExpiredReopenTheSignInWindow": Record<string, never>;
   "client.mobile.authorizationTimedOutTryAgain": Record<string, never>;
   "client.mobile.authorizeAgain": Record<string, never>;
-  "client.mobile.auto": Record<string, never>;
 }

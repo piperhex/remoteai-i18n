@@ -1,4 +1,5 @@
 {
+  "client.mail.retryInboxes": "Повторить",
   "client.mail.allAccounts": "Все почтовые ящики",
   "client.mail.fromAccount": "Ящик отправителя",
   "client.mail.sourceAccount": "Ящик получателя: {email}",

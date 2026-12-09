@@ -1,4 +1,5 @@
 {
+  "client.mail.retryInboxes": "再試行",
   "client.mail.allAccounts": "すべてのメールアカウント",
   "client.mail.fromAccount": "送信元アカウント",
   "client.mail.sourceAccount": "受信アカウント：{email}",
