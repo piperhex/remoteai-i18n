@@ -55,10 +55,18 @@ export interface MessageParams19 {
   "client.mail.accountLimit": Record<string, never>;
   "client.mail.accounts": Record<string, never>;
   "client.mail.addAccount": Record<string, never>;
+  "client.mail.addAttachments": Record<string, never>;
   "client.mail.allAccounts": Record<string, never>;
   "client.mail.allInboxesEmpty": Record<string, never>;
   "client.mail.allInboxesHint": Record<string, never>;
   "client.mail.appPassword": Record<string, never>;
+  "client.mail.attachmentDownloadFailed": Record<string, never>;
+  "client.mail.attachmentDownloadLimit": { "size": string | number };
+  "client.mail.attachmentLimit": { "count": string | number; "size": string | number };
+  "client.mail.attachmentQueued": Record<string, never>;
+  "client.mail.attachmentReadFailed": Record<string, never>;
+  "client.mail.attachments": Record<string, never>;
+  "client.mail.attachmentTooLarge": Record<string, never>;
   "client.mail.authFailed": Record<string, never>;
   "client.mail.authorizationCode": Record<string, never>;
   "client.mail.authorizationHelp": Record<string, never>;
@@ -80,6 +88,7 @@ export interface MessageParams19 {
   "client.mail.customPassword": Record<string, never>;
   "client.mail.customServerHelp": Record<string, never>;
   "client.mail.disconnect": Record<string, never>;
+  "client.mail.downloadAttachment": { "name": string | number };
   "client.mail.email": Record<string, never>;
   "client.mail.empty": Record<string, never>;
   "client.mail.emptyHint": Record<string, never>;
@@ -117,6 +126,7 @@ export interface MessageParams19 {
   "client.mail.partialInbox": Record<string, never>;
   "client.mail.qq": Record<string, never>;
   "client.mail.refresh": Record<string, never>;
+  "client.mail.removeAttachment": { "name": string | number };
   "client.mail.reply": Record<string, never>;
   "client.mail.retryInboxes": Record<string, never>;
   "client.mail.search": Record<string, never>;
@@ -190,14 +200,4 @@ export interface MessageParams19 {
   "client.mobile.accountUpdated": Record<string, never>;
   "client.mobile.accountUsageRefreshed": Record<string, never>;
   "client.mobile.actionFailedTryAgainLater": Record<string, never>;
-  "client.mobile.actions": { "value1": string | number };
-  "client.mobile.active": Record<string, never>;
-  "client.mobile.activeNew": { "value1": string | number; "value2": string | number };
-  "client.mobile.add": { "value1": string | number };
-  "client.mobile.add.07a04d": Record<string, never>;
-  "client.mobile.addAccountNote": Record<string, never>;
-  "client.mobile.addAndSyncAnAccountOnYourComputerFirst": Record<string, never>;
-  "client.mobile.addANoteToIdentifyThisAccount": Record<string, never>;
-  "client.mobile.addDownload": Record<string, never>;
-  "client.mobile.addedToDownloadsDownloadingContinuesAfterClosingThisWindow": Record<string, never>;
 }
