@@ -55,6 +55,9 @@ export interface MessageParams19 {
   "client.mail.accountLimit": Record<string, never>;
   "client.mail.accounts": Record<string, never>;
   "client.mail.addAccount": Record<string, never>;
+  "client.mail.allAccounts": Record<string, never>;
+  "client.mail.allInboxesEmpty": Record<string, never>;
+  "client.mail.allInboxesHint": Record<string, never>;
   "client.mail.authFailed": Record<string, never>;
   "client.mail.authorizationCode": Record<string, never>;
   "client.mail.authorizationHelp": Record<string, never>;
@@ -79,8 +82,10 @@ export interface MessageParams19 {
   "client.mail.failed": Record<string, never>;
   "client.mail.finishConnection": Record<string, never>;
   "client.mail.folders": Record<string, never>;
+  "client.mail.fromAccount": Record<string, never>;
   "client.mail.gmail": Record<string, never>;
   "client.mail.icloud": Record<string, never>;
+  "client.mail.inbox": Record<string, never>;
   "client.mail.invalid": Record<string, never>;
   "client.mail.limit": Record<string, never>;
   "client.mail.more": Record<string, never>;
@@ -91,6 +96,7 @@ export interface MessageParams19 {
   "client.mail.notFound": Record<string, never>;
   "client.mail.oauthFailed": Record<string, never>;
   "client.mail.outlook": Record<string, never>;
+  "client.mail.partialInbox": Record<string, never>;
   "client.mail.qq": Record<string, never>;
   "client.mail.refresh": Record<string, never>;
   "client.mail.reply": Record<string, never>;
@@ -98,6 +104,7 @@ export interface MessageParams19 {
   "client.mail.sendFailed": Record<string, never>;
   "client.mail.sent": Record<string, never>;
   "client.mail.signIn": Record<string, never>;
+  "client.mail.sourceAccount": { "email": string | number };
   "client.mail.subject": Record<string, never>;
   "client.mail.title": Record<string, never>;
   "client.mail.to": Record<string, never>;
@@ -193,11 +200,4 @@ export interface MessageParams19 {
   "client.mobile.authorizationTimedOutTryAgain": Record<string, never>;
   "client.mobile.authorizeAgain": Record<string, never>;
   "client.mobile.auto": Record<string, never>;
-  "client.mobile.automaticCloudSync": Record<string, never>;
-  "client.mobile.availableCreditsWillBeCheckedBeforeUse": Record<string, never>;
-  "client.mobile.availableVersionV": Record<string, never>;
-  "client.mobile.averageOutputSpeedForThisConversationOutputTokensDividedBy": Record<string, never>;
-  "client.mobile.averageTimeFromSendingARequestToReceivingTheFirst": Record<string, never>;
-  "client.mobile.awaitingReply": Record<string, never>;
-  "client.mobile.back": Record<string, never>;
 }

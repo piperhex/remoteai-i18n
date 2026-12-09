@@ -1,4 +1,11 @@
 {
+  "client.mail.allAccounts": "すべてのメールアカウント",
+  "client.mail.fromAccount": "送信元アカウント",
+  "client.mail.sourceAccount": "受信アカウント：{email}",
+  "client.mail.partialInbox": "一部の受信トレイを更新できませんでした。読み込み済みのメールは引き続き閲覧できます。",
+  "client.mail.inbox": "受信トレイ",
+  "client.mail.allInboxesHint": "接続済みのすべてのアカウントの受信トレイ",
+  "client.mail.allInboxesEmpty": "受信トレイにメールはありません。",
   "client.mail.accountLimit": "メールアカウントの上限に達しました。追加するには、先にいずれかを削除してください。",
   "client.mail.truncated": "メールが長いため、一部を表示しています。全文はメールサービスでご覧ください。",
   "client.mail.title": "メール",

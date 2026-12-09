@@ -1,4 +1,11 @@
 {
+  "client.mail.allAccounts": "全部邮箱",
+  "client.mail.fromAccount": "发件邮箱",
+  "client.mail.sourceAccount": "收件邮箱：{email}",
+  "client.mail.partialInbox": "部分邮箱暂时无法刷新，你仍可查看已加载的邮件。",
+  "client.mail.inbox": "收件箱",
+  "client.mail.allInboxesHint": "所有已连接邮箱的收件箱",
+  "client.mail.allInboxesEmpty": "收件箱里还没有邮件。",
   "client.mail.accountLimit": "邮箱数量已达上限。请移除一个邮箱后再添加。",
   "client.mail.truncated": "邮件较长，请前往邮箱服务商处查看完整内容。",
   "client.mail.title": "邮箱",

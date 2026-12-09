@@ -1,4 +1,11 @@
 {
+  "client.mail.allAccounts": "All mailboxes",
+  "client.mail.fromAccount": "Sending account",
+  "client.mail.sourceAccount": "Received by {email}",
+  "client.mail.partialInbox": "Some inboxes couldn’t be refreshed. You can still read the messages that loaded.",
+  "client.mail.inbox": "Inbox",
+  "client.mail.allInboxesHint": "Mail from all your connected inboxes",
+  "client.mail.allInboxesEmpty": "No messages in your inboxes yet.",
   "client.mail.accountLimit": "You’ve reached the mailbox limit. Remove a mailbox to add another.",
   "client.mail.truncated": "This message is long. Open it with your provider to read the rest.",
   "client.mail.title": "Mail",
