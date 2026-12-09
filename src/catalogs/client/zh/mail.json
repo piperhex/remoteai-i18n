@@ -1,4 +1,12 @@
 {
+  "client.mail.customPassword": "邮箱密码或授权码",
+  "client.mail.other": "其他邮箱",
+  "client.mail.imapHost": "收件服务器（IMAP）",
+  "client.mail.imapPort": "IMAP 端口",
+  "client.mail.smtpHost": "发件服务器（SMTP）",
+  "client.mail.smtpPort": "SMTP 端口",
+  "client.mail.getAuthorizationCode": "如何获取授权码",
+  "client.mail.customServerHelp": "填写服务商提供的公网邮件服务器地址。登录名为你的完整邮箱地址。",
   "client.mail.signInMethod": "登录方式",
   "client.mail.googleSignIn": "使用 Google 登录",
   "client.mail.useAppPassword": "使用 App 专用密码",

@@ -1,4 +1,12 @@
 {
+  "client.mail.customPassword": "Пароль почты или пароль приложения",
+  "client.mail.other": "Другая почта",
+  "client.mail.imapHost": "Сервер входящей почты (IMAP)",
+  "client.mail.imapPort": "Порт IMAP",
+  "client.mail.smtpHost": "Сервер исходящей почты (SMTP)",
+  "client.mail.smtpPort": "Порт SMTP",
+  "client.mail.getAuthorizationCode": "Как получить пароль приложения",
+  "client.mail.customServerHelp": "Укажите публичные имена почтовых серверов вашего провайдера. Для входа используется полный адрес электронной почты.",
   "client.mail.signInMethod": "Способ входа",
   "client.mail.googleSignIn": "Войти через Google",
   "client.mail.useAppPassword": "Использовать пароль приложения",

@@ -74,6 +74,8 @@ export interface MessageParams19 {
   "client.mail.connect": Record<string, never>;
   "client.mail.continueConnection": Record<string, never>;
   "client.mail.credentialPrivacy": Record<string, never>;
+  "client.mail.customPassword": Record<string, never>;
+  "client.mail.customServerHelp": Record<string, never>;
   "client.mail.disconnect": Record<string, never>;
   "client.mail.email": Record<string, never>;
   "client.mail.empty": Record<string, never>;
@@ -84,10 +86,13 @@ export interface MessageParams19 {
   "client.mail.finishConnection": Record<string, never>;
   "client.mail.folders": Record<string, never>;
   "client.mail.fromAccount": Record<string, never>;
+  "client.mail.getAuthorizationCode": Record<string, never>;
   "client.mail.gmail": Record<string, never>;
   "client.mail.gmailAppPasswordHelp": Record<string, never>;
   "client.mail.googleSignIn": Record<string, never>;
   "client.mail.icloud": Record<string, never>;
+  "client.mail.imapHost": Record<string, never>;
+  "client.mail.imapPort": Record<string, never>;
   "client.mail.inbox": Record<string, never>;
   "client.mail.invalid": Record<string, never>;
   "client.mail.limit": Record<string, never>;
@@ -99,6 +104,7 @@ export interface MessageParams19 {
   "client.mail.noSubject": Record<string, never>;
   "client.mail.notFound": Record<string, never>;
   "client.mail.oauthFailed": Record<string, never>;
+  "client.mail.other": Record<string, never>;
   "client.mail.outlook": Record<string, never>;
   "client.mail.partialInbox": Record<string, never>;
   "client.mail.qq": Record<string, never>;
@@ -110,6 +116,8 @@ export interface MessageParams19 {
   "client.mail.sent": Record<string, never>;
   "client.mail.signIn": Record<string, never>;
   "client.mail.signInMethod": Record<string, never>;
+  "client.mail.smtpHost": Record<string, never>;
+  "client.mail.smtpPort": Record<string, never>;
   "client.mail.sourceAccount": { "email": string | number };
   "client.mail.subject": Record<string, never>;
   "client.mail.title": Record<string, never>;
@@ -192,12 +200,4 @@ export interface MessageParams19 {
   "client.mobile.allowCameraAccess": Record<string, never>;
   "client.mobile.allowCameraAccessToScanA2faQrCode": Record<string, never>;
   "client.mobile.allowCameraAccessToTakeAPhoto": Record<string, never>;
-  "client.mobile.allowFileStorageToStartDownloading": Record<string, never>;
-  "client.mobile.allowPhotoStorageAndTryAgain": Record<string, never>;
-  "client.mobile.anonymousUser": Record<string, never>;
-  "client.mobile.answer": Record<string, never>;
-  "client.mobile.anyEmail": Record<string, never>;
-  "client.mobile.archived": Record<string, never>;
-  "client.mobile.atLeast8Characters": Record<string, never>;
-  "client.mobile.attachmentMenu": Record<string, never>;
 }

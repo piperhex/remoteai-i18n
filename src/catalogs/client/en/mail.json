@@ -1,4 +1,12 @@
 {
+  "client.mail.customPassword": "Mailbox password or app password",
+  "client.mail.other": "Other mailbox",
+  "client.mail.imapHost": "Incoming server (IMAP)",
+  "client.mail.imapPort": "IMAP port",
+  "client.mail.smtpHost": "Outgoing server (SMTP)",
+  "client.mail.smtpPort": "SMTP port",
+  "client.mail.getAuthorizationCode": "How to get an app password",
+  "client.mail.customServerHelp": "Enter the public mail server names supplied by your provider. Your full email address is your username.",
   "client.mail.signInMethod": "Sign-in method",
   "client.mail.googleSignIn": "Sign in with Google",
   "client.mail.useAppPassword": "Use an app password",

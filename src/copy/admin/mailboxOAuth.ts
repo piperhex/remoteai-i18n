@@ -1,0 +1,47 @@
+export const zh = {
+  "mailboxOAuth.settings": "邮箱登录设置",
+  "mailboxOAuth.callback": "共用回调地址",
+  "mailboxOAuth.callbackHelp": "在 Google 和 Microsoft 的应用注册页面填写相同的回调地址。",
+  "mailboxOAuth.id": "客户端 ID",
+  "mailboxOAuth.secret": "客户端密钥",
+  "mailboxOAuth.retained": "已保存密钥，留空即可保留",
+  "mailboxOAuth.pairHelp": "更换客户端 ID 时也需填写新密钥。清空 ID 并保存即可关闭此登录方式。",
+  "mailboxOAuth.invalidCallback": "回调地址须使用 HTTPS，路径须为 /api/mailbox/oauth/callback。",
+  "mailboxOAuth.invalidPair": "请填写配套的客户端 ID 和密钥。",
+  "mailboxOAuth.loadFailed": "读取邮箱设置失败，请重试。",
+  "mailboxOAuth.saveFailed": "保存失败，请重试。如果设置已被修改，请重新打开此窗口。",
+  "mailboxOAuth.google": "Google",
+  "mailboxOAuth.microsoft": "Microsoft",
+};
+
+export const en = {
+  "mailboxOAuth.settings": "Mailbox sign-in settings",
+  "mailboxOAuth.callback": "Shared callback URL",
+  "mailboxOAuth.callbackHelp": "Register this same callback URL in both Google and Microsoft.",
+  "mailboxOAuth.id": "Client ID",
+  "mailboxOAuth.secret": "Client secret",
+  "mailboxOAuth.retained": "Secret saved. Leave blank to keep it.",
+  "mailboxOAuth.pairHelp": "Enter a new secret when changing a client ID. Clear the ID and save to turn off that sign-in method.",
+  "mailboxOAuth.invalidCallback": "Use an HTTPS URL with the path /api/mailbox/oauth/callback.",
+  "mailboxOAuth.invalidPair": "Enter a matching client ID and secret.",
+  "mailboxOAuth.loadFailed": "Couldn’t load mailbox settings. Try again.",
+  "mailboxOAuth.saveFailed": "Couldn’t save. Try again, or reopen this window if the settings have changed.",
+  "mailboxOAuth.google": "Google",
+  "mailboxOAuth.microsoft": "Microsoft",
+};
+
+export const ru = {
+  "mailboxOAuth.settings": "Настройки входа в почту",
+  "mailboxOAuth.callback": "Общий URL обратного вызова",
+  "mailboxOAuth.callbackHelp": "Укажите один и тот же URL обратного вызова в настройках приложений Google и Microsoft.",
+  "mailboxOAuth.id": "Идентификатор клиента",
+  "mailboxOAuth.secret": "Секрет клиента",
+  "mailboxOAuth.retained": "Секрет сохранён. Оставьте поле пустым, чтобы сохранить его.",
+  "mailboxOAuth.pairHelp": "При смене идентификатора введите новый секрет. Чтобы отключить способ входа, очистите идентификатор и сохраните настройки.",
+  "mailboxOAuth.invalidCallback": "Укажите HTTPS URL с путём /api/mailbox/oauth/callback.",
+  "mailboxOAuth.invalidPair": "Укажите соответствующие идентификатор и секрет клиента.",
+  "mailboxOAuth.loadFailed": "Не удалось загрузить настройки почты. Повторите попытку.",
+  "mailboxOAuth.saveFailed": "Не удалось сохранить. Повторите попытку или откройте окно заново, если настройки изменились.",
+  "mailboxOAuth.google": "Google",
+  "mailboxOAuth.microsoft": "Microsoft",
+};

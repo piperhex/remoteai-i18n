@@ -1,4 +1,12 @@
 {
+  "client.mail.customPassword": "メールパスワードまたはアプリ用パスワード",
+  "client.mail.other": "その他のメール",
+  "client.mail.imapHost": "受信サーバー（IMAP）",
+  "client.mail.imapPort": "IMAP ポート",
+  "client.mail.smtpHost": "送信サーバー（SMTP）",
+  "client.mail.smtpPort": "SMTP ポート",
+  "client.mail.getAuthorizationCode": "アプリ用パスワードの取得方法",
+  "client.mail.customServerHelp": "メール提供元が指定する公開メールサーバー名を入力してください。メールアドレス全体をユーザー名として使用します。",
   "client.mail.signInMethod": "ログイン方法",
   "client.mail.googleSignIn": "Google でログイン",
   "client.mail.useAppPassword": "アプリ パスワードを使う",
