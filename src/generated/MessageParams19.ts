@@ -123,6 +123,7 @@ export interface MessageParams19 {
   "client.mail.send": Record<string, never>;
   "client.mail.sendFailed": Record<string, never>;
   "client.mail.sent": Record<string, never>;
+  "client.mail.showingCached": Record<string, never>;
   "client.mail.signIn": Record<string, never>;
   "client.mail.signInMethod": Record<string, never>;
   "client.mail.smtpHost": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams19 {
   "client.mobile.addANoteToIdentifyThisAccount": Record<string, never>;
   "client.mobile.addDownload": Record<string, never>;
   "client.mobile.addedToDownloadsDownloadingContinuesAfterClosingThisWindow": Record<string, never>;
-  "client.mobile.addOfficialAccount": Record<string, never>;
 }

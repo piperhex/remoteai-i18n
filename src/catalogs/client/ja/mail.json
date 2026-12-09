@@ -1,4 +1,5 @@
 {
+  "client.mail.showingCached": "この端末に保存したメールを表示しています。",
   "client.mail.search": "メールを検索",
   "client.mail.clearSearch": "検索をクリア",
   "client.mail.noSearchResults": "一致するメールはありません",

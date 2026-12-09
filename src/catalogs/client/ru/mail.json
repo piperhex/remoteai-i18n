@@ -1,4 +1,5 @@
 {
+  "client.mail.showingCached": "Показаны письма, сохранённые на этом устройстве.",
   "client.mail.search": "Поиск по почте",
   "client.mail.clearSearch": "Очистить поиск",
   "client.mail.noSearchResults": "Писем по вашему запросу не найдено",

@@ -1,4 +1,5 @@
 {
+  "client.mail.showingCached": "Showing mail saved on this device.",
   "client.mail.search": "Search mail",
   "client.mail.clearSearch": "Clear search",
   "client.mail.noSearchResults": "No matching messages",
