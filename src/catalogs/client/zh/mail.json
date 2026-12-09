@@ -1,4 +1,10 @@
 {
+  "client.mail.signInMethod": "登录方式",
+  "client.mail.googleSignIn": "使用 Google 登录",
+  "client.mail.useAppPassword": "使用 App 专用密码",
+  "client.mail.appPassword": "App 专用密码",
+  "client.mail.gmailAppPasswordHelp": "在 Google 账号中开启两步验证，再生成 16 位 App 专用密码。部分单位或学校账号可能限制此功能。",
+  "client.mail.manageGoogleAppPasswords": "打开 Google 的 App 专用密码设置",
   "client.mail.retryInboxes": "重试",
   "client.mail.allAccounts": "全部邮箱",
   "client.mail.fromAccount": "发件邮箱",

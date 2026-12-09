@@ -1,4 +1,10 @@
 {
+  "client.mail.signInMethod": "ログイン方法",
+  "client.mail.googleSignIn": "Google でログイン",
+  "client.mail.useAppPassword": "アプリ パスワードを使う",
+  "client.mail.appPassword": "アプリ パスワード",
+  "client.mail.gmailAppPasswordHelp": "Google アカウントで 2 段階認証を有効にして、16 文字のアプリ パスワードを生成してください。職場や学校のアカウントでは利用が制限される場合があります。",
+  "client.mail.manageGoogleAppPasswords": "Google のアプリ パスワード設定を開く",
   "client.mail.retryInboxes": "再試行",
   "client.mail.allAccounts": "すべてのメールアカウント",
   "client.mail.fromAccount": "送信元アカウント",

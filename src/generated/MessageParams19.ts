@@ -58,6 +58,7 @@ export interface MessageParams19 {
   "client.mail.allAccounts": Record<string, never>;
   "client.mail.allInboxesEmpty": Record<string, never>;
   "client.mail.allInboxesHint": Record<string, never>;
+  "client.mail.appPassword": Record<string, never>;
   "client.mail.authFailed": Record<string, never>;
   "client.mail.authorizationCode": Record<string, never>;
   "client.mail.authorizationHelp": Record<string, never>;
@@ -84,10 +85,13 @@ export interface MessageParams19 {
   "client.mail.folders": Record<string, never>;
   "client.mail.fromAccount": Record<string, never>;
   "client.mail.gmail": Record<string, never>;
+  "client.mail.gmailAppPasswordHelp": Record<string, never>;
+  "client.mail.googleSignIn": Record<string, never>;
   "client.mail.icloud": Record<string, never>;
   "client.mail.inbox": Record<string, never>;
   "client.mail.invalid": Record<string, never>;
   "client.mail.limit": Record<string, never>;
+  "client.mail.manageGoogleAppPasswords": Record<string, never>;
   "client.mail.more": Record<string, never>;
   "client.mail.netease126": Record<string, never>;
   "client.mail.netease163": Record<string, never>;
@@ -105,6 +109,7 @@ export interface MessageParams19 {
   "client.mail.sendFailed": Record<string, never>;
   "client.mail.sent": Record<string, never>;
   "client.mail.signIn": Record<string, never>;
+  "client.mail.signInMethod": Record<string, never>;
   "client.mail.sourceAccount": { "email": string | number };
   "client.mail.subject": Record<string, never>;
   "client.mail.title": Record<string, never>;
@@ -112,6 +117,7 @@ export interface MessageParams19 {
   "client.mail.truncated": Record<string, never>;
   "client.mail.unavailable": Record<string, never>;
   "client.mail.unread": Record<string, never>;
+  "client.mail.useAppPassword": Record<string, never>;
   "client.mappingCertificate.advanced": Record<string, never>;
   "client.mappingCertificate.back": Record<string, never>;
   "client.mappingCertificate.changed": Record<string, never>;
@@ -194,10 +200,4 @@ export interface MessageParams19 {
   "client.mobile.archived": Record<string, never>;
   "client.mobile.atLeast8Characters": Record<string, never>;
   "client.mobile.attachmentMenu": Record<string, never>;
-  "client.mobile.attachments": Record<string, never>;
-  "client.mobile.attachmentUploadProgress": { "value1": string | number };
-  "client.mobile.authJsonDoesNotContainValidJson": Record<string, never>;
-  "client.mobile.authorizationExpiredReopenTheSignInWindow": Record<string, never>;
-  "client.mobile.authorizationTimedOutTryAgain": Record<string, never>;
-  "client.mobile.authorizeAgain": Record<string, never>;
 }

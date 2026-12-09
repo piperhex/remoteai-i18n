@@ -1,4 +1,10 @@
 {
+  "client.mail.signInMethod": "Sign-in method",
+  "client.mail.googleSignIn": "Sign in with Google",
+  "client.mail.useAppPassword": "Use an app password",
+  "client.mail.appPassword": "App password",
+  "client.mail.gmailAppPasswordHelp": "Turn on 2-Step Verification in your Google Account, then generate a 16-character app password. Some work or school accounts restrict this option.",
+  "client.mail.manageGoogleAppPasswords": "Open Google app password settings",
   "client.mail.retryInboxes": "Retry",
   "client.mail.allAccounts": "All mailboxes",
   "client.mail.fromAccount": "Sending account",

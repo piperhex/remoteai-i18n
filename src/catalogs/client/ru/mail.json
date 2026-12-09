@@ -1,4 +1,10 @@
 {
+  "client.mail.signInMethod": "Способ входа",
+  "client.mail.googleSignIn": "Войти через Google",
+  "client.mail.useAppPassword": "Использовать пароль приложения",
+  "client.mail.appPassword": "Пароль приложения",
+  "client.mail.gmailAppPasswordHelp": "Включите двухэтапную аутентификацию в аккаунте Google и создайте пароль приложения из 16 символов. В некоторых рабочих и учебных аккаунтах эта функция ограничена.",
+  "client.mail.manageGoogleAppPasswords": "Открыть настройки паролей приложений Google",
   "client.mail.retryInboxes": "Повторить",
   "client.mail.allAccounts": "Все почтовые ящики",
   "client.mail.fromAccount": "Ящик отправителя",
