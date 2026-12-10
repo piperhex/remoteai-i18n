@@ -81,6 +81,8 @@
   "client.mail.back": "Назад",
   "client.mail.refresh": "Обновить",
   "client.mail.more": "Загрузить ещё письма",
+  "client.mail.loadingMore": "Загружаем письма…",
+  "client.mail.noMore": "Больше писем нет",
   "client.mail.failed": "Не удалось открыть ящик. Попробуйте позже.",
   "client.mail.sent": "Письмо отправлено",
   "client.mail.signIn": "Войдите в Remote AI, чтобы подключить почту.",

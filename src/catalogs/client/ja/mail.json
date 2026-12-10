@@ -81,6 +81,8 @@
   "client.mail.back": "戻る",
   "client.mail.refresh": "更新",
   "client.mail.more": "さらに読み込む",
+  "client.mail.loadingMore": "メールを読み込み中…",
+  "client.mail.noMore": "これ以上メールはありません",
   "client.mail.failed": "メールを開けませんでした。しばらくしてからもう一度お試しください。",
   "client.mail.sent": "送信しました",
   "client.mail.signIn": "Remote AI にログインしてメールアカウントを接続してください。",

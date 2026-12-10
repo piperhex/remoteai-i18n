@@ -81,6 +81,8 @@
   "client.mail.back": "返回",
   "client.mail.refresh": "刷新",
   "client.mail.more": "加载更多邮件",
+  "client.mail.loadingMore": "正在加载更多邮件…",
+  "client.mail.noMore": "没有更多邮件了",
   "client.mail.failed": "暂时无法打开邮箱，请稍后再试。",
   "client.mail.sent": "邮件已发送",
   "client.mail.signIn": "请先登录 Remote AI，再连接你的邮箱。",

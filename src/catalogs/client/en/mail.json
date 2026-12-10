@@ -81,6 +81,8 @@
   "client.mail.back": "Back",
   "client.mail.refresh": "Refresh",
   "client.mail.more": "Load more messages",
+  "client.mail.loadingMore": "Loading more messages…",
+  "client.mail.noMore": "No more messages",
   "client.mail.failed": "Couldn’t open the mailbox. Try again shortly.",
   "client.mail.sent": "Message sent",
   "client.mail.signIn": "Sign in to Remote AI to connect your mailbox.",

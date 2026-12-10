@@ -118,11 +118,13 @@ export interface MessageParams19 {
   "client.mail.invalid": Record<string, never>;
   "client.mail.italic": Record<string, never>;
   "client.mail.limit": Record<string, never>;
+  "client.mail.loadingMore": Record<string, never>;
   "client.mail.manageGoogleAppPasswords": Record<string, never>;
   "client.mail.messageCount": { "count": string | number };
   "client.mail.more": Record<string, never>;
   "client.mail.netease126": Record<string, never>;
   "client.mail.netease163": Record<string, never>;
+  "client.mail.noMore": Record<string, never>;
   "client.mail.noProviders": Record<string, never>;
   "client.mail.noSearchResults": Record<string, never>;
   "client.mail.noSubject": Record<string, never>;
@@ -198,6 +200,4 @@ export interface MessageParams19 {
   "client.mobile.1Reference": Record<string, never>;
   "client.mobile.2faCloudSyncDisabled": Record<string, never>;
   "client.mobile.2faCloudSyncEnabled": Record<string, never>;
-  "client.mobile.2faCloudSyncFailed": { "value1": string | number };
-  "client.mobile.5ManagementModules": Record<string, never>;
 }
