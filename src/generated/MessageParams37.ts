@@ -197,7 +197,7 @@ export interface MessageParams37 {
   "market.browserPasswordUsername": Record<string, never>;
   "market.browserPasswordValue": Record<string, never>;
   "market.browserPasswordWebHint": Record<string, never>;
+  "market.browserReferencePage": Record<string, never>;
   "market.browserReload": Record<string, never>;
   "market.browserRestore": Record<string, never>;
-  "market.browserReturnToPage": Record<string, never>;
 }
