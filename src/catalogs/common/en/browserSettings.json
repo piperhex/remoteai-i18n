@@ -4,6 +4,7 @@
   "market.browserAgentChrome": "Chrome (recommended)",
   "market.browserAgentOffline": "Could not refresh profiles. Check your connection and try again.",
   "market.browserAgentHelp": "All built-in browser tabs on this device use this profile.",
+  "market.browserQuoteSelection": "Quote selected text",
   "market.browserReferencePage": "Reference webpage",
   "market.browserAnnotateAndReference": "Take and annotate a screenshot",
   "market.browserDesktopSite": "Desktop site",
