@@ -198,6 +198,6 @@ export interface MessageParams19 {
   "client.messageQueue.hint": Record<string, never>;
   "client.messageQueue.saveError": Record<string, never>;
   "client.messageQueue.settings": Record<string, never>;
-  "client.mobile.1Reference": Record<string, never>;
-  "client.mobile.2faCloudSyncDisabled": Record<string, never>;
+  "client.mindMap.accept": Record<string, never>;
+  "client.mindMap.add": Record<string, never>;
 }
