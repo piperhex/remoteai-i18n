@@ -1,0 +1,21 @@
+{
+  "settings.remoteaiHome.title": "RemoteAI Home",
+  "settings.remoteaiHome.description": "This folder stores your accounts, settings, conversations, and other app data.",
+  "settings.remoteaiHome.change": "Change RemoteAI Home",
+  "settings.remoteaiHome.prompt": "Copy your existing data to the new folder? The old folder will be kept. You can remove its data later in Storage Cleanup.",
+  "settings.remoteaiHome.copy": "Copy existing data",
+  "settings.remoteaiHome.fresh": "Start with an empty folder",
+  "settings.remoteaiHome.confirm": "Confirm and restart",
+  "settings.remoteaiHome.cancel": "Cancel",
+  "settings.remoteaiHome.restart": "Remote AI will close and reopen once the switch is complete.",
+  "settings.remoteaiHome.invalid": "Choose an empty folder outside your current and previous data folders.",
+  "settings.remoteaiHome.error": "Check the folder permissions and available space, then try again.",
+  "settings.remoteaiHome.busy": "A folder change is already in progress.",
+  "settings.remoteaiHome.failed": "The last change could not finish. Your previous folder is still in use. Check the new folder’s space and permissions before trying again.",
+  "settings.remoteaiHome.history": "Previous data folders",
+  "settings.remoteaiHome.historyHint": "These folders contain data kept when you changed RemoteAI Home.",
+  "settings.remoteaiHome.clean": "Clean up",
+  "settings.remoteaiHome.cleanTitle": "Clean up this old folder?",
+  "settings.remoteaiHome.cleanPrompt": "This permanently removes the data retained at migration time. Files added or changed since then will be kept.",
+  "settings.remoteaiHome.cleaned": "Old data cleaned up."
+}

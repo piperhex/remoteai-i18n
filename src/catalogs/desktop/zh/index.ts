@@ -16,5 +16,6 @@ import part13 from './part9.json';
 import part14 from './petDock.json';
 import part15 from './quotaDisplay.json';
 import part16 from './quotaWindowSync.json';
-const messages: typeof part0 & typeof part1 & typeof part2 & typeof part3 & typeof part4 & typeof part5 & typeof part6 & typeof part7 & typeof part8 & typeof part9 & typeof part10 & typeof part11 & typeof part12 & typeof part13 & typeof part14 & typeof part15 & typeof part16 = { ...part0, ...part1, ...part2, ...part3, ...part4, ...part5, ...part6, ...part7, ...part8, ...part9, ...part10, ...part11, ...part12, ...part13, ...part14, ...part15, ...part16 };
+import part17 from './remoteaiHome.json';
+const messages: typeof part0 & typeof part1 & typeof part2 & typeof part3 & typeof part4 & typeof part5 & typeof part6 & typeof part7 & typeof part8 & typeof part9 & typeof part10 & typeof part11 & typeof part12 & typeof part13 & typeof part14 & typeof part15 & typeof part16 & typeof part17 = { ...part0, ...part1, ...part2, ...part3, ...part4, ...part5, ...part6, ...part7, ...part8, ...part9, ...part10, ...part11, ...part12, ...part13, ...part14, ...part15, ...part16, ...part17 };
 export default messages;

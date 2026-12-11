@@ -1,0 +1,21 @@
+{
+  "settings.remoteaiHome.title": "RemoteAI Home",
+  "settings.remoteaiHome.description": "アカウント、設定、会話などのアプリデータを保存するフォルダーです。",
+  "settings.remoteaiHome.change": "RemoteAI Home を変更",
+  "settings.remoteaiHome.prompt": "既存のデータを新しいフォルダーにコピーしますか？ 元のフォルダーは保持されます。不要になったらストレージのクリーンアップから削除できます。",
+  "settings.remoteaiHome.copy": "既存のデータをコピー",
+  "settings.remoteaiHome.fresh": "空のフォルダーから始める",
+  "settings.remoteaiHome.confirm": "確定して再起動",
+  "settings.remoteaiHome.cancel": "キャンセル",
+  "settings.remoteaiHome.restart": "Remote AI は一度終了し、切り替えが完了すると自動で開きます。",
+  "settings.remoteaiHome.invalid": "現在および過去のデータフォルダーと重ならない空のフォルダーを選んでください。",
+  "settings.remoteaiHome.error": "フォルダーのアクセス権と空き容量を確認して、もう一度お試しください。",
+  "settings.remoteaiHome.busy": "フォルダーの切り替え中です。",
+  "settings.remoteaiHome.failed": "前回の切り替えは完了せず、元のフォルダーを使用しています。新しいフォルダーの空き容量とアクセス権を確認してください。",
+  "settings.remoteaiHome.history": "以前のデータフォルダー",
+  "settings.remoteaiHome.historyHint": "RemoteAI Home の切り替え時に保持されたデータです。",
+  "settings.remoteaiHome.clean": "削除",
+  "settings.remoteaiHome.cleanTitle": "この旧フォルダーのデータを削除しますか？",
+  "settings.remoteaiHome.cleanPrompt": "移行時に保持されたデータを完全に削除します。その後に追加または変更したファイルは保持されます。",
+  "settings.remoteaiHome.cleaned": "以前のデータを削除しました。"
+}

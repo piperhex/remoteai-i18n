@@ -1,0 +1,21 @@
+{
+  "settings.remoteaiHome.title": "RemoteAI Home",
+  "settings.remoteaiHome.description": "В этой папке хранятся аккаунты, настройки, переписка и другие данные приложения.",
+  "settings.remoteaiHome.change": "Сменить RemoteAI Home",
+  "settings.remoteaiHome.prompt": "Скопировать данные в новую папку? Старая папка сохранится. Позже её данные можно удалить в разделе очистки.",
+  "settings.remoteaiHome.copy": "Скопировать данные",
+  "settings.remoteaiHome.fresh": "Начать с пустой папки",
+  "settings.remoteaiHome.confirm": "Подтвердить и перезапустить",
+  "settings.remoteaiHome.cancel": "Отмена",
+  "settings.remoteaiHome.restart": "Remote AI закроется и снова откроется после смены папки.",
+  "settings.remoteaiHome.invalid": "Выберите пустую папку, которая не пересекается с текущей или предыдущими папками данных.",
+  "settings.remoteaiHome.error": "Проверьте права доступа к папке и свободное место, затем попробуйте снова.",
+  "settings.remoteaiHome.busy": "Смена папки уже выполняется.",
+  "settings.remoteaiHome.failed": "Не удалось сменить папку. Приложение использует прежнюю папку. Проверьте права доступа к новой папке и свободное место.",
+  "settings.remoteaiHome.history": "Предыдущие папки данных",
+  "settings.remoteaiHome.historyHint": "Здесь остались данные, сохранённые при смене RemoteAI Home.",
+  "settings.remoteaiHome.clean": "Очистить",
+  "settings.remoteaiHome.cleanTitle": "Очистить старую папку?",
+  "settings.remoteaiHome.cleanPrompt": "Данные, сохранённые при переносе, будут удалены безвозвратно. Файлы, добавленные или изменённые позже, сохранятся.",
+  "settings.remoteaiHome.cleaned": "Старые данные удалены."
+}

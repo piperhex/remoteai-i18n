@@ -1,0 +1,21 @@
+{
+  "settings.remoteaiHome.title": "RemoteAI Home",
+  "settings.remoteaiHome.description": "账号、设置和会话等应用数据保存在这个文件夹中。",
+  "settings.remoteaiHome.change": "更改 RemoteAI Home",
+  "settings.remoteaiHome.prompt": "要将现有数据复制到新文件夹吗？原文件夹会保留，之后可在「垃圾清理」中清理。",
+  "settings.remoteaiHome.copy": "复制现有数据",
+  "settings.remoteaiHome.fresh": "从空目录开始",
+  "settings.remoteaiHome.confirm": "确认并重启",
+  "settings.remoteaiHome.cancel": "取消",
+  "settings.remoteaiHome.restart": "Remote AI 将退出，切换完成后会自动打开。",
+  "settings.remoteaiHome.invalid": "请选择一个空文件夹，并确保它与当前或以往的数据目录互不包含。",
+  "settings.remoteaiHome.error": "无法完成操作。请检查文件夹权限和剩余空间，再试一次。",
+  "settings.remoteaiHome.busy": "目录切换正在进行中。",
+  "settings.remoteaiHome.failed": "上次切换未完成，仍在使用原文件夹。请检查新目录的空间和权限后重试。",
+  "settings.remoteaiHome.history": "历史数据目录",
+  "settings.remoteaiHome.historyHint": "这些是切换 RemoteAI Home 时保留的旧数据。",
+  "settings.remoteaiHome.clean": "清理",
+  "settings.remoteaiHome.cleanTitle": "清理这个旧目录？",
+  "settings.remoteaiHome.cleanPrompt": "将永久删除此目录中迁移时保留的数据。之后新增或修改的文件会保留。",
+  "settings.remoteaiHome.cleaned": "旧数据已清理。"
+}
