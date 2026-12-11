@@ -1,4 +1,5 @@
 {
+  "client.mail.markAllRead": "全部标记为已读",
   "client.mail.attachments": "附件",
   "client.mail.addAttachments": "添加附件",
   "client.mail.removeAttachment": "移除 {name}",

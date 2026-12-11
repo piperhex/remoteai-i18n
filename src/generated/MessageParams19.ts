@@ -120,6 +120,7 @@ export interface MessageParams19 {
   "client.mail.limit": Record<string, never>;
   "client.mail.loadingMore": Record<string, never>;
   "client.mail.manageGoogleAppPasswords": Record<string, never>;
+  "client.mail.markAllRead": Record<string, never>;
   "client.mail.messageCount": { "count": string | number };
   "client.mail.more": Record<string, never>;
   "client.mail.netease126": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams19 {
   "client.messageQueue.settings": Record<string, never>;
   "client.mobile.1Reference": Record<string, never>;
   "client.mobile.2faCloudSyncDisabled": Record<string, never>;
-  "client.mobile.2faCloudSyncEnabled": Record<string, never>;
 }

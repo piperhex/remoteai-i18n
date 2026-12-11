@@ -1,4 +1,5 @@
 {
+  "client.mail.markAllRead": "Mark all as read",
   "client.mail.attachments": "Attachments",
   "client.mail.addAttachments": "Add attachments",
   "client.mail.removeAttachment": "Remove {name}",

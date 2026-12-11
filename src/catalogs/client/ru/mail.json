@@ -1,4 +1,5 @@
 {
+  "client.mail.markAllRead": "Отметить все как прочитанные",
   "client.mail.attachments": "Вложения",
   "client.mail.addAttachments": "Прикрепить файлы",
   "client.mail.removeAttachment": "Удалить {name}",
