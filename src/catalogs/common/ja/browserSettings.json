@@ -1,4 +1,5 @@
 {
+  "market.browserSearchSelection": "「{text}」を{engine}で検索",
   "market.browserAgentProfile": "共通ブラウザープロファイル",
   "market.browserAgentSystem": "WebView の既定値",
   "market.browserAgentChrome": "Chrome（推奨）",

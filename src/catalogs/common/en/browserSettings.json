@@ -1,4 +1,5 @@
 {
+  "market.browserSearchSelection": "Search {engine} for “{text}”",
   "market.browserAgentProfile": "Global browser profile",
   "market.browserAgentSystem": "WebView default",
   "market.browserAgentChrome": "Chrome (recommended)",

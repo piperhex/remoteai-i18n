@@ -17,6 +17,7 @@ export interface MessageParams38 {
   "market.browserSearchManage": Record<string, never>;
   "market.browserSearchOrAddress": Record<string, never>;
   "market.browserSearchSaveFailed": Record<string, never>;
+  "market.browserSearchSelection": { "engine": string | number; "text": string | number };
   "market.browserSearchTabs": Record<string, never>;
   "market.browserSearchUrl": Record<string, never>;
   "market.browserSettings": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams38 {
   "market.remove": Record<string, never>;
   "market.removeModel": Record<string, never>;
   "market.removeTier": Record<string, never>;
-  "market.republish": Record<string, never>;
 }

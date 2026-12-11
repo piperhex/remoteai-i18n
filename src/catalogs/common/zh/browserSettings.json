@@ -1,4 +1,5 @@
 {
+  "market.browserSearchSelection": "用{engine}搜索“{text}”",
   "market.browserAgentProfile": "全局浏览器配置",
   "market.browserAgentSystem": "WebView 默认",
   "market.browserAgentChrome": "Chrome（推荐）",

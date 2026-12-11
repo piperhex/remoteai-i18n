@@ -1,4 +1,5 @@
 {
+  "market.browserSearchSelection": "Искать «{text}» в {engine}",
   "market.browserAgentProfile": "Общий профиль браузера",
   "market.browserAgentSystem": "По умолчанию (WebView)",
   "market.browserAgentChrome": "Chrome (рекомендуется)",
