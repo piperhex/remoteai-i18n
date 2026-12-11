@@ -1,9 +1,10 @@
 import { ru as mailboxOAuth } from './mailboxOAuth';
+import { ru as mailboxPush } from './mailboxPush';
 import { ru as browserHome } from './browserHome';
 import { ru as browserExtensions } from './browserExtensions';
 import { ru as fileSharing } from './fileSharing';
 import { ru as browserAgents } from './browserAgents';
-export default { ...mailboxOAuth, ...browserAgents, ...browserExtensions,
+export default { ...mailboxPush, ...mailboxOAuth, ...browserAgents, ...browserExtensions,
   ...browserHome,
   ...fileSharing,
   "app.subtitle": "Консоль управления",
