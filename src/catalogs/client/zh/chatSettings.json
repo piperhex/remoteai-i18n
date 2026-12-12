@@ -1,5 +1,5 @@
 {
-  "client.chatSettings.persistent": "持续",
+  "client.chatSettings.persistent": "∞",
   "client.chatSettings.computer": "电脑",
   "client.chatSettings.account": "账户",
   "client.chatSettings.effort": "推理",

@@ -1,5 +1,5 @@
 {
-  "client.chatSettings.persistent": "Долго",
+  "client.chatSettings.persistent": "∞",
   "client.chatSettings.computer": "Компьютер",
   "client.chatSettings.account": "Аккаунт",
   "client.chatSettings.effort": "Анализ",
