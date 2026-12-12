@@ -215,6 +215,7 @@
   "providers.proxy.sessionsRequestModel": "模型名",
   "providers.proxy.sessionsRequestSpeed": "模型速度",
   "providers.proxy.sessionsRequestSpeedFast": "快速模式",
+  "providers.proxy.sessionsRequestSpeedUltrafast": "超快模式",
   "providers.proxy.sessionsRequestSpeedStandard": "普通模式",
   "providers.proxy.sessionsRequestReasoning": "推理级别",
   "providers.proxy.sessionsRequestFirstResponseTime": "首次响应时间",

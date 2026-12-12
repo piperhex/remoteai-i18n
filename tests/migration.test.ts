@@ -67,7 +67,7 @@ import cleanup from '../src/catalogs/client/zh/cleanup.json';
 import mail from '../src/catalogs/client/zh/mail.json';
 
 const baselines = {
-  "client": "13beb829ae50dd61db0d72035512e1e8e000686a5cdef49f51536aa80db07eca",
+  "client": "1f1981ddd8f7bbc0de17bb0bb183aa60ef10a62986bec4664ca379298bce8e7f",
 };
 
 // New complete templates added after migration are covered by the catalog completeness checks.

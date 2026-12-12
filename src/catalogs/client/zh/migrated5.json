@@ -39,7 +39,7 @@
   "client.chat.chatSettings": "{value1}{value2}，聊天设置",
   "client.chat.fastMode": "，快速模式",
   "client.chat.fastMode.6e02d1": "快速模式",
-  "client.chat.ultrafastMode": "Ultrafast 模式",
+  "client.chat.ultrafastMode": "超快模式",
   "client.chat.clickToSwitchTo": "点击切换为",
   "client.chat.fasterModesAreUnavailableForThisAccount": "当前账户暂不支持加速模式",
   "client.settings.connecting": "正在连接…",

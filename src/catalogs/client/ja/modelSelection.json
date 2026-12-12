@@ -1,4 +1,5 @@
 {
+  "client.chat.ultraEffort": "Ultra",
   "client.chat.persistentEffort": "継続モード",
   "client.chat.persistentShort": "継続",
   "client.chat.holdForPersistent": "長押しで有効にします",

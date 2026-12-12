@@ -80,6 +80,7 @@ export interface MessageParams5 {
   "client.chat.total": { "capacity": string | number };
   "client.chat.total.e8dc87": Record<string, never>;
   "client.chat.troubleshoot": Record<string, never>;
+  "client.chat.ultraEffort": Record<string, never>;
   "client.chat.ultrafastMode": Record<string, never>;
   "client.chat.understandCode": Record<string, never>;
   "client.chat.unified": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams5 {
   "client.chatReliability.sending": Record<string, never>;
   "client.chatReliability.sendingTheMessageToYourComputer": Record<string, never>;
   "client.chatReliability.sent": Record<string, never>;
-  "client.chatReliability.showsPublicAddressesForTheCurrentConnectionWhenConfirmedOtherwise": Record<string, never>;
 }

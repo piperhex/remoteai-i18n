@@ -1,4 +1,5 @@
 {
+  "client.chat.ultraEffort": "Ultra",
   "client.chat.persistentEffort": "Persistent",
   "client.chat.persistentShort": "Persistent",
   "client.chat.holdForPersistent": "Keep holding to enable",

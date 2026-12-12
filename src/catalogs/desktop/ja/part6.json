@@ -215,6 +215,7 @@
   "providers.proxy.sessionsRequestModel": "モデル名",
   "providers.proxy.sessionsRequestSpeed": "モデル速度",
   "providers.proxy.sessionsRequestSpeedFast": "ファストモード",
+  "providers.proxy.sessionsRequestSpeedUltrafast": "Ultrafast",
   "providers.proxy.sessionsRequestSpeedStandard": "標準モード",
   "providers.proxy.sessionsRequestReasoning": "推論レベル",
   "providers.proxy.sessionsRequestFirstResponseTime": "初回応答時間",

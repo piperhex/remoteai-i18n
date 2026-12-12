@@ -215,6 +215,7 @@
   "providers.proxy.sessionsRequestModel": "Название модели",
   "providers.proxy.sessionsRequestSpeed": "Скорость модели",
   "providers.proxy.sessionsRequestSpeedFast": "Быстрый режим",
+  "providers.proxy.sessionsRequestSpeedUltrafast": "Ultrafast",
   "providers.proxy.sessionsRequestSpeedStandard": "Обычный режим",
   "providers.proxy.sessionsRequestReasoning": "Глубина рассуждений",
   "providers.proxy.sessionsRequestFirstResponseTime": "Время первого ответа",

@@ -7,7 +7,7 @@
   "client.chatSettings.access": "权限",
   "client.chatSettings.normal": "普通",
   "client.chatSettings.fast": "快速",
-  "client.chatSettings.ultrafast": "Ultrafast",
+  "client.chatSettings.ultrafast": "超快",
   "client.chatSettings.context": "上下文",
   "client.chatSettings.quotaRemaining": "额度剩余",
   "client.keyring.title": "系统密钥环",

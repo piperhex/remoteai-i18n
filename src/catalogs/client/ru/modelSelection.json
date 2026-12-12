@@ -1,4 +1,5 @@
 {
+  "client.chat.ultraEffort": "Ultra",
   "client.chat.persistentEffort": "Непрерывный режим",
   "client.chat.persistentShort": "Непрерывно",
   "client.chat.holdForPersistent": "Удерживайте для включения",

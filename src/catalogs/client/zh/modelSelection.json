@@ -1,4 +1,5 @@
 {
+  "client.chat.ultraEffort": "超高",
   "client.chat.persistentEffort": "持续模式",
   "client.chat.persistentShort": "持续",
   "client.chat.holdForPersistent": "继续按住即可启用",

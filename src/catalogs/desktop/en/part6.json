@@ -215,6 +215,7 @@
   "providers.proxy.sessionsRequestModel": "Model name",
   "providers.proxy.sessionsRequestSpeed": "Model speed",
   "providers.proxy.sessionsRequestSpeedFast": "Fast mode",
+  "providers.proxy.sessionsRequestSpeedUltrafast": "Ultrafast",
   "providers.proxy.sessionsRequestSpeedStandard": "Standard mode",
   "providers.proxy.sessionsRequestReasoning": "Reasoning level",
   "providers.proxy.sessionsRequestFirstResponseTime": "First response time",
