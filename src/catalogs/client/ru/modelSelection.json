@@ -1,5 +1,8 @@
 {
   "client.chat.persistentEffort": "Непрерывный режим",
+  "client.chat.persistentShort": "Непрерывно",
+  "client.chat.holdForPersistent": "Удерживайте для включения",
+  "client.chat.fasterQuotaUse": "Лимит расходуется быстрее",
   "client.chat.modelUnavailableForAccount": "Выбранная модель недоступна для этого аккаунта. Смените аккаунт или выберите другую модель, чтобы отправить сообщение.",
   "client.chat.effortUnavailableForAccount": "Выбранный уровень рассуждения недоступен для этого аккаунта. Смените аккаунт или уровень, чтобы отправить сообщение."
 }

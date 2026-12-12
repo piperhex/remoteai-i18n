@@ -1,5 +1,8 @@
 {
   "client.chat.persistentEffort": "Persistent",
+  "client.chat.persistentShort": "Persistent",
+  "client.chat.holdForPersistent": "Keep holding to enable",
+  "client.chat.fasterQuotaUse": "Uses your quota faster",
   "client.chat.modelUnavailableForAccount": "This account doesn't support the selected model. Switch accounts or choose another model to send.",
   "client.chat.effortUnavailableForAccount": "This account doesn't support the selected reasoning effort. Switch accounts or adjust the effort to send."
 }

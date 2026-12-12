@@ -1,5 +1,8 @@
 {
   "client.chat.persistentEffort": "持续模式",
+  "client.chat.persistentShort": "持续",
+  "client.chat.holdForPersistent": "继续按住即可启用",
+  "client.chat.fasterQuotaUse": "使用额度消耗更快",
   "client.chat.modelUnavailableForAccount": "当前账户不支持所选模型，请切换账户或重新选择模型后发送。",
   "client.chat.effortUnavailableForAccount": "当前账户不支持所选推理强度，请切换账户或调整强度后发送。"
 }

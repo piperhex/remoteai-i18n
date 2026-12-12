@@ -58,6 +58,7 @@ export interface MessageParams4 {
   "client.chat.expandProject": Record<string, never>;
   "client.chat.expandTable": Record<string, never>;
   "client.chat.fasterModesAreUnavailableForThisAccount": Record<string, never>;
+  "client.chat.fasterQuotaUse": Record<string, never>;
   "client.chat.fastMode": Record<string, never>;
   "client.chat.fastMode.6e02d1": Record<string, never>;
   "client.chat.fileChangeDetails": Record<string, never>;
@@ -78,6 +79,7 @@ export interface MessageParams4 {
   "client.chat.hideFileChanges": Record<string, never>;
   "client.chat.hideRemoteTerminal": Record<string, never>;
   "client.chat.hideTerminal": Record<string, never>;
+  "client.chat.holdForPersistent": Record<string, never>;
   "client.chat.hourly": Record<string, never>;
   "client.chat.howShouldActionsBeApproved": Record<string, never>;
   "client.chat.idle": Record<string, never>;
@@ -157,6 +159,7 @@ export interface MessageParams4 {
   "client.chat.parentFolder": Record<string, never>;
   "client.chat.pending": Record<string, never>;
   "client.chat.persistentEffort": Record<string, never>;
+  "client.chat.persistentShort": Record<string, never>;
   "client.chat.photos": Record<string, never>;
   "client.chat.photos.7b5001": Record<string, never>;
   "client.chat.pluginList": Record<string, never>;
@@ -197,7 +200,4 @@ export interface MessageParams4 {
   "client.chat.requestsWithMoreThanInputTokensIncludingCachedTokensCount": { "value1": string | number };
   "client.chat.resetToRecommendedReasoningEffort": Record<string, never>;
   "client.chat.resizeChatList": Record<string, never>;
-  "client.chat.resizeDetailsPanel": Record<string, never>;
-  "client.chat.resizeTerminalHeight": Record<string, never>;
-  "client.chat.restore": Record<string, never>;
 }
