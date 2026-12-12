@@ -17,6 +17,7 @@ import gitConflicts from '../src/catalogs/client/zh/git-conflicts.json';
 import gitActivity from '../src/catalogs/client/zh/gitActivity.json';
 import changeReview from '../src/catalogs/client/zh/changeReview.json';
 import discovery from '../src/catalogs/client/zh/discovery.json';
+import mindMap from '../src/catalogs/client/zh/mindMap.json';
 import deviceScreen from '../src/catalogs/client/zh/deviceScreen.json';
 import messageQueue from '../src/catalogs/client/zh/messageQueue.json';
 import ssh from '../src/catalogs/client/zh/ssh.json';
@@ -91,6 +92,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(gitActivity),
   ...Object.keys(changeReview),
   ...Object.keys(discovery),
+  ...Object.keys(mindMap),
   ...Object.keys(deviceScreen),
   ...Object.keys(messageQueue),
   ...Object.keys(ssh),
