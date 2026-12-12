@@ -156,6 +156,7 @@ export interface MessageParams4 {
   "client.chat.output": Record<string, never>;
   "client.chat.parentFolder": Record<string, never>;
   "client.chat.pending": Record<string, never>;
+  "client.chat.persistentEffort": Record<string, never>;
   "client.chat.photos": Record<string, never>;
   "client.chat.photos.7b5001": Record<string, never>;
   "client.chat.pluginList": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams4 {
   "client.chat.resizeDetailsPanel": Record<string, never>;
   "client.chat.resizeTerminalHeight": Record<string, never>;
   "client.chat.restore": Record<string, never>;
-  "client.chat.restoreDefaults": Record<string, never>;
 }

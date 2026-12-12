@@ -1,4 +1,5 @@
 {
+  "client.chatSettings.persistent": "継続",
   "client.chatSettings.computer": "パソコン",
   "client.chatSettings.account": "アカウント",
   "client.chatSettings.effort": "推論",

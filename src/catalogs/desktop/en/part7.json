@@ -174,6 +174,7 @@
   "providers.reasoning.xhigh": "Extra high",
   "providers.reasoning.max": "Maximum",
   "providers.reasoning.ultra": "Ultra",
+  "providers.reasoning.persistent": "Persistent",
   "providers.form.modelsPlaceholder": "Type a model and press Enter",
   "providers.form.activeModel": "Active model",
   "providers.form.imageInputModels": "Supports image input",

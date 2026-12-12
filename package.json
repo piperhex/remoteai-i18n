@@ -1,6 +1,6 @@
 {
   "name": "@remoteai/i18n",
-  "version": "0.1.99",
+  "version": "0.1.100",
   "private": true,
   "type": "module",
   "sideEffects": false,
