@@ -5,6 +5,7 @@ export interface MessageParams20 {
   "client.messageQueue.saveError": Record<string, never>;
   "client.messageQueue.settings": Record<string, never>;
   "client.mindMap.accept": Record<string, never>;
+  "client.mindMap.acceptDeletion": Record<string, never>;
   "client.mindMap.add": Record<string, never>;
   "client.mindMap.addSibling": Record<string, never>;
   "client.mindMap.afterTask": Record<string, never>;
@@ -28,6 +29,7 @@ export interface MessageParams20 {
   "client.mindMap.auto": Record<string, never>;
   "client.mindMap.available": Record<string, never>;
   "client.mindMap.background": Record<string, never>;
+  "client.mindMap.backToFiles": Record<string, never>;
   "client.mindMap.balance": Record<string, never>;
   "client.mindMap.before": Record<string, never>;
   "client.mindMap.bold": Record<string, never>;
@@ -55,6 +57,7 @@ export interface MessageParams20 {
   "client.mindMap.columns": Record<string, never>;
   "client.mindMap.compact": Record<string, never>;
   "client.mindMap.completed": Record<string, never>;
+  "client.mindMap.confirmDeleteFile": Record<string, never>;
   "client.mindMap.confirmFile": Record<string, never>;
   "client.mindMap.confirmSheet": Record<string, never>;
   "client.mindMap.conflict": Record<string, never>;
@@ -65,10 +68,14 @@ export interface MessageParams20 {
   "client.mindMap.copySheet": Record<string, never>;
   "client.mindMap.copyStyle": Record<string, never>;
   "client.mindMap.count": { "selected": string | number; "total": string | number };
+  "client.mindMap.createFile": Record<string, never>;
   "client.mindMap.curve": Record<string, never>;
   "client.mindMap.cut": Record<string, never>;
   "client.mindMap.dashed": Record<string, never>;
+  "client.mindMap.defaultFile": Record<string, never>;
   "client.mindMap.delete": Record<string, never>;
+  "client.mindMap.deleteConflict": Record<string, never>;
+  "client.mindMap.deleteFile": Record<string, never>;
   "client.mindMap.deleteSheet": Record<string, never>;
   "client.mindMap.demote": Record<string, never>;
   "client.mindMap.detach": Record<string, never>;
@@ -97,7 +104,10 @@ export interface MessageParams20 {
   "client.mindMap.exportPng": Record<string, never>;
   "client.mindMap.exportSheet": Record<string, never>;
   "client.mindMap.exportXmind": Record<string, never>;
+  "client.mindMap.fileConflict": Record<string, never>;
   "client.mindMap.fileError": Record<string, never>;
+  "client.mindMap.fileMenu": { "name": string | number };
+  "client.mindMap.fileName": Record<string, never>;
   "client.mindMap.fill": Record<string, never>;
   "client.mindMap.filterTopics": Record<string, never>;
   "client.mindMap.fit": Record<string, never>;
@@ -136,6 +146,7 @@ export interface MessageParams20 {
   "client.mindMap.layout": Record<string, never>;
   "client.mindMap.leave": Record<string, never>;
   "client.mindMap.left": Record<string, never>;
+  "client.mindMap.library": Record<string, never>;
   "client.mindMap.limit": { "size": string | number };
   "client.mindMap.line": Record<string, never>;
   "client.mindMap.link": Record<string, never>;
@@ -162,6 +173,7 @@ export interface MessageParams20 {
   "client.mindMap.moveUp": Record<string, never>;
   "client.mindMap.multi": Record<string, never>;
   "client.mindMap.muted": Record<string, never>;
+  "client.mindMap.nameTaken": Record<string, never>;
   "client.mindMap.newFrom": Record<string, never>;
   "client.mindMap.newSheet": Record<string, never>;
   "client.mindMap.next": Record<string, never>;
@@ -170,6 +182,7 @@ export interface MessageParams20 {
   "client.mindMap.note": Record<string, never>;
   "client.mindMap.notes": Record<string, never>;
   "client.mindMap.numbering": Record<string, never>;
+  "client.mindMap.offlineFiles": Record<string, never>;
   "client.mindMap.onlyTopic": Record<string, never>;
   "client.mindMap.openLink": Record<string, never>;
   "client.mindMap.openTopic": Record<string, never>;
@@ -187,17 +200,4 @@ export interface MessageParams20 {
   "client.mindMap.pending": Record<string, never>;
   "client.mindMap.photo": Record<string, never>;
   "client.mindMap.pill": Record<string, never>;
-  "client.mindMap.pitch": Record<string, never>;
-  "client.mindMap.pitchMode": Record<string, never>;
-  "client.mindMap.planet": Record<string, never>;
-  "client.mindMap.play": Record<string, never>;
-  "client.mindMap.predecessor": Record<string, never>;
-  "client.mindMap.preview": Record<string, never>;
-  "client.mindMap.previous": Record<string, never>;
-  "client.mindMap.priority": Record<string, never>;
-  "client.mindMap.progress": Record<string, never>;
-  "client.mindMap.promote": Record<string, never>;
-  "client.mindMap.quickStyle": Record<string, never>;
-  "client.mindMap.rainbow": Record<string, never>;
-  "client.mindMap.record": Record<string, never>;
 }
