@@ -18,6 +18,7 @@ export interface MessageParams20 {
   "client.mindMap.aspect": Record<string, never>;
   "client.mindMap.assignee": Record<string, never>;
   "client.mindMap.attach": Record<string, never>;
+  "client.mindMap.attachmentLimit": { "count": string | number };
   "client.mindMap.attachments": Record<string, never>;
   "client.mindMap.audio": Record<string, never>;
   "client.mindMap.audioError": Record<string, never>;
@@ -135,7 +136,7 @@ export interface MessageParams20 {
   "client.mindMap.layout": Record<string, never>;
   "client.mindMap.leave": Record<string, never>;
   "client.mindMap.left": Record<string, never>;
-  "client.mindMap.limit": Record<string, never>;
+  "client.mindMap.limit": { "size": string | number };
   "client.mindMap.line": Record<string, never>;
   "client.mindMap.link": Record<string, never>;
   "client.mindMap.linkHint": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams20 {
   "client.mindMap.quickStyle": Record<string, never>;
   "client.mindMap.rainbow": Record<string, never>;
   "client.mindMap.record": Record<string, never>;
-  "client.mindMap.recording": Record<string, never>;
 }
