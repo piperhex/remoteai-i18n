@@ -1,4 +1,7 @@
 {
+  "client.projectBrowser.deleteLocked": "有文件或文件夹已锁定，未删除任何内容。",
+  "client.projectBrowser.deleteDenied": "没有足够的删除权限，未删除任何内容。",
+  "client.projectBrowser.deletePartial": "已删除 {removed} 项，但文件夹未能完全删除。请核对剩余内容。",
   "client.projectBrowser.openInExplorer": "在资源管理器中打开",
   "client.projectBrowser.openInTerminal": "在终端中打开",
   "client.projectBrowser.largePlainText": "大文件已切换为纯文本模式，仍可搜索、替换和保存。",

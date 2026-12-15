@@ -161,6 +161,9 @@ export interface MessageParams25 {
   "client.projectBrowser.cut": Record<string, never>;
   "client.projectBrowser.cutPasteIntoTheDestinationFolder": Record<string, never>;
   "client.projectBrowser.deleted": Record<string, never>;
+  "client.projectBrowser.deleteDenied": Record<string, never>;
+  "client.projectBrowser.deleteLocked": Record<string, never>;
+  "client.projectBrowser.deletePartial": { "removed": string | number };
   "client.projectBrowser.discardChanges": Record<string, never>;
   "client.projectBrowser.disconnectedReconnectToContinue": Record<string, never>;
   "client.projectBrowser.download": Record<string, never>;
@@ -197,7 +200,4 @@ export interface MessageParams25 {
   "client.projectBrowser.next": Record<string, never>;
   "client.projectBrowser.noMatchingFilesOrFolders": Record<string, never>;
   "client.projectBrowser.off": Record<string, never>;
-  "client.projectBrowser.ok": Record<string, never>;
-  "client.projectBrowser.onlySomeResultsAreShownEnterAMoreSpecificName": Record<string, never>;
-  "client.projectBrowser.openFiles": Record<string, never>;
 }

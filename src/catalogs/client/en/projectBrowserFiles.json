@@ -1,4 +1,7 @@
 {
+  "client.projectBrowser.deleteLocked": "A file or folder is locked. Nothing was deleted.",
+  "client.projectBrowser.deleteDenied": "You don’t have permission to delete all the items. Nothing was deleted.",
+  "client.projectBrowser.deletePartial": "Deletion stopped partway through ({removed} removed). Check what remains in the folder.",
   "client.projectBrowser.openInExplorer": "Open in file manager",
   "client.projectBrowser.openInTerminal": "Open in terminal",
   "client.projectBrowser.largePlainText": "This large file is open in plain text mode. Search, replace and save are available.",

@@ -1,4 +1,7 @@
 {
+  "client.projectBrowser.deleteLocked": "ロックされているファイルまたはフォルダがあります。何も削除されませんでした。",
+  "client.projectBrowser.deleteDenied": "削除する権限がありません。何も削除されませんでした。",
+  "client.projectBrowser.deletePartial": "{removed} 件を削除した時点で処理が止まりました。フォルダの残りの内容を確認してください。",
   "client.projectBrowser.openInExplorer": "ファイルマネージャーで開く",
   "client.projectBrowser.openInTerminal": "ターミナルで開く",
   "client.projectBrowser.largePlainText": "大きなファイルをプレーンテキストで開いています。検索・置換・保存は利用できます。",

@@ -1,4 +1,7 @@
 {
+  "client.projectBrowser.deleteLocked": "Файл или папка заблокированы. Ничего не удалено.",
+  "client.projectBrowser.deleteDenied": "Недостаточно прав для удаления. Ничего не удалено.",
+  "client.projectBrowser.deletePartial": "Папка удалена не полностью. Удалено объектов — {removed}. Проверьте, что осталось.",
   "client.projectBrowser.openInExplorer": "Открыть в файловом менеджере",
   "client.projectBrowser.openInTerminal": "Открыть в терминале",
   "client.projectBrowser.largePlainText": "Большой файл открыт как обычный текст. Доступны поиск, замена и сохранение.",
