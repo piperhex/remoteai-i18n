@@ -159,9 +159,17 @@ export interface MessageParams24 {
   "client.notes.delete": Record<string, never>;
   "client.notes.deleteLocal": Record<string, never>;
   "client.notes.dismiss": Record<string, never>;
+  "client.notes.drop": Record<string, never>;
   "client.notes.editor": Record<string, never>;
   "client.notes.empty": Record<string, never>;
+  "client.notes.export": Record<string, never>;
+  "client.notes.exported": Record<string, never>;
+  "client.notes.exportFailed": Record<string, never>;
   "client.notes.fetching": Record<string, never>;
+  "client.notes.fileType": Record<string, never>;
+  "client.notes.import": Record<string, never>;
+  "client.notes.importFailed": Record<string, never>;
+  "client.notes.importLimit": { "size": string | number };
   "client.notes.invalid": Record<string, never>;
   "client.notes.latest": Record<string, never>;
   "client.notes.local": Record<string, never>;
@@ -192,12 +200,4 @@ export interface MessageParams24 {
   "client.officialAccounts.back": Record<string, never>;
   "client.officialAccounts.browserModeHint": Record<string, never>;
   "client.officialAccounts.browserModeTitle": Record<string, never>;
-  "client.officialAccounts.browserNormal": Record<string, never>;
-  "client.officialAccounts.browserPrivate": Record<string, never>;
-  "client.officialAccounts.busy": Record<string, never>;
-  "client.officialAccounts.cancel": Record<string, never>;
-  "client.officialAccounts.cliHint": Record<string, never>;
-  "client.officialAccounts.cliLogin": Record<string, never>;
-  "client.officialAccounts.cliRequired": Record<string, never>;
-  "client.officialAccounts.code": Record<string, never>;
 }
