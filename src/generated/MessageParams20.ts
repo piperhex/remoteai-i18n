@@ -13,6 +13,7 @@ export interface MessageParams20 {
   "client.mindMap.alignLeft": Record<string, never>;
   "client.mindMap.alignRight": Record<string, never>;
   "client.mindMap.allTopics": Record<string, never>;
+  "client.mindMap.appendHint": Record<string, never>;
   "client.mindMap.arc": Record<string, never>;
   "client.mindMap.arrange": Record<string, never>;
   "client.mindMap.arrow": Record<string, never>;
@@ -84,6 +85,7 @@ export interface MessageParams20 {
   "client.mindMap.dotted": Record<string, never>;
   "client.mindMap.down": Record<string, never>;
   "client.mindMap.dragHint": Record<string, never>;
+  "client.mindMap.dropMap": Record<string, never>;
   "client.mindMap.due": Record<string, never>;
   "client.mindMap.duplicate": Record<string, never>;
   "client.mindMap.duration": Record<string, never>;
@@ -100,8 +102,10 @@ export interface MessageParams20 {
   "client.mindMap.expandAll": Record<string, never>;
   "client.mindMap.export": Record<string, never>;
   "client.mindMap.exported": Record<string, never>;
+  "client.mindMap.exportingMap": Record<string, never>;
   "client.mindMap.exportMd": Record<string, never>;
   "client.mindMap.exportPng": Record<string, never>;
+  "client.mindMap.exportRmind": Record<string, never>;
   "client.mindMap.exportSheet": Record<string, never>;
   "client.mindMap.exportXmind": Record<string, never>;
   "client.mindMap.fileConflict": Record<string, never>;
@@ -130,6 +134,9 @@ export interface MessageParams20 {
   "client.mindMap.import": Record<string, never>;
   "client.mindMap.important": Record<string, never>;
   "client.mindMap.importFailed": Record<string, never>;
+  "client.mindMap.importMap": Record<string, never>;
+  "client.mindMap.importMapHint": Record<string, never>;
+  "client.mindMap.importMapSheets": Record<string, never>;
   "client.mindMap.importOutline": Record<string, never>;
   "client.mindMap.importSheets": { "count": string | number };
   "client.mindMap.importXmind": Record<string, never>;
@@ -160,9 +167,12 @@ export interface MessageParams20 {
   "client.mindMap.local": Record<string, never>;
   "client.mindMap.logic": Record<string, never>;
   "client.mindMap.lowercase": Record<string, never>;
+  "client.mindMap.mapFileTooLarge": Record<string, never>;
+  "client.mindMap.mapFileType": Record<string, never>;
   "client.mindMap.marker": Record<string, never>;
   "client.mindMap.medium": Record<string, never>;
   "client.mindMap.missing": Record<string, never>;
+  "client.mindMap.missingOriginals": Record<string, never>;
   "client.mindMap.mono": Record<string, never>;
   "client.mindMap.more": Record<string, never>;
   "client.mindMap.mountain": Record<string, never>;
@@ -190,14 +200,4 @@ export interface MessageParams20 {
   "client.mindMap.outlineEdit": Record<string, never>;
   "client.mindMap.outlineHint": Record<string, never>;
   "client.mindMap.outlineKeys": Record<string, never>;
-  "client.mindMap.outlineView": Record<string, never>;
-  "client.mindMap.palette": Record<string, never>;
-  "client.mindMap.parent": Record<string, never>;
-  "client.mindMap.paste": Record<string, never>;
-  "client.mindMap.pasteHint": Record<string, never>;
-  "client.mindMap.pasteSheet": Record<string, never>;
-  "client.mindMap.pasteStyle": Record<string, never>;
-  "client.mindMap.pending": Record<string, never>;
-  "client.mindMap.photo": Record<string, never>;
-  "client.mindMap.pill": Record<string, never>;
 }
