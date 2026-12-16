@@ -55,6 +55,7 @@
   "client.notes.shortcutReset": "恢复默认",
   "client.notes.shortcutSave": "保存",
   "client.notes.insertTable": "插入表格",
+  "client.notes.highlight": "高亮",
   "client.notes.tableRows": "行数（含表头）",
   "client.notes.tableColumns": "列数",
   "client.notes.tableInsert": "插入",

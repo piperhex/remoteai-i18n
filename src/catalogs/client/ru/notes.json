@@ -55,6 +55,7 @@
   "client.notes.shortcutReset": "Сбросить",
   "client.notes.shortcutSave": "Сохранить",
   "client.notes.insertTable": "Вставить таблицу",
+  "client.notes.highlight": "Выделить цветом",
   "client.notes.tableRows": "Строк с заголовком",
   "client.notes.tableColumns": "Столбцов",
   "client.notes.tableInsert": "Вставить",

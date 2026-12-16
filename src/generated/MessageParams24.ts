@@ -181,6 +181,7 @@ export interface MessageParams24 {
   "client.notes.exportFailed": Record<string, never>;
   "client.notes.fetching": Record<string, never>;
   "client.notes.fileType": Record<string, never>;
+  "client.notes.highlight": Record<string, never>;
   "client.notes.import": Record<string, never>;
   "client.notes.importFailed": Record<string, never>;
   "client.notes.importLimit": { "size": string | number };
@@ -199,5 +200,4 @@ export interface MessageParams24 {
   "client.notes.refresh": Record<string, never>;
   "client.notes.remote": { "version": string | number };
   "client.notes.retry": Record<string, never>;
-  "client.notes.saveNote": Record<string, never>;
 }

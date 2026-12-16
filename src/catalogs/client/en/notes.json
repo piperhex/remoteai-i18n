@@ -55,6 +55,7 @@
   "client.notes.shortcutReset": "Reset to defaults",
   "client.notes.shortcutSave": "Save",
   "client.notes.insertTable": "Insert table",
+  "client.notes.highlight": "Highlight",
   "client.notes.tableRows": "Rows incl. header",
   "client.notes.tableColumns": "Columns",
   "client.notes.tableInsert": "Insert",

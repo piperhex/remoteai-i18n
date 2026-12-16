@@ -55,6 +55,7 @@
   "client.notes.shortcutReset": "既定に戻す",
   "client.notes.shortcutSave": "保存",
   "client.notes.insertTable": "表を挿入",
+  "client.notes.highlight": "ハイライト",
   "client.notes.tableRows": "行数（見出しを含む）",
   "client.notes.tableColumns": "列数",
   "client.notes.tableInsert": "挿入",
