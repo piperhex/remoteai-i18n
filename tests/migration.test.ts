@@ -45,6 +45,7 @@ import groups from '../src/catalogs/client/zh/groups.json';
 import projectExplorer from '../src/catalogs/client/zh/projectExplorer.json';
 import projectPicker from '../src/catalogs/client/zh/projectPicker.json';
 import mappingHub from '../src/catalogs/client/zh/mappingHub.json';
+import portManager from '../src/catalogs/client/zh/portManager.json';
 import mappingEditor from '../src/catalogs/client/zh/mappingEditor.json';
 import mappingCertificate from '../src/catalogs/client/zh/mappingCertificate.json';
 import jsonPreview from '../src/catalogs/client/zh/jsonPreview.json';
@@ -122,6 +123,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(projectExplorer),
   ...Object.keys(projectPicker),
   ...Object.keys(mappingHub),
+  ...Object.keys(portManager),
   ...Object.keys(mappingEditor),
   ...Object.keys(mappingCertificate),
   ...Object.keys(jsonPreview),
