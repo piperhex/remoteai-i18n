@@ -15,6 +15,10 @@ export interface MessageParams25 {
   "client.notes.syncing": Record<string, never>;
   "client.notes.tableAbove": Record<string, never>;
   "client.notes.tableAfter": Record<string, never>;
+  "client.notes.tableAlignCenter": Record<string, never>;
+  "client.notes.tableAlignLeft": Record<string, never>;
+  "client.notes.tableAlignRight": Record<string, never>;
+  "client.notes.tableApply": Record<string, never>;
   "client.notes.tableBefore": Record<string, never>;
   "client.notes.tableBelow": Record<string, never>;
   "client.notes.tableColumns": Record<string, never>;
@@ -29,8 +33,12 @@ export interface MessageParams25 {
   "client.notes.tableLeft": Record<string, never>;
   "client.notes.tableLimit": { "limit": string | number };
   "client.notes.tableMenu": Record<string, never>;
+  "client.notes.tableMore": Record<string, never>;
+  "client.notes.tableResize": Record<string, never>;
   "client.notes.tableRight": Record<string, never>;
   "client.notes.tableRows": Record<string, never>;
+  "client.notes.tableShrink": Record<string, never>;
+  "client.notes.tableShrinkWarning": Record<string, never>;
   "client.notes.tableUnavailable": Record<string, never>;
   "client.notes.tableUp": Record<string, never>;
   "client.notes.title": Record<string, never>;
@@ -192,12 +200,4 @@ export interface MessageParams25 {
   "client.projectActions.removeTitle": Record<string, never>;
   "client.projectBrowser.10Seconds": Record<string, never>;
   "client.projectBrowser.1Second": Record<string, never>;
-  "client.projectBrowser.2Seconds": Record<string, never>;
-  "client.projectBrowser.5Seconds": Record<string, never>;
-  "client.projectBrowser.addedToDownloads": Record<string, never>;
-  "client.projectBrowser.aFileOrFolderAlreadyHasThisNameChooseAnother": Record<string, never>;
-  "client.projectBrowser.aFolderCannotBePlacedInsideItselfOrItsSubfolders": Record<string, never>;
-  "client.projectBrowser.autoSaveFiles": Record<string, never>;
-  "client.projectBrowser.backToFiles": Record<string, never>;
-  "client.projectBrowser.browseFiles": Record<string, never>;
 }
