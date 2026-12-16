@@ -189,6 +189,7 @@ export interface MessageParams24 {
   "client.notes.local": Record<string, never>;
   "client.notes.localOnly": Record<string, never>;
   "client.notes.missing": Record<string, never>;
+  "client.notes.modePair": Record<string, never>;
   "client.notes.newer": { "version": string | number };
   "client.notes.noResults": Record<string, never>;
   "client.notes.offline": Record<string, never>;
@@ -197,7 +198,6 @@ export interface MessageParams24 {
   "client.notes.refresh": Record<string, never>;
   "client.notes.remote": { "version": string | number };
   "client.notes.retry": Record<string, never>;
+  "client.notes.saveNote": Record<string, never>;
   "client.notes.saving": Record<string, never>;
-  "client.notes.search": Record<string, never>;
-  "client.notes.select": Record<string, never>;
 }
