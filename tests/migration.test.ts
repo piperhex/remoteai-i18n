@@ -19,6 +19,7 @@ import changeReview from '../src/catalogs/client/zh/changeReview.json';
 import discovery from '../src/catalogs/client/zh/discovery.json';
 import mindMap from '../src/catalogs/client/zh/mindMap.json';
 import notes from '../src/catalogs/client/zh/notes.json';
+import workbooks from '../src/catalogs/client/zh/workbooks.json';
 import deviceScreen from '../src/catalogs/client/zh/deviceScreen.json';
 import messageQueue from '../src/catalogs/client/zh/messageQueue.json';
 import ssh from '../src/catalogs/client/zh/ssh.json';
@@ -95,6 +96,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(discovery),
   ...Object.keys(mindMap),
   ...Object.keys(notes),
+  ...Object.keys(workbooks),
   ...Object.keys(deviceScreen),
   ...Object.keys(messageQueue),
   ...Object.keys(ssh),
