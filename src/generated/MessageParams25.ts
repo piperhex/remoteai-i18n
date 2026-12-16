@@ -192,6 +192,7 @@ export interface MessageParams25 {
   "client.portManager.owner": Record<string, never>;
   "client.portManager.pid": Record<string, never>;
   "client.portManager.port": { "port": string | number };
+  "client.portManager.portNumber": Record<string, never>;
   "client.portManager.protected": Record<string, never>;
   "client.portManager.protocol": Record<string, never>;
   "client.portManager.refresh": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams25 {
   "client.portManager.state": Record<string, never>;
   "client.portManager.title": Record<string, never>;
   "client.portManager.unknown": Record<string, never>;
-  "client.portManager.update": Record<string, never>;
 }
