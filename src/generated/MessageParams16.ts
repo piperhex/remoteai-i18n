@@ -58,6 +58,7 @@ export interface MessageParams16 {
   "client.filePreview.jsonLines": { "count": string | number };
   "client.filePreview.jsonPlainText": { "limit": string | number };
   "client.filePreview.openInBuiltInBrowser": Record<string, never>;
+  "client.filePreview.openInExternalApp": Record<string, never>;
   "client.filePreview.pdfDocumentPage": { "name": string | number; "page": string | number };
   "client.filePreview.pdfNavigation": Record<string, never>;
   "client.filePreview.pdfNoOutline": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams16 {
   "client.git.selectedFilesRolledBack": Record<string, never>;
   "client.git.selectFilesAndWriteACommitMessage": Record<string, never>;
   "client.git.selectingARemoteBranchCreatesALocalBranchWithThe": Record<string, never>;
-  "client.git.setATrackedBranchOnYourComputerFirst": Record<string, never>;
 }

@@ -3,5 +3,6 @@
   "client.filePreview.tooLarge": "このファイルは 64 MB を超えています。ダウンロードしてご確認ください。",
   "client.filePreview.unavailable": "現在このファイルをプレビューできません。ダウンロードしてご確認ください。",
   "client.filePreview.pdfUnavailable": "この PDF を開けませんでした。ダウンロードして PDF リーダーで開いてください。",
-  "client.filePreview.openInBuiltInBrowser": "内蔵ブラウザで開く"
+  "client.filePreview.openInBuiltInBrowser": "内蔵ブラウザで開く",
+  "client.filePreview.openInExternalApp": "外部アプリで開く"
 }
