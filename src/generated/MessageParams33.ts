@@ -11,6 +11,7 @@ export interface MessageParams33 {
   "client.workbooks.cancel": Record<string, never>;
   "client.workbooks.changed": Record<string, never>;
   "client.workbooks.confirmDelete": { "name": string | number };
+  "client.workbooks.confirmSyncedDelete": { "name": string | number };
   "client.workbooks.conflict": Record<string, never>;
   "client.workbooks.copy": { "name": string | number };
   "client.workbooks.create": Record<string, never>;
@@ -20,6 +21,7 @@ export interface MessageParams33 {
   "client.workbooks.empty": Record<string, never>;
   "client.workbooks.export": Record<string, never>;
   "client.workbooks.exportFailed": Record<string, never>;
+  "client.workbooks.fetching": Record<string, never>;
   "client.workbooks.file": Record<string, never>;
   "client.workbooks.fileType": Record<string, never>;
   "client.workbooks.function.AVERAGE": Record<string, never>;
@@ -53,14 +55,25 @@ export interface MessageParams33 {
   "client.workbooks.function.YEAR": Record<string, never>;
   "client.workbooks.import": Record<string, never>;
   "client.workbooks.importFailed": Record<string, never>;
+  "client.workbooks.invalid": Record<string, never>;
+  "client.workbooks.latest": Record<string, never>;
   "client.workbooks.loadFailed": Record<string, never>;
+  "client.workbooks.local": Record<string, never>;
   "client.workbooks.localOnly": Record<string, never>;
   "client.workbooks.menu": Record<string, never>;
+  "client.workbooks.missing": Record<string, never>;
   "client.workbooks.more": Record<string, never>;
   "client.workbooks.name": Record<string, never>;
+  "client.workbooks.newer": Record<string, never>;
   "client.workbooks.noResults": Record<string, never>;
+  "client.workbooks.offline": Record<string, never>;
   "client.workbooks.opening": Record<string, never>;
+  "client.workbooks.pending": Record<string, never>;
+  "client.workbooks.privacy": Record<string, never>;
   "client.workbooks.redo": Record<string, never>;
+  "client.workbooks.refresh": Record<string, never>;
+  "client.workbooks.remote": Record<string, never>;
+  "client.workbooks.removed": Record<string, never>;
   "client.workbooks.rename": Record<string, never>;
   "client.workbooks.retry": Record<string, never>;
   "client.workbooks.save": Record<string, never>;
@@ -73,6 +86,7 @@ export interface MessageParams33 {
   "client.workbooks.tooLarge": { "size": string | number };
   "client.workbooks.undo": Record<string, never>;
   "client.workbooks.untitled": { "number": string | number };
+  "client.workbooks.updateAvailable": Record<string, never>;
   "client.workspaceActions.accountUpdatesAreUnavailableReopenThePageToRetry": Record<string, never>;
   "client.workspaceActions.alreadyOpenInAnotherWorktree": Record<string, never>;
   "client.workspaceActions.archivedConversations": Record<string, never>;
@@ -186,18 +200,4 @@ export interface MessageParams33 {
   "client.workspaceActions.thisFileIsLongTheRemainingContentIsShownAs": Record<string, never>;
   "client.workspaceActions.thisImageCannotBeDisplayedRightNow": Record<string, never>;
   "client.workspaceActions.thisPageCannotBeDisplayedRightNowRetryOrOpen": Record<string, never>;
-  "client.workspaceActions.thisPdfCannotBePreviewedRightNowOpenItUsing": Record<string, never>;
-  "client.workspaceActions.toolContent": Record<string, never>;
-  "client.workspaceActions.tryAnotherKeyword": Record<string, never>;
-  "client.workspaceActions.typeAMessageOrToChooseASkill": Record<string, never>;
-  "client.workspaceActions.uncommitted": Record<string, never>;
-  "client.workspaceActions.undoChanges": Record<string, never>;
-  "client.workspaceActions.undoChangesFromThisTurn": Record<string, never>;
-  "client.workspaceActions.undoChangesFromThisTurn.fc1ee9": Record<string, never>;
-  "client.workspaceActions.undoing": Record<string, never>;
-  "client.workspaceActions.useAddFileToSelectTheseFiles": Record<string, never>;
-  "client.workspaceActions.waitForTheCurrentTaskAndQueuedMessagesToFinish": Record<string, never>;
-  "client.workspaceActions.waitingToConnectToTheComputer": Record<string, never>;
-  "client.workspaceActions.webPreview": Record<string, never>;
-  "client.workspaceActions.workLocation": Record<string, never>;
 }
