@@ -1,0 +1,21 @@
+{
+  "client.totpBinding.official": "Official ChatGPT account",
+  "client.totpBinding.custom": "Custom",
+  "client.totpBinding.email": "ChatGPT sign-in email",
+  "client.totpBinding.hint": "When you add a ChatGPT account with this email, you’ll be asked to save the key in its notes.",
+  "client.totpBinding.readOnly": "Read-only account",
+  "client.totpBinding.deleteCopy": "Delete the standalone key? The copy in account notes will be kept.",
+  "client.totpBinding.invalidEmail": "Enter a valid ChatGPT sign-in email.",
+  "client.totpBinding.mismatch": "The email in the key differs from the one you entered. Check both before saving.",
+  "client.totpBinding.unsupported": "Account notes support only SHA1, 6 digits and 30 seconds. Choose Custom to keep other settings.",
+  "client.totpBinding.pending": "Pending link",
+  "client.totpBinding.bound": "Linked to account",
+  "client.totpBinding.occupied": "Account has another key",
+  "client.totpBinding.ambiguous": "Multiple matches for this email. Check the accounts and keys.",
+  "client.totpBinding.title": "Link 2FA key?",
+  "client.totpBinding.message": "Also save this key in the notes for the ChatGPT account {email}? Your standalone key will be kept.",
+  "client.totpBinding.confirm": "Link key",
+  "client.totpBinding.keep": "Keep separate",
+  "client.totpBinding.failed": "Couldn’t link the key. Your standalone key is safe. Check the account and try again.",
+  "client.totpBinding.saved": "2FA key linked to your ChatGPT account."
+}

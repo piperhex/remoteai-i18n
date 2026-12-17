@@ -1,0 +1,21 @@
+{
+  "client.totpBinding.official": "ChatGPT 公式アカウント",
+  "client.totpBinding.custom": "カスタム",
+  "client.totpBinding.email": "ChatGPT のログインメールアドレス",
+  "client.totpBinding.hint": "同じメールアドレスの ChatGPT アカウントが追加されると、メモにキーを保存するか確認します。",
+  "client.totpBinding.readOnly": "読み取り専用アカウント",
+  "client.totpBinding.deleteCopy": "単独のキーを削除しますか？アカウントのメモにあるキーは残ります。",
+  "client.totpBinding.invalidEmail": "有効な ChatGPT のログインメールアドレスを入力してください。",
+  "client.totpBinding.mismatch": "キー内のメールアドレスが入力内容と異なります。確認してから保存してください。",
+  "client.totpBinding.unsupported": "アカウントのメモは SHA1、6 桁、30 秒の設定のみ対応しています。他の設定を使うには「カスタム」を選んでください。",
+  "client.totpBinding.pending": "未連携",
+  "client.totpBinding.bound": "連携済み",
+  "client.totpBinding.occupied": "別のキーを登録済み",
+  "client.totpBinding.ambiguous": "同じメールアドレスの候補が複数あります。アカウントとキーを確認してください。",
+  "client.totpBinding.title": "2FA キーを連携しますか？",
+  "client.totpBinding.message": "このキーを ChatGPT アカウント {email} のメモにも保存しますか？元のキーは 2FA ページに残ります。",
+  "client.totpBinding.confirm": "連携する",
+  "client.totpBinding.keep": "連携しない",
+  "client.totpBinding.failed": "連携できませんでした。元のキーは残っています。アカウントを確認してもう一度お試しください。",
+  "client.totpBinding.saved": "2FA キーを ChatGPT アカウントに連携しました。"
+}

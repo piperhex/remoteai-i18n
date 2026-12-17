@@ -1,0 +1,21 @@
+{
+  "client.totpBinding.official": "官方 ChatGPT 账户",
+  "client.totpBinding.custom": "自定义",
+  "client.totpBinding.email": "ChatGPT 登录邮箱",
+  "client.totpBinding.hint": "添加同一邮箱的 ChatGPT 账户后，会询问你是否将密钥保存到账户备注。",
+  "client.totpBinding.readOnly": "账户为只读",
+  "client.totpBinding.deleteCopy": "只删除独立密钥？账户备注中的密钥会保留。",
+  "client.totpBinding.invalidEmail": "请输入有效的 ChatGPT 登录邮箱。",
+  "client.totpBinding.mismatch": "密钥中的邮箱与填写的邮箱不同，请核对后再保存。",
+  "client.totpBinding.unsupported": "账户备注只支持 SHA1、6 位、30 秒。要保留其他设置，请选择自定义服务。",
+  "client.totpBinding.pending": "待绑定",
+  "client.totpBinding.bound": "已绑定账户",
+  "client.totpBinding.occupied": "账户已有其他密钥",
+  "client.totpBinding.ambiguous": "同一邮箱有多条记录，无法确定绑定对象",
+  "client.totpBinding.title": "绑定 2FA 密钥？",
+  "client.totpBinding.message": "要将这枚密钥同时保存到 ChatGPT 账户 {email} 的备注中吗？独立密钥会保留。",
+  "client.totpBinding.confirm": "绑定",
+  "client.totpBinding.keep": "保持独立",
+  "client.totpBinding.failed": "未能绑定。独立密钥已保留，请检查账户后重试。",
+  "client.totpBinding.saved": "2FA 密钥已绑定到 ChatGPT 账户。"
+}

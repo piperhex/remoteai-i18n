@@ -21,6 +21,7 @@ import mindMap from '../src/catalogs/client/zh/mindMap.json';
 import boards from '../src/catalogs/client/zh/boards.json';
 import notes from '../src/catalogs/client/zh/notes.json';
 import workbooks from '../src/catalogs/client/zh/workbooks.json';
+import totpBinding from '../src/catalogs/client/zh/totpBinding.json';
 import deviceScreen from '../src/catalogs/client/zh/deviceScreen.json';
 import messageQueue from '../src/catalogs/client/zh/messageQueue.json';
 import ssh from '../src/catalogs/client/zh/ssh.json';
@@ -100,6 +101,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(boards),
   ...Object.keys(notes),
   ...Object.keys(workbooks),
+  ...Object.keys(totpBinding),
   ...Object.keys(deviceScreen),
   ...Object.keys(messageQueue),
   ...Object.keys(ssh),
@@ -170,6 +172,17 @@ it('preserves the complete pre-migration Chinese, English and Russian copy', () 
       .sort((a, b) => a[0].localeCompare(b[0], 'en'));
     expect(createHash('sha256').update(JSON.stringify(entries)).digest('hex'))
       .toBe(baselines[module as keyof typeof baselines]);
+  }
+});
+
+it('switches the offline authenticator prompt without changing the account email', () => {
+  const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
+  const email = 'user+test@example.test';
+  for (const locale of enabledLanguages) {
+    app.setLocale(locale);
+    expect(app.t('client.totpBinding.official')).toContain('ChatGPT');
+    expect(app.t('client.totpBinding.message', { email })).toContain(email);
   }
 });
 

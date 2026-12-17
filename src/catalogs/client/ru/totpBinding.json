@@ -1,0 +1,21 @@
+{
+  "client.totpBinding.official": "Официальный аккаунт ChatGPT",
+  "client.totpBinding.custom": "Другой сервис",
+  "client.totpBinding.email": "Почта для входа в ChatGPT",
+  "client.totpBinding.hint": "При добавлении аккаунта ChatGPT с этой почтой мы предложим сохранить ключ в заметках аккаунта.",
+  "client.totpBinding.readOnly": "Аккаунт только для чтения",
+  "client.totpBinding.deleteCopy": "Удалить отдельный ключ? Ключ в заметках аккаунта сохранится.",
+  "client.totpBinding.invalidEmail": "Введите действительный адрес почты для входа в ChatGPT.",
+  "client.totpBinding.mismatch": "Почта в ключе не совпадает с указанной. Проверьте адрес перед сохранением.",
+  "client.totpBinding.unsupported": "Для заметок аккаунта поддерживаются только SHA1, 6 цифр и 30 секунд. Для других настроек выберите «Другой сервис».",
+  "client.totpBinding.pending": "Ожидает привязки",
+  "client.totpBinding.bound": "Аккаунт привязан",
+  "client.totpBinding.occupied": "В аккаунте уже есть другой ключ",
+  "client.totpBinding.ambiguous": "Для этой почты найдено несколько записей. Проверьте аккаунты и ключи.",
+  "client.totpBinding.title": "Привязать ключ 2FA?",
+  "client.totpBinding.message": "Сохранить этот ключ также в заметках аккаунта ChatGPT {email}? Отдельный ключ останется доступен.",
+  "client.totpBinding.confirm": "Привязать",
+  "client.totpBinding.keep": "Оставить отдельно",
+  "client.totpBinding.failed": "Не удалось привязать ключ. Отдельный ключ сохранён. Проверьте аккаунт и повторите попытку.",
+  "client.totpBinding.saved": "Ключ 2FA привязан к аккаунту ChatGPT."
+}
