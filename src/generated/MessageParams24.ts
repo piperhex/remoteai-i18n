@@ -196,8 +196,8 @@ export interface MessageParams24 {
   "client.notes.bodyHint": Record<string, never>;
   "client.notes.cancel": Record<string, never>;
   "client.notes.changed": Record<string, never>;
+  "client.notes.collapseAll": Record<string, never>;
   "client.notes.confirmDelete": Record<string, never>;
   "client.notes.conflict": Record<string, never>;
   "client.notes.conflictTitle": { "title": string | number };
-  "client.notes.copied": Record<string, never>;
 }
