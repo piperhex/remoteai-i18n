@@ -1,0 +1,17 @@
+{
+  "client.runningAgents.title": "Подагенты",
+  "client.runningAgents.average": "Средняя скорость вывода подагентов, для которых есть замеры.",
+  "client.runningAgents.tools": "Вызовы {count}",
+  "client.runningAgents.files": "Файлы {count}",
+  "client.runningAgents.tokens": "{value} ток.",
+  "client.runningAgents.elapsed": "Время работы",
+  "client.runningAgents.speed": "Скорость вывода",
+  "client.runningAgents.activity": "Последнее действие",
+  "client.runningAgents.edits": "Изменённые файлы",
+  "client.runningAgents.more": "Ещё {count}",
+  "client.runningAgents.usage": "Расход токенов",
+  "client.runningAgents.details": "Подробности работы {name}",
+  "client.runningAgents.loading": "Запуск",
+  "client.runningAgents.waiting": "Ожидание ввода",
+  "client.runningAgents.stale": "Обновление приостановлено. Показаны последние данные."
+}

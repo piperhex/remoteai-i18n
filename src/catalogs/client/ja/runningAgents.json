@@ -1,0 +1,17 @@
+{
+  "client.runningAgents.title": "サブエージェント",
+  "client.runningAgents.average": "速度を計測できたサブエージェントの平均出力速度です。",
+  "client.runningAgents.tools": "ツール使用 {count} 回",
+  "client.runningAgents.files": "{count} ファイル",
+  "client.runningAgents.tokens": "{value} トークン",
+  "client.runningAgents.elapsed": "経過時間",
+  "client.runningAgents.speed": "出力速度",
+  "client.runningAgents.activity": "最新の進捗",
+  "client.runningAgents.edits": "変更したファイル",
+  "client.runningAgents.more": "ほか {count} ファイル",
+  "client.runningAgents.usage": "トークン使用量",
+  "client.runningAgents.details": "{name} の詳細を表示",
+  "client.runningAgents.loading": "起動中",
+  "client.runningAgents.waiting": "入力待ち",
+  "client.runningAgents.stale": "更新が中断されたため、前回の進捗を表示しています。"
+}

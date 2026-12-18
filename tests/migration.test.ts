@@ -31,6 +31,7 @@ import downloadTiming from '../src/catalogs/client/zh/downloadTiming.json';
 import downloadWorkspace from '../src/catalogs/client/zh/downloadWorkspace.json';
 import browserDownloads from '../src/catalogs/client/zh/browserDownloads.json';
 import commandMetrics from '../src/catalogs/client/zh/commandMetrics.json';
+import runningAgents from '../src/catalogs/client/zh/runningAgents.json';
 import requestErrors from '../src/catalogs/client/zh/requestErrors.json';
 import chatQuota from '../src/catalogs/client/zh/chatQuota.json';
 import chatCredits from '../src/catalogs/client/zh/chatCredits.json';
@@ -112,6 +113,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(downloadWorkspace),
   ...Object.keys(browserDownloads),
   ...Object.keys(commandMetrics),
+  ...Object.keys(runningAgents),
   ...Object.keys(requestErrors),
   ...Object.keys(chatQuota),
   ...Object.keys(chatCredits),
@@ -174,6 +176,19 @@ it('preserves the complete pre-migration Chinese, English and Russian copy', () 
       .sort((a, b) => a[0].localeCompare(b[0], 'en'));
     expect(createHash('sha256').update(JSON.stringify(entries)).digest('hex'))
       .toBe(baselines[module as keyof typeof baselines]);
+  }
+});
+
+it('switches the offline subagent panel without translating agent names or losing quantities', () => {
+  const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
+  for (const locale of enabledLanguages) {
+    app.setLocale(locale);
+    expect(app.t('client.runningAgents.title')).toBe(client[locale]['client.runningAgents.title']);
+    expect(app.t('client.runningAgents.details', { name: 'frontend_{name}' })).toContain('frontend_{name}');
+    expect(app.t('client.runningAgents.tools', { count: 12 })).toContain('12');
+    expect(app.t('client.runningAgents.files', { count: 3 })).toContain('3');
+    expect(app.t('client.runningAgents.tokens', { value: '18.2k' })).toContain('18.2k');
   }
 });
 

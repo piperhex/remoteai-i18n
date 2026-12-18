@@ -1,0 +1,17 @@
+{
+  "client.runningAgents.title": "Subagents",
+  "client.runningAgents.average": "Average output speed across subagents with measured speeds.",
+  "client.runningAgents.tools": "Tool calls {count}",
+  "client.runningAgents.files": "Files {count}",
+  "client.runningAgents.tokens": "{value} tokens",
+  "client.runningAgents.elapsed": "Elapsed",
+  "client.runningAgents.speed": "Output speed",
+  "client.runningAgents.activity": "Latest update",
+  "client.runningAgents.edits": "Files changed",
+  "client.runningAgents.more": "+{count} more",
+  "client.runningAgents.usage": "Token usage",
+  "client.runningAgents.details": "View details for {name}",
+  "client.runningAgents.loading": "Starting",
+  "client.runningAgents.waiting": "Waiting for input",
+  "client.runningAgents.stale": "Updates paused. Showing the last known progress."
+}

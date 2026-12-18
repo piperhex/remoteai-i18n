@@ -1,0 +1,17 @@
+{
+  "client.runningAgents.title": "子 Agent",
+  "client.runningAgents.average": "子 Agent 平均输出速度，仅统计有速度数据的任务。",
+  "client.runningAgents.tools": "{count} 次工具调用",
+  "client.runningAgents.files": "{count} 个文件",
+  "client.runningAgents.tokens": "{value} Tokens",
+  "client.runningAgents.elapsed": "已用时间",
+  "client.runningAgents.speed": "输出速度",
+  "client.runningAgents.activity": "最近动态",
+  "client.runningAgents.edits": "修改的文件",
+  "client.runningAgents.more": "另有 {count} 个文件",
+  "client.runningAgents.usage": "Token 用量",
+  "client.runningAgents.details": "查看 {name} 的详情",
+  "client.runningAgents.loading": "正在启动",
+  "client.runningAgents.waiting": "等待输入",
+  "client.runningAgents.stale": "更新中断，暂时显示上次的进度。"
+}
