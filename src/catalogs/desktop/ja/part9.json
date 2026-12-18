@@ -1,4 +1,10 @@
 {
+  "browser.setDefault": "既定のブラウザーに設定",
+  "browser.isDefault": "既定のブラウザーに設定済み",
+  "browser.defaultFailed": "既定のブラウザーを変更できません。システム設定で Remote AI を選んでください。",
+  "desktopOpen.copy": "コピーを開きました。編集しても元のファイルは変わりません。",
+  "desktopOpen.failed": "ファイルを開けません。ファイルが存在し、読み取り可能か確認してください。",
+  "desktopOpen.tooLarge": "ファイルが大きすぎるため開けません。",
   "cloudLogin.sessionExpired": "クラウドログインが有効期限を過ぎました。同期を続けるには、もう一度ログインしてください。",
   "cloudLogin.verificationCode": "メールの確認コード",
   "cloudLogin.verificationCodePlaceholder": "6桁コード",

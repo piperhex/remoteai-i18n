@@ -1,4 +1,10 @@
 {
+  "browser.setDefault": "设置为默认浏览器",
+  "browser.isDefault": "已是默认浏览器",
+  "browser.defaultFailed": "无法设置默认浏览器，请在系统设置中选择 Remote AI。",
+  "desktopOpen.copy": "已打开副本，编辑不会改动原文件。",
+  "desktopOpen.failed": "无法打开文件，请检查文件是否存在且可读取。",
+  "desktopOpen.tooLarge": "文件太大，无法打开。",
   "cloudLogin.sessionExpired": "云端登录已过期，请重新登录后继续同步。",
   "cloudLogin.verificationCode": "邮箱验证码",
   "cloudLogin.verificationCodePlaceholder": "6 位数字验证码",

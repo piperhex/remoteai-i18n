@@ -1,4 +1,10 @@
 {
+  "browser.setDefault": "Сделать браузером по умолчанию",
+  "browser.isDefault": "Уже используется по умолчанию",
+  "browser.defaultFailed": "Не удалось сменить браузер. Выберите Remote AI в настройках системы.",
+  "desktopOpen.copy": "Открыта копия. Изменения не затронут исходный файл.",
+  "desktopOpen.failed": "Не удалось открыть файл. Проверьте, существует ли он и доступен ли для чтения.",
+  "desktopOpen.tooLarge": "Файл слишком большой для открытия.",
   "cloudLogin.sessionExpired": "Сеанс облачного аккаунта истёк. Войдите снова, чтобы продолжить синхронизацию.",
   "cloudLogin.verificationCode": "Код подтверждения из письма",
   "cloudLogin.verificationCodePlaceholder": "6-значный код",

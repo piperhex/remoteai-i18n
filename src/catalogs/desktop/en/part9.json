@@ -1,4 +1,10 @@
 {
+  "browser.setDefault": "Set as default browser",
+  "browser.isDefault": "Already the default browser",
+  "browser.defaultFailed": "Couldn’t set the default browser. Choose Remote AI in system settings.",
+  "desktopOpen.copy": "Opened a copy. Your edits won’t change the original.",
+  "desktopOpen.failed": "Couldn’t open the file. Check that it exists and is readable.",
+  "desktopOpen.tooLarge": "This file is too large to open.",
   "cloudLogin.sessionExpired": "Your cloud login has expired. Sign in again to continue synchronization.",
   "cloudLogin.verificationCode": "Email verification code",
   "cloudLogin.verificationCodePlaceholder": "6-digit code",

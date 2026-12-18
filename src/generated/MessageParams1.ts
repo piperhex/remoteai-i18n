@@ -87,6 +87,9 @@ export interface MessageParams1 {
   "autoReset.search": Record<string, never>;
   "autoReset.singleHint": Record<string, never>;
   "autoReset.title": Record<string, never>;
+  "browser.defaultFailed": Record<string, never>;
+  "browser.isDefault": Record<string, never>;
+  "browser.setDefault": Record<string, never>;
   "bubble.refreshAccounts": Record<string, never>;
   "bubble.refreshingAccounts": Record<string, never>;
   "bubble.refreshingUsage": Record<string, never>;
@@ -197,7 +200,4 @@ export interface MessageParams1 {
   "client.accountUsage.invalidRequestSelectAnAccountAgain": Record<string, never>;
   "client.accountUsage.noComputersAreOnlineOpenRemoteAiOnYourComputer": Record<string, never>;
   "client.accountUsage.quotaWasConsumedButUsageCouldNotBeRefreshedRefresh": Record<string, never>;
-  "client.accountUsage.theComputerDisconnectedPleaseReconnect": Record<string, never>;
-  "client.accountUsage.theComputerHasNotConfirmedConsumptionCheckUsageBeforeConsuming": Record<string, never>;
-  "client.accountUsage.theComputerHasNotConfirmedTheResultRefreshUsageBefore": Record<string, never>;
 }
