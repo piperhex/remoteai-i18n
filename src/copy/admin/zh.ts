@@ -7,5 +7,6 @@ import { zh as browserHome } from './browserHome';
 import { zh as browserExtensions } from './browserExtensions';
 import { zh as fileSharing } from './fileSharing';
 import { zh as browserAgents } from './browserAgents';
-export default { ...mailboxPush, ...mailboxOAuth, ...browserAgents, ...browserExtensions,
+import { zh as discoveryClicks } from './discoveryClicks';
+export default { ...discoveryClicks, ...mailboxPush, ...mailboxOAuth, ...browserAgents, ...browserExtensions,
   ...part1, ...part2, ...part3, ...browserHome, ...fileSharing };

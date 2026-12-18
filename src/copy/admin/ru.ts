@@ -4,7 +4,8 @@ import { ru as browserHome } from './browserHome';
 import { ru as browserExtensions } from './browserExtensions';
 import { ru as fileSharing } from './fileSharing';
 import { ru as browserAgents } from './browserAgents';
-export default { ...mailboxPush, ...mailboxOAuth, ...browserAgents, ...browserExtensions,
+import { ru as discoveryClicks } from './discoveryClicks';
+export default { ...discoveryClicks, ...mailboxPush, ...mailboxOAuth, ...browserAgents, ...browserExtensions,
   ...browserHome,
   ...fileSharing,
   "app.subtitle": "Консоль управления",
