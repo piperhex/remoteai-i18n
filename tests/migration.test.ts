@@ -18,6 +18,7 @@ import gitActivity from '../src/catalogs/client/zh/gitActivity.json';
 import changeReview from '../src/catalogs/client/zh/changeReview.json';
 import discovery from '../src/catalogs/client/zh/discovery.json';
 import mindMap from '../src/catalogs/client/zh/mindMap.json';
+import library from '../src/catalogs/client/zh/library.json';
 import boards from '../src/catalogs/client/zh/boards.json';
 import notes from '../src/catalogs/client/zh/notes.json';
 import workbooks from '../src/catalogs/client/zh/workbooks.json';
@@ -98,6 +99,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(changeReview),
   ...Object.keys(discovery),
   ...Object.keys(mindMap),
+  ...Object.keys(library),
   ...Object.keys(boards),
   ...Object.keys(notes),
   ...Object.keys(workbooks),

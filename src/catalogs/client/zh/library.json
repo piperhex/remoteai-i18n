@@ -1,0 +1,13 @@
+{
+  "client.library.deleteContents": "将永久删除此文件夹及其中的所有子文件夹和文件。",
+  "client.library.deleteSyncedContents": "同步后，所有设备都会删除此文件夹及其中的所有子文件夹和文件。此操作无法撤销。",
+  "client.library.folderChanged": "文件夹或其中的文件已更改，请检查后重试。",
+  "client.library.folderUnavailable": "暂时无法删除此文件夹。请先打开其中尚未下载的文件，并处理有冲突的更改。",
+  "client.boards.select": "选择或新建画板",
+  "client.mindMap.searchFiles": "搜索导图名称",
+  "client.mindMap.selectFile": "选择或新建思维导图",
+  "client.mindMap.emptyFiles": "还没有思维导图",
+  "client.mindMap.noFilesFound": "没有找到相关导图",
+  "client.mindMap.localOnly": "导图只保存在本机。请定期导出备份。",
+  "client.mindMap.fileSync": "导图会同步到账号。附件原件保存在你的设备上。"
+}

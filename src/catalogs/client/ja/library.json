@@ -1,0 +1,13 @@
+{
+  "client.library.deleteContents": "このフォルダーと中のファイル、サブフォルダーをすべて削除します。この操作は元に戻せません。",
+  "client.library.deleteSyncedContents": "同期すると、すべての端末からこのフォルダーと中のファイル、サブフォルダーが削除されます。この操作は元に戻せません。",
+  "client.library.folderChanged": "フォルダーまたはその中身が変更されました。内容を確認して、もう一度お試しください。",
+  "client.library.folderUnavailable": "このフォルダーはまだ削除できません。未ダウンロードのファイルを開き、変更の競合があれば解決してください。",
+  "client.boards.select": "ボードを選択または作成",
+  "client.mindMap.searchFiles": "マップ名で検索",
+  "client.mindMap.selectFile": "マインドマップを選択または作成",
+  "client.mindMap.emptyFiles": "マインドマップはまだありません",
+  "client.mindMap.noFilesFound": "一致するマップがありません",
+  "client.mindMap.localOnly": "マップはこの端末にのみ保存されます。定期的にエクスポートしてバックアップしてください。",
+  "client.mindMap.fileSync": "マップはアカウントに同期されます。添付ファイルの原本はお使いの端末に保存されます。"
+}

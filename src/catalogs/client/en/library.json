@@ -1,0 +1,13 @@
+{
+  "client.library.deleteContents": "This folder and all files and subfolders inside it will be permanently deleted.",
+  "client.library.deleteSyncedContents": "After sync, this folder and all files and subfolders inside it will be permanently deleted from all devices.",
+  "client.library.folderChanged": "The folder or its contents have changed. Review them and try again.",
+  "client.library.folderUnavailable": "This folder can’t be deleted yet. Open any files that haven’t been downloaded and resolve any conflicting changes first.",
+  "client.boards.select": "Select or create a board",
+  "client.mindMap.searchFiles": "Search maps by name",
+  "client.mindMap.selectFile": "Select or create a mind map",
+  "client.mindMap.emptyFiles": "No mind maps yet",
+  "client.mindMap.noFilesFound": "No matching mind maps",
+  "client.mindMap.localOnly": "Maps are stored only on this device. Export backups regularly.",
+  "client.mindMap.fileSync": "Maps sync to your account. Original attachments stay on your devices."
+}

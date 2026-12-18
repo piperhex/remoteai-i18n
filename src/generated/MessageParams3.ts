@@ -90,6 +90,7 @@ export interface MessageParams3 {
   "client.boards.retry": Record<string, never>;
   "client.boards.saving": Record<string, never>;
   "client.boards.search": Record<string, never>;
+  "client.boards.select": Record<string, never>;
   "client.boards.storage": Record<string, never>;
   "client.boards.title": Record<string, never>;
   "client.boards.titleHint": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams3 {
   "client.chat.connectNow": Record<string, never>;
   "client.chat.connectToReferenceConversations": Record<string, never>;
   "client.chat.connectToSendAMessage": Record<string, never>;
-  "client.chat.connectToViewTodaySUsage": Record<string, never>;
 }
