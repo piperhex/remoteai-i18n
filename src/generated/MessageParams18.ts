@@ -58,8 +58,10 @@ export interface MessageParams18 {
   "client.keyring.title": Record<string, never>;
   "client.keyring.unlock": Record<string, never>;
   "client.keyring.unlockDetail": Record<string, never>;
+  "client.library.collapseFileList": Record<string, never>;
   "client.library.deleteContents": Record<string, never>;
   "client.library.deleteSyncedContents": Record<string, never>;
+  "client.library.expandFileList": Record<string, never>;
   "client.library.folderChanged": Record<string, never>;
   "client.library.folderUnavailable": Record<string, never>;
   "client.lounge.about": Record<string, never>;
@@ -198,6 +200,4 @@ export interface MessageParams18 {
   "client.lounge.muteNotifications": Record<string, never>;
   "client.lounge.myAccount": Record<string, never>;
   "client.lounge.nameAutosaveHint": Record<string, never>;
-  "client.lounge.nameInvalid": { "limit": string | number };
-  "client.lounge.nameLimit": { "limit": string | number };
 }

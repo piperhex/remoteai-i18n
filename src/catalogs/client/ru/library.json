@@ -1,4 +1,6 @@
 {
+  "client.library.collapseFileList": "Свернуть список файлов",
+  "client.library.expandFileList": "Развернуть список файлов",
   "client.library.deleteContents": "Папка, все вложенные папки и файлы будут удалены без возможности восстановления.",
   "client.library.deleteSyncedContents": "После синхронизации папка, все вложенные папки и файлы будут безвозвратно удалены со всех устройств.",
   "client.library.folderChanged": "Папка или её содержимое изменились. Проверьте их и повторите попытку.",

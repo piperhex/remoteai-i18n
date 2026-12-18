@@ -1,4 +1,6 @@
 {
+  "client.library.collapseFileList": "Collapse file list",
+  "client.library.expandFileList": "Expand file list",
   "client.library.deleteContents": "This folder and all files and subfolders inside it will be permanently deleted.",
   "client.library.deleteSyncedContents": "After sync, this folder and all files and subfolders inside it will be permanently deleted from all devices.",
   "client.library.folderChanged": "The folder or its contents have changed. Review them and try again.",

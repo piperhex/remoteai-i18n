@@ -1,4 +1,6 @@
 {
+  "client.library.collapseFileList": "ファイル一覧を折りたたむ",
+  "client.library.expandFileList": "ファイル一覧を展開",
   "client.library.deleteContents": "このフォルダーと中のファイル、サブフォルダーをすべて削除します。この操作は元に戻せません。",
   "client.library.deleteSyncedContents": "同期すると、すべての端末からこのフォルダーと中のファイル、サブフォルダーが削除されます。この操作は元に戻せません。",
   "client.library.folderChanged": "フォルダーまたはその中身が変更されました。内容を確認して、もう一度お試しください。",

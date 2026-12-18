@@ -1,4 +1,6 @@
 {
+  "client.library.collapseFileList": "收起文件列表",
+  "client.library.expandFileList": "展开文件列表",
   "client.library.deleteContents": "将永久删除此文件夹及其中的所有子文件夹和文件。",
   "client.library.deleteSyncedContents": "同步后，所有设备都会删除此文件夹及其中的所有子文件夹和文件。此操作无法撤销。",
   "client.library.folderChanged": "文件夹或其中的文件已更改，请检查后重试。",
