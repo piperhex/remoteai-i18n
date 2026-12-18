@@ -1,6 +1,6 @@
 {
-  "client.runningAgents.title": "子 Agent",
-  "client.runningAgents.average": "子 Agent 平均输出速度，仅统计有速度数据的任务。",
+  "client.runningAgents.title": "SubAgents",
+  "client.runningAgents.average": "平均输出速度，仅统计有速度数据的任务。",
   "client.runningAgents.tools": "{count} 次工具调用",
   "client.runningAgents.files": "{count} 个文件",
   "client.runningAgents.tokens": "{value} Tokens",

@@ -1,5 +1,5 @@
 {
-  "client.runningAgents.title": "サブエージェント",
+  "client.runningAgents.title": "SubAgents",
   "client.runningAgents.average": "速度を計測できたサブエージェントの平均出力速度です。",
   "client.runningAgents.tools": "ツール使用 {count} 回",
   "client.runningAgents.files": "{count} ファイル",

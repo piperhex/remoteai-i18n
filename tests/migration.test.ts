@@ -184,7 +184,7 @@ it('switches the offline subagent panel without translating agent names or losin
   const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
   for (const locale of enabledLanguages) {
     app.setLocale(locale);
-    expect(app.t('client.runningAgents.title')).toBe(client[locale]['client.runningAgents.title']);
+    expect(app.t('client.runningAgents.title')).toBe('SubAgents');
     expect(app.t('client.runningAgents.details', { name: 'frontend_{name}' })).toContain('frontend_{name}');
     expect(app.t('client.runningAgents.tools', { count: 12 })).toContain('12');
     expect(app.t('client.runningAgents.files', { count: 3 })).toContain('3');

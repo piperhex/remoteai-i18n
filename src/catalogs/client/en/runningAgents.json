@@ -1,5 +1,5 @@
 {
-  "client.runningAgents.title": "Subagents",
+  "client.runningAgents.title": "SubAgents",
   "client.runningAgents.average": "Average output speed across subagents with measured speeds.",
   "client.runningAgents.tools": "Tool calls {count}",
   "client.runningAgents.files": "Files {count}",

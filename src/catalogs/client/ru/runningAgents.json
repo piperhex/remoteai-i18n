@@ -1,5 +1,5 @@
 {
-  "client.runningAgents.title": "Подагенты",
+  "client.runningAgents.title": "SubAgents",
   "client.runningAgents.average": "Средняя скорость вывода подагентов, для которых есть замеры.",
   "client.runningAgents.tools": "Вызовы {count}",
   "client.runningAgents.files": "Файлы {count}",
