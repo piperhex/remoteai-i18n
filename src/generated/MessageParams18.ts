@@ -40,6 +40,7 @@ export interface MessageParams18 {
   "client.imageGeneration.save": Record<string, never>;
   "client.imageGeneration.search": Record<string, never>;
   "client.imageGeneration.temporary": Record<string, never>;
+  "client.imageGeneration.textOnly": Record<string, never>;
   "client.imageGeneration.title": Record<string, never>;
   "client.imageGeneration.unavailable": Record<string, never>;
   "client.imageGeneration.unsupported": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams18 {
   "client.lounge.login": Record<string, never>;
   "client.lounge.manageUser": { "account": string | number };
   "client.lounge.members": Record<string, never>;
-  "client.lounge.membersHint": Record<string, never>;
 }

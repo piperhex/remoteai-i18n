@@ -32,6 +32,7 @@
   "client.imageGeneration.empty": "選択できるアカウントがありません。このパソコンで ChatGPT にログインしてください。",
   "client.imageGeneration.noMatch": "一致するアカウントがありません",
   "client.imageGeneration.disabled": "画像生成が無効です。このパソコンの Codex 設定で有効にしてから再接続してください。",
+  "client.imageGeneration.textOnly": "今のチャットモデルは画像入力に対応していないため、画像生成ツールを使えない場合があります。画像を入力できるモデルに切り替えてください。",
   "client.imageGeneration.load": "画像生成の設定を読み込めません。接続を確認し、このパソコンの Remote AI を最新版に更新してください。",
   "client.imageGeneration.save": "画像生成用アカウントを保存できませんでした。もう一度お試しください。",
   "client.imageGeneration.unavailable": "指定した画像生成用アカウントは利用できません。AgentHub の設定で選び直してください。",

@@ -32,6 +32,7 @@
   "client.imageGeneration.empty": "No eligible accounts. Sign in to ChatGPT on this computer first.",
   "client.imageGeneration.noMatch": "No matching accounts",
   "client.imageGeneration.disabled": "Image generation is off. Enable it in Codex settings on this computer and reconnect.",
+  "client.imageGeneration.textOnly": "This chat model can’t accept images and may not offer the image tool. Switch to a chat model that accepts images.",
   "client.imageGeneration.load": "Couldn’t load image settings. Check the connection and make sure Remote AI is up to date on this computer.",
   "client.imageGeneration.save": "Couldn’t save the image generation account. Try again.",
   "client.imageGeneration.unavailable": "The selected image account is unavailable. Choose another in AgentHub settings.",

@@ -32,6 +32,7 @@
   "client.imageGeneration.empty": "暂无可选账户。请先在此电脑上登录 ChatGPT。",
   "client.imageGeneration.noMatch": "没有匹配的账户",
   "client.imageGeneration.disabled": "Codex 已关闭图像生成。请在这台电脑的 Codex 配置中开启后重新连接。",
+  "client.imageGeneration.textOnly": "当前聊天模型不支持图片输入，可能无法调用生图工具。请切换到支持图片输入的聊天模型。",
   "client.imageGeneration.load": "无法读取生图设置。请检查连接，并确认这台电脑上的 Remote AI 已更新。",
   "client.imageGeneration.save": "未能保存生图账户，请重试。",
   "client.imageGeneration.unavailable": "指定的生图账户已不可用，请在 AgentHub 设置中重新选择。",
