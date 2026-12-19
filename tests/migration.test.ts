@@ -36,6 +36,7 @@ import requestErrors from '../src/catalogs/client/zh/requestErrors.json';
 import chatQuota from '../src/catalogs/client/zh/chatQuota.json';
 import chatCredits from '../src/catalogs/client/zh/chatCredits.json';
 import chatSettings from '../src/catalogs/client/zh/chatSettings.json';
+import connectionAttempts from '../src/catalogs/client/zh/connectionAttempts.json';
 import codexStatus from '../src/catalogs/client/zh/codexStatus.json';
 import sheet from '../src/catalogs/client/zh/sheet.json';
 import projectBrowserFiles from '../src/catalogs/client/zh/projectBrowserFiles.json';
@@ -118,6 +119,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(chatQuota),
   ...Object.keys(chatCredits),
   ...Object.keys(chatSettings),
+  ...Object.keys(connectionAttempts),
   ...Object.keys(codexStatus),
   ...Object.keys(sheet),
   ...Object.keys(projectBrowserFiles),
@@ -176,6 +178,18 @@ it('preserves the complete pre-migration Chinese, English and Russian copy', () 
       .sort((a, b) => a[0].localeCompare(b[0], 'en'));
     expect(createHash('sha256').update(JSON.stringify(entries)).digest('hex'))
       .toBe(baselines[module as keyof typeof baselines]);
+  }
+});
+
+it('keeps connection attempts available offline and formats their measurements after a language switch', () => {
+  const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
+  for (const locale of enabledLanguages) {
+    app.setLocale(locale);
+    expect(app.t('client.connectionAttempts.entry')).toMatch(/Relay.*P2P/);
+    expect(app.t('client.connectionAttempts.available', { ms: 26 })).toContain('26');
+    expect(app.t('client.connectionAttempts.dialFailed', { attempt: 3 })).toContain('3');
+    expect(app.t('client.connectionAttempts.retention', { limit: 50 })).toContain('50');
   }
 });
 
