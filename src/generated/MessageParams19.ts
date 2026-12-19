@@ -174,6 +174,7 @@ export interface MessageParams19 {
   "client.mail.accounts": Record<string, never>;
   "client.mail.addAccount": Record<string, never>;
   "client.mail.addAttachments": Record<string, never>;
+  "client.mail.addressMissing": Record<string, never>;
   "client.mail.allAccounts": Record<string, never>;
   "client.mail.allInboxesEmpty": Record<string, never>;
   "client.mail.allInboxesHint": Record<string, never>;
@@ -194,10 +195,9 @@ export interface MessageParams19 {
   "client.mail.bold": Record<string, never>;
   "client.mail.bulletedList": Record<string, never>;
   "client.mail.cancel": Record<string, never>;
+  "client.mail.cc": Record<string, never>;
   "client.mail.changed": Record<string, never>;
   "client.mail.chooseProvider": Record<string, never>;
   "client.mail.clearSearch": Record<string, never>;
   "client.mail.compose": Record<string, never>;
-  "client.mail.confirmationCode": Record<string, never>;
-  "client.mail.confirmDisconnect": Record<string, never>;
 }
