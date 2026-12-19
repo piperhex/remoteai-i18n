@@ -152,8 +152,12 @@ export interface MessageParams45 {
   "providers.proxy.sessionsConversationUnknown": Record<string, never>;
   "providers.proxy.sessionsDescription": Record<string, never>;
   "providers.proxy.sessionsEmpty": Record<string, never>;
+  "providers.proxy.sessionsHttpHeadersUnavailable": Record<string, never>;
+  "providers.proxy.sessionsHttpLegacyHeaders": Record<string, never>;
   "providers.proxy.sessionsHttpRequestHeaders": Record<string, never>;
   "providers.proxy.sessionsHttpResponseHeaders": Record<string, never>;
+  "providers.proxy.sessionsHttpUpstreamRequestHeaders": Record<string, never>;
+  "providers.proxy.sessionsHttpUpstreamResponseHeaders": Record<string, never>;
   "providers.proxy.sessionsIdle": Record<string, never>;
   "providers.proxy.sessionsLastSeen": { "time": string | number };
   "providers.proxy.sessionsLoadError": Record<string, never>;
@@ -196,8 +200,4 @@ export interface MessageParams45 {
   "providers.proxy.sessionsRequestResponseTime": Record<string, never>;
   "providers.proxy.sessionsRequests": { "count": string | number };
   "providers.proxy.sessionsRequestSearchMatches": { "current": string | number; "total": string | number };
-  "providers.proxy.sessionsRequestSpeed": Record<string, never>;
-  "providers.proxy.sessionsRequestSpeedFast": Record<string, never>;
-  "providers.proxy.sessionsRequestSpeedStandard": Record<string, never>;
-  "providers.proxy.sessionsRequestSpeedUltrafast": Record<string, never>;
 }
