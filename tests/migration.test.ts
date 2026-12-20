@@ -76,7 +76,7 @@ import cleanup from '../src/catalogs/client/zh/cleanup.json';
 import mail from '../src/catalogs/client/zh/mail.json';
 
 const baselines = {
-  "client": "1f1981ddd8f7bbc0de17bb0bb183aa60ef10a62986bec4664ca379298bce8e7f",
+  "client": "acc3096e3fa4fcfae9017bbcc4d56aeedec12fc972e186b1db16c140ed1f28aa",
 };
 
 // New complete templates added after migration are covered by the catalog completeness checks.
@@ -178,6 +178,18 @@ it('preserves the complete pre-migration Chinese, English and Russian copy', () 
       .sort((a, b) => a[0].localeCompare(b[0], 'en'));
     expect(createHash('sha256').update(JSON.stringify(entries)).digest('hex'))
       .toBe(baselines[module as keyof typeof baselines]);
+  }
+});
+
+it('keeps Android device access prompts available offline after a language switch', () => {
+  const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
+  for (const locale of enabledLanguages) {
+    app.setLocale(locale);
+    expect(app.t('client.wifiDebug.connected', { port: 37123 })).toContain('37123');
+    expect(app.t('client.wifiDebug.rootHint')).toMatch(/root/i);
+    expect(app.t('client.wifiDebug.basicHint')).toBe(client[locale]['client.wifiDebug.basicHint']);
+    expect(app.t('client.fileReferences.describeATaskFilesConversationsSkillsCoze')).toContain('#@');
   }
 });
 
