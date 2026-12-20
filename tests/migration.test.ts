@@ -188,6 +188,12 @@ it('keeps Android device access prompts available offline after a language switc
     app.setLocale(locale);
     expect(app.t('client.wifiDebug.connected', { port: 37123 })).toContain('37123');
     expect(app.t('client.wifiDebug.rootHint')).toMatch(/root/i);
+    for (const key of ['client.wifiDebug.askEach', 'client.wifiDebug.allowAll', 'client.wifiDebug.allowAllActive',
+      'client.wifiDebug.approvalMode', 'client.wifiDebug.allowAllTitle', 'client.wifiDebug.allowAllDetails',
+      'client.wifiDebug.allowAllReset'] as const) {
+      expect(app.t(key)).toBe(client[locale][key]);
+    }
+    expect(app.t('client.wifiDebug.askEach')).not.toBe(app.t('client.wifiDebug.allowAll'));
     expect(app.t('client.wifiDebug.adbRoot')).toMatch(/ADB.*Root/i);
     expect(app.t('client.phoneChat.hint', { phone: 'Pixel 9' })).toContain('Pixel 9');
     expect(app.t('client.phoneChat.via', { phone: 'Pixel 9', computer: 'Workstation' }))

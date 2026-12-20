@@ -145,9 +145,16 @@ export interface MessageParams33 {
   "client.wifiDebug.adb": Record<string, never>;
   "client.wifiDebug.adbActive": Record<string, never>;
   "client.wifiDebug.adbRoot": Record<string, never>;
+  "client.wifiDebug.allowAll": Record<string, never>;
+  "client.wifiDebug.allowAllActive": Record<string, never>;
+  "client.wifiDebug.allowAllDetails": Record<string, never>;
+  "client.wifiDebug.allowAllReset": Record<string, never>;
+  "client.wifiDebug.allowAllTitle": Record<string, never>;
+  "client.wifiDebug.approvalMode": Record<string, never>;
   "client.wifiDebug.approve": Record<string, never>;
   "client.wifiDebug.approveHint": Record<string, never>;
   "client.wifiDebug.approveTitle": Record<string, never>;
+  "client.wifiDebug.askEach": Record<string, never>;
   "client.wifiDebug.auto": Record<string, never>;
   "client.wifiDebug.basic": Record<string, never>;
   "client.wifiDebug.basicHelp": Record<string, never>;
@@ -193,11 +200,4 @@ export interface MessageParams33 {
   "client.wifiDebug.return": Record<string, never>;
   "client.wifiDebug.root": Record<string, never>;
   "client.wifiDebug.rootActive": Record<string, never>;
-  "client.wifiDebug.rootDenied": Record<string, never>;
-  "client.wifiDebug.rootHint": Record<string, never>;
-  "client.wifiDebug.rootOff": Record<string, never>;
-  "client.wifiDebug.rootOn": Record<string, never>;
-  "client.wifiDebug.rootSession": Record<string, never>;
-  "client.wifiDebug.secure": Record<string, never>;
-  "client.wifiDebug.settings": Record<string, never>;
 }
