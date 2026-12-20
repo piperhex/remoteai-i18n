@@ -188,6 +188,7 @@ it('keeps Android device access prompts available offline after a language switc
     app.setLocale(locale);
     expect(app.t('client.wifiDebug.connected', { port: 37123 })).toContain('37123');
     expect(app.t('client.wifiDebug.rootHint')).toMatch(/root/i);
+    expect(app.t('client.wifiDebug.adbRoot')).toMatch(/ADB.*Root/i);
     expect(app.t('client.wifiDebug.basicHint')).toBe(client[locale]['client.wifiDebug.basicHint']);
     expect(app.t('client.fileReferences.describeATaskFilesConversationsSkillsCoze')).toContain('#@');
   }

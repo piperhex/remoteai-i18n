@@ -132,6 +132,7 @@ export interface MessageParams33 {
   "client.wifiDebug.actionTitle": Record<string, never>;
   "client.wifiDebug.adb": Record<string, never>;
   "client.wifiDebug.adbActive": Record<string, never>;
+  "client.wifiDebug.adbRoot": Record<string, never>;
   "client.wifiDebug.approve": Record<string, never>;
   "client.wifiDebug.approveHint": Record<string, never>;
   "client.wifiDebug.approveTitle": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams33 {
   "client.workbooks.confirmSyncedDelete": { "name": string | number };
   "client.workbooks.conflict": Record<string, never>;
   "client.workbooks.copy": { "name": string | number };
-  "client.workbooks.create": Record<string, never>;
 }
