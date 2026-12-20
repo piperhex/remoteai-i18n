@@ -44,6 +44,18 @@ export interface MessageParams26 {
   "client.officialAccounts.title": Record<string, never>;
   "client.officialAccounts.verifying": Record<string, never>;
   "client.officialAccounts.waiting": Record<string, never>;
+  "client.phoneChat.changed": Record<string, never>;
+  "client.phoneChat.choose": { "phone": string | number };
+  "client.phoneChat.codex": Record<string, never>;
+  "client.phoneChat.hint": { "phone": string | number };
+  "client.phoneChat.host": Record<string, never>;
+  "client.phoneChat.noHost": Record<string, never>;
+  "client.phoneChat.offline": Record<string, never>;
+  "client.phoneChat.phones": Record<string, never>;
+  "client.phoneChat.saveFailed": Record<string, never>;
+  "client.phoneChat.search": Record<string, never>;
+  "client.phoneChat.upgrade": Record<string, never>;
+  "client.phoneChat.via": { "computer": string | number; "phone": string | number };
   "client.portForwarding.accessAnIpAndPortThroughTheRemoteComputerLeave": Record<string, never>;
   "client.portForwarding.active": Record<string, never>;
   "client.portForwarding.addAndStart": Record<string, never>;
@@ -188,16 +200,4 @@ export interface MessageParams26 {
   "client.projectBrowser.backToFiles": Record<string, never>;
   "client.projectBrowser.browseFiles": Record<string, never>;
   "client.projectBrowser.chooseAFileOrFolderWithinThisProject": Record<string, never>;
-  "client.projectBrowser.clearSearch": Record<string, never>;
-  "client.projectBrowser.close": Record<string, never>;
-  "client.projectBrowser.closeAllTabs": Record<string, never>;
-  "client.projectBrowser.closeFile": Record<string, never>;
-  "client.projectBrowser.closeFileBrowser": Record<string, never>;
-  "client.projectBrowser.closeOtherTabs": Record<string, never>;
-  "client.projectBrowser.closeTabsToTheRight": Record<string, never>;
-  "client.projectBrowser.closeUnmodifiedTabs": Record<string, never>;
-  "client.projectBrowser.copied": Record<string, never>;
-  "client.projectBrowser.copiedPasteIntoTheDestinationFolder": Record<string, never>;
-  "client.projectBrowser.currentMatch": Record<string, never>;
-  "client.projectBrowser.cut": Record<string, never>;
 }
