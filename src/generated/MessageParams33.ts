@@ -150,6 +150,9 @@ export interface MessageParams33 {
   "client.wifiDebug.allowAllDetails": Record<string, never>;
   "client.wifiDebug.allowAllReset": Record<string, never>;
   "client.wifiDebug.allowAllTitle": Record<string, never>;
+  "client.wifiDebug.allowAlways": Record<string, never>;
+  "client.wifiDebug.allowAlwaysHint": Record<string, never>;
+  "client.wifiDebug.allowAlwaysTitle": Record<string, never>;
   "client.wifiDebug.allowNotifications": Record<string, never>;
   "client.wifiDebug.approvalMode": Record<string, never>;
   "client.wifiDebug.approve": Record<string, never>;
@@ -197,7 +200,4 @@ export interface MessageParams33 {
   "client.wifiDebug.openWireless": Record<string, never>;
   "client.wifiDebug.pair": Record<string, never>;
   "client.wifiDebug.pairAgain": Record<string, never>;
-  "client.wifiDebug.paired": Record<string, never>;
-  "client.wifiDebug.pairedOnly": Record<string, never>;
-  "client.wifiDebug.pairFailed": Record<string, never>;
 }
