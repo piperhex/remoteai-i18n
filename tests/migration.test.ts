@@ -212,7 +212,8 @@ it('keeps connection attempts available offline and formats their measurements a
     app.setLocale(locale);
     expect(app.t('client.connectionAttempts.entry')).toMatch(/Relay.*P2P/);
     expect(app.t('client.connectionAttempts.available', { ms: 26 })).toContain('26');
-    expect(app.t('client.connectionAttempts.dialFailed', { attempt: 3 })).toContain('3');
+    expect(app.t('client.connectionAttempts.checking')).toBe(client[locale]['client.connectionAttempts.checking']);
+    expect(app.t('client.connectionAttempts.unreachable')).toBe(client[locale]['client.connectionAttempts.unreachable']);
     expect(app.t('client.connectionAttempts.retention', { limit: 50 })).toContain('50');
   }
 });

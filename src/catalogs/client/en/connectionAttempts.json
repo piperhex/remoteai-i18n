@@ -18,8 +18,6 @@
   "client.connectionAttempts.found": "Found a candidate address",
   "client.connectionAttempts.checking": "Checking whether the address is reachable",
   "client.connectionAttempts.unreachable": "Could not connect to this address",
-  "client.connectionAttempts.dial": "Trying this address (attempt {attempt})",
-  "client.connectionAttempts.dialFailed": "Attempt {attempt} to connect to this address failed",
   "client.connectionAttempts.available": "Route available · {ms} ms round trip",
   "client.connectionAttempts.connected": "Connected",
   "client.connectionAttempts.switched": "Switched to this route",

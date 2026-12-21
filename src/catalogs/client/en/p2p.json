@@ -15,7 +15,6 @@
   "client.p2p.tcpOnly": "TCP only",
   "client.p2p.udpOnly": "UDP only",
   "client.p2p.methods": "Connection methods",
-  "client.p2p.nativeTcp": "Native TCP",
   "client.p2p.limited": "Blocked by protocol",
   "client.p2p.off": "Off",
   "client.p2p.relay": "With these settings, chat can only use the relay.",

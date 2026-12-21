@@ -15,7 +15,6 @@
   "client.p2p.tcpOnly": "仅 TCP",
   "client.p2p.udpOnly": "仅 UDP",
   "client.p2p.methods": "直连方式",
-  "client.p2p.nativeTcp": "原生 TCP",
   "client.p2p.limited": "受全局协议限制",
   "client.p2p.off": "已关闭",
   "client.p2p.relay": "当前设置下，聊天只能通过 Relay 中转。",

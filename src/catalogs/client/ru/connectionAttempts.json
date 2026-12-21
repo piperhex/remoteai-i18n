@@ -18,8 +18,6 @@
   "client.connectionAttempts.found": "Найден возможный адрес",
   "client.connectionAttempts.checking": "Проверка доступности адреса",
   "client.connectionAttempts.unreachable": "Не удалось подключиться по этому адресу",
-  "client.connectionAttempts.dial": "Подключение по этому адресу (попытка {attempt})",
-  "client.connectionAttempts.dialFailed": "Попытка {attempt} подключиться по этому адресу не удалась",
   "client.connectionAttempts.available": "Маршрут доступен · отклик за {ms} мс",
   "client.connectionAttempts.connected": "Подключено",
   "client.connectionAttempts.switched": "Выполнен переход на этот маршрут",

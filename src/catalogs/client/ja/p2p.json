@@ -15,7 +15,6 @@
   "client.p2p.tcpOnly": "TCP のみ",
   "client.p2p.udpOnly": "UDP のみ",
   "client.p2p.methods": "直接接続の方式",
-  "client.p2p.nativeTcp": "ネイティブ TCP",
   "client.p2p.limited": "プロトコル対象外",
   "client.p2p.off": "オフ",
   "client.p2p.relay": "この設定ではチャットは中継接続のみ利用できます。",

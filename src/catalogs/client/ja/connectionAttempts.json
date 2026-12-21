@@ -18,8 +18,6 @@
   "client.connectionAttempts.found": "候補アドレスが見つかりました",
   "client.connectionAttempts.checking": "アドレスへの接続を確認しています",
   "client.connectionAttempts.unreachable": "このアドレスに接続できませんでした",
-  "client.connectionAttempts.dial": "このアドレスに接続しています（{attempt} 回目）",
-  "client.connectionAttempts.dialFailed": "このアドレスへの接続に失敗しました（{attempt} 回目）",
   "client.connectionAttempts.available": "経路が利用可能です（往復 {ms} ミリ秒）",
   "client.connectionAttempts.connected": "接続しました",
   "client.connectionAttempts.switched": "この経路に切り替えました",

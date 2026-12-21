@@ -136,8 +136,6 @@ export interface MessageParams9 {
   "client.connectionAttempts.connected": Record<string, never>;
   "client.connectionAttempts.connecting": Record<string, never>;
   "client.connectionAttempts.denied": Record<string, never>;
-  "client.connectionAttempts.dial": { "attempt": string | number };
-  "client.connectionAttempts.dialFailed": { "attempt": string | number };
   "client.connectionAttempts.empty": Record<string, never>;
   "client.connectionAttempts.entry": Record<string, never>;
   "client.connectionAttempts.failed": Record<string, never>;
@@ -200,4 +198,6 @@ export interface MessageParams9 {
   "client.conversation.downloadAboutMb": { "value1": string | number };
   "client.conversation.downloadAndStart": Record<string, never>;
   "client.conversation.downloadCodexToStartConversationsWorkOnCodeAndManage": Record<string, never>;
+  "client.conversation.downloadingCodex": Record<string, never>;
+  "client.conversation.dragAnElementOnThePage": Record<string, never>;
 }

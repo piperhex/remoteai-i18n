@@ -15,7 +15,6 @@
   "client.p2p.tcpOnly": "Только TCP",
   "client.p2p.udpOnly": "Только UDP",
   "client.p2p.methods": "Способы прямого подключения",
-  "client.p2p.nativeTcp": "Нативный TCP",
   "client.p2p.limited": "Протокол запрещён",
   "client.p2p.off": "Выключено",
   "client.p2p.relay": "При этих настройках чат доступен только через ретранслятор.",
