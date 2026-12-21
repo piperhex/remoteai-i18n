@@ -37,6 +37,7 @@ import chatQuota from '../src/catalogs/client/zh/chatQuota.json';
 import chatCredits from '../src/catalogs/client/zh/chatCredits.json';
 import chatSettings from '../src/catalogs/client/zh/chatSettings.json';
 import connectionAttempts from '../src/catalogs/client/zh/connectionAttempts.json';
+import p2p from '../src/catalogs/client/zh/p2p.json';
 import codexStatus from '../src/catalogs/client/zh/codexStatus.json';
 import sheet from '../src/catalogs/client/zh/sheet.json';
 import projectBrowserFiles from '../src/catalogs/client/zh/projectBrowserFiles.json';
@@ -120,6 +121,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(chatCredits),
   ...Object.keys(chatSettings),
   ...Object.keys(connectionAttempts),
+  ...Object.keys(p2p),
   ...Object.keys(codexStatus),
   ...Object.keys(sheet),
   ...Object.keys(projectBrowserFiles),
@@ -212,6 +214,20 @@ it('keeps connection attempts available offline and formats their measurements a
     expect(app.t('client.connectionAttempts.available', { ms: 26 })).toContain('26');
     expect(app.t('client.connectionAttempts.dialFailed', { attempt: 3 })).toContain('3');
     expect(app.t('client.connectionAttempts.retention', { limit: 50 })).toContain('50');
+  }
+});
+
+it('keeps P2P settings available offline without translating candidate addresses', () => {
+  const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
+  const ip = '2001:db8::a';
+  for (const locale of enabledLanguages) {
+    app.setLocale(locale);
+    expect(app.t('client.p2p.tab')).toBe(client[locale]['client.p2p.tab']);
+    expect(app.t('client.p2p.addressProtocol', { ip })).toContain(ip);
+    expect(app.t('client.p2p.tcpOnly')).toMatch(/TCP/);
+    expect(app.t('client.p2p.udpOnly')).toMatch(/UDP/);
+    expect(app.t('client.p2p.exclude')).not.toBe(app.t('client.p2p.restore'));
   }
 });
 
