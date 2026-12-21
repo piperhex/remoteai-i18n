@@ -227,6 +227,8 @@ it('keeps P2P settings available offline without translating candidate addresses
     expect(app.t('client.p2p.addressProtocol', { ip })).toContain(ip);
     expect(app.t('client.p2p.tcpOnly')).toMatch(/TCP/);
     expect(app.t('client.p2p.udpOnly')).toMatch(/UDP/);
+    expect(app.t('client.p2p.ipv4Only')).toContain('IPv4');
+    expect(app.t('client.p2p.ipv6Only')).toContain('IPv6');
     expect(app.t('client.p2p.exclude')).not.toBe(app.t('client.p2p.restore'));
   }
 });

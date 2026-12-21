@@ -51,12 +51,16 @@ export interface MessageParams26 {
   "client.p2p.empty": Record<string, never>;
   "client.p2p.exclude": Record<string, never>;
   "client.p2p.excluded": Record<string, never>;
+  "client.p2p.family": Record<string, never>;
+  "client.p2p.familyLimited": Record<string, never>;
   "client.p2p.forget": Record<string, never>;
   "client.p2p.global": Record<string, never>;
   "client.p2p.hint": Record<string, never>;
   "client.p2p.iceOnly": Record<string, never>;
   "client.p2p.invalid": Record<string, never>;
   "client.p2p.ipInput": Record<string, never>;
+  "client.p2p.ipv4Only": Record<string, never>;
+  "client.p2p.ipv6Only": Record<string, never>;
   "client.p2p.limited": Record<string, never>;
   "client.p2p.loading": Record<string, never>;
   "client.p2p.local": Record<string, never>;
@@ -65,6 +69,7 @@ export interface MessageParams26 {
   "client.p2p.methods": Record<string, never>;
   "client.p2p.missing": Record<string, never>;
   "client.p2p.nativeTcp": Record<string, never>;
+  "client.p2p.noMatch": Record<string, never>;
   "client.p2p.off": Record<string, never>;
   "client.p2p.queryError": Record<string, never>;
   "client.p2p.readError": Record<string, never>;
@@ -195,9 +200,4 @@ export interface MessageParams26 {
   "client.portManager.unknown": Record<string, never>;
   "client.portManager.update": Record<string, never>;
   "client.portManager.warning": { "device": string | number; "name": string | number; "pid": string | number; "port": string | number };
-  "client.portMappingEditing.accessAddress": Record<string, never>;
-  "client.portMappingEditing.accessAnIpAndPortThroughTheRemoteComputer": Record<string, never>;
-  "client.portMappingEditing.accessibleOnlyOnThisDevice": Record<string, never>;
-  "client.portMappingEditing.addMapping": Record<string, never>;
-  "client.portMappingEditing.backToMappings": Record<string, never>;
 }
