@@ -229,6 +229,12 @@ it('keeps P2P settings available offline without translating candidate addresses
     expect(app.t('client.p2p.udpOnly')).toMatch(/UDP/);
     expect(app.t('client.p2p.ipv4Only')).toContain('IPv4');
     expect(app.t('client.p2p.ipv6Only')).toContain('IPv6');
+    expect(app.t('client.p2p.exit')).toContain('IP');
+    expect(app.t('client.p2p.adapter')).not.toBe(app.t('client.p2p.exit'));
+    const route = app.t('client.p2p.route', { source: ip, protocol: 'UDP' });
+    expect(route).toContain(ip);
+    expect(route).toContain('UDP');
+    expect(app.t('client.p2p.probeFailed')).toBe(client[locale]['client.p2p.probeFailed']);
     expect(app.t('client.p2p.exclude')).not.toBe(app.t('client.p2p.restore'));
   }
 });

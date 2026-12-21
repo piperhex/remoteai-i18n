@@ -46,6 +46,7 @@ export interface MessageParams26 {
   "client.officialAccounts.title": Record<string, never>;
   "client.officialAccounts.verifying": Record<string, never>;
   "client.officialAccounts.waiting": Record<string, never>;
+  "client.p2p.adapter": Record<string, never>;
   "client.p2p.addressProtocol": { "ip": string | number };
   "client.p2p.all": Record<string, never>;
   "client.p2p.candidates": Record<string, never>;
@@ -53,6 +54,7 @@ export interface MessageParams26 {
   "client.p2p.empty": Record<string, never>;
   "client.p2p.exclude": Record<string, never>;
   "client.p2p.excluded": Record<string, never>;
+  "client.p2p.exit": Record<string, never>;
   "client.p2p.family": Record<string, never>;
   "client.p2p.familyLimited": Record<string, never>;
   "client.p2p.forget": Record<string, never>;
@@ -73,6 +75,9 @@ export interface MessageParams26 {
   "client.p2p.nativeTcp": Record<string, never>;
   "client.p2p.noMatch": Record<string, never>;
   "client.p2p.off": Record<string, never>;
+  "client.p2p.partial": Record<string, never>;
+  "client.p2p.probeFailed": Record<string, never>;
+  "client.p2p.probing": Record<string, never>;
   "client.p2p.queryError": Record<string, never>;
   "client.p2p.readError": Record<string, never>;
   "client.p2p.refresh": Record<string, never>;
@@ -84,6 +89,7 @@ export interface MessageParams26 {
   "client.p2p.resetConfirm": Record<string, never>;
   "client.p2p.restore": Record<string, never>;
   "client.p2p.restoreDefaults": Record<string, never>;
+  "client.p2p.route": { "protocol": string | number; "source": string | number };
   "client.p2p.saving": Record<string, never>;
   "client.p2p.scope": Record<string, never>;
   "client.p2p.tab": Record<string, never>;
@@ -194,10 +200,4 @@ export interface MessageParams26 {
   "client.portManager.port": { "port": string | number };
   "client.portManager.portNumber": Record<string, never>;
   "client.portManager.protected": Record<string, never>;
-  "client.portManager.protocol": Record<string, never>;
-  "client.portManager.refresh": Record<string, never>;
-  "client.portManager.search": Record<string, never>;
-  "client.portManager.state": Record<string, never>;
-  "client.portManager.title": Record<string, never>;
-  "client.portManager.unknown": Record<string, never>;
 }
