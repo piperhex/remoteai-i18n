@@ -33,6 +33,7 @@ export interface MessageParams34 {
   "client.wifiDebug.enterPort": Record<string, never>;
   "client.wifiDebug.entry": Record<string, never>;
   "client.wifiDebug.firstPair": Record<string, never>;
+  "client.wifiDebug.foregroundSettings": Record<string, never>;
   "client.wifiDebug.inspect": Record<string, never>;
   "client.wifiDebug.interrupted": Record<string, never>;
   "client.wifiDebug.invalidCode": Record<string, never>;
@@ -72,6 +73,12 @@ export interface MessageParams34 {
   "client.wifiDebug.return": Record<string, never>;
   "client.wifiDebug.root": Record<string, never>;
   "client.wifiDebug.rootActive": Record<string, never>;
+  "client.wifiDebug.rootBackgroundNotifications": Record<string, never>;
+  "client.wifiDebug.rootBackgroundReady": Record<string, never>;
+  "client.wifiDebug.rootBackgroundStarting": Record<string, never>;
+  "client.wifiDebug.rootBackgroundUnavailable": Record<string, never>;
+  "client.wifiDebug.rootCommandChannel": Record<string, never>;
+  "client.wifiDebug.rootCommandNotification": Record<string, never>;
   "client.wifiDebug.rootDenied": Record<string, never>;
   "client.wifiDebug.rootHint": Record<string, never>;
   "client.wifiDebug.rootOff": Record<string, never>;
@@ -80,6 +87,7 @@ export interface MessageParams34 {
   "client.wifiDebug.searchConnection": Record<string, never>;
   "client.wifiDebug.searching": Record<string, never>;
   "client.wifiDebug.secure": Record<string, never>;
+  "client.wifiDebug.selectDevice": Record<string, never>;
   "client.wifiDebug.settings": Record<string, never>;
   "client.wifiDebug.settingsError": Record<string, never>;
   "client.wifiDebug.statusUnknown": Record<string, never>;
@@ -192,12 +200,4 @@ export interface MessageParams34 {
   "client.workspaceActions.chooseASkill": Record<string, never>;
   "client.workspaceActions.chooseAValidProjectFolder": Record<string, never>;
   "client.workspaceActions.connectingToTheComputer": Record<string, never>;
-  "client.workspaceActions.connectToAComputerToViewConversations": Record<string, never>;
-  "client.workspaceActions.conversations": Record<string, never>;
-  "client.workspaceActions.copyImage": Record<string, never>;
-  "client.workspaceActions.copyingImage": Record<string, never>;
-  "client.workspaceActions.copyToolInput": Record<string, never>;
-  "client.workspaceActions.couldNotCopyTheImagePleaseTryAgain": Record<string, never>;
-  "client.workspaceActions.couldNotLoadProjectsReopenTheMenuToRetry": Record<string, never>;
-  "client.workspaceActions.couldNotLoadSettingsPleaseTryAgain": Record<string, never>;
 }
