@@ -1,5 +1,7 @@
 {
   "client.chatQuota.ratioDescription": "Remaining quota {remaining} USD / total quota {total} USD. Both are estimates; — means no estimate is available.",
+  "client.chatQuota.estimateHelp": "About quota estimates",
+  "client.chatQuota.estimateAccuracy": "Quota estimates may be inaccurate when you’ve used 10% or less of your total quota.",
   "client.chatQuota.remainingCompact": "{amount} remaining",
   "client.chatQuota.estimatedRemaining": "{amount} remaining quota",
   "client.chatQuota.estimatedTotal": "{amount} total quota",

@@ -1,5 +1,7 @@
 {
   "client.chatQuota.ratioDescription": "残りの利用枠 {remaining} USD / 利用枠合計 {total} USD。いずれも推定値です。— は推定値がないことを示します。",
+  "client.chatQuota.estimateHelp": "利用枠の推定について",
+  "client.chatQuota.estimateAccuracy": "使用量が利用枠全体の 10% 以下の場合、推定値に誤差が生じることがあります。",
   "client.chatQuota.remainingCompact": "{amount} 残り",
   "client.chatQuota.estimatedRemaining": "{amount} 残りの利用枠",
   "client.chatQuota.estimatedTotal": "{amount} 利用枠合計",

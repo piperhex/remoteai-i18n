@@ -1,5 +1,7 @@
 {
   "client.chatQuota.ratioDescription": "剩余额度 {remaining} USD / 总额度 {total} USD，均为预估值。— 表示暂无预估。",
+  "client.chatQuota.estimateHelp": "预估额度说明",
+  "client.chatQuota.estimateAccuracy": "已用额度不超过总额度的 10% 时，预估结果可能有偏差。",
   "client.chatQuota.remainingCompact": "{amount} 剩余",
   "client.chatQuota.estimatedRemaining": "{amount} 剩余额度",
   "client.chatQuota.estimatedTotal": "{amount} 总额度",

@@ -1,5 +1,7 @@
 {
   "client.chatQuota.ratioDescription": "Остаток лимита: {remaining} USD / общий лимит: {total} USD. Оба значения приблизительные; — означает, что оценка недоступна.",
+  "client.chatQuota.estimateHelp": "Об оценке лимита",
+  "client.chatQuota.estimateAccuracy": "Если израсходовано не более 10% общего лимита, оценка может быть неточной.",
   "client.chatQuota.remainingCompact": "{amount} осталось",
   "client.chatQuota.estimatedRemaining": "{amount} остаток лимита",
   "client.chatQuota.estimatedTotal": "{amount} общий лимит",

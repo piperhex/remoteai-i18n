@@ -174,9 +174,11 @@ export interface MessageParams5 {
   "client.chatQuota.currentUsage": Record<string, never>;
   "client.chatQuota.currentUsageDescription": { "cost": string | number; "tokens": string | number };
   "client.chatQuota.dailyUsageDescription": { "cost": string | number; "tokens": string | number };
+  "client.chatQuota.estimateAccuracy": Record<string, never>;
   "client.chatQuota.estimateDescription": Record<string, never>;
   "client.chatQuota.estimatedRemaining": { "amount": string | number };
   "client.chatQuota.estimatedTotal": { "amount": string | number };
+  "client.chatQuota.estimateHelp": Record<string, never>;
   "client.chatQuota.ratioDescription": { "remaining": string | number; "total": string | number };
   "client.chatQuota.remainingCompact": { "amount": string | number };
   "client.chatReliability.accountSignIn": Record<string, never>;
@@ -198,6 +200,4 @@ export interface MessageParams5 {
   "client.chatReliability.computerAvailability": Record<string, never>;
   "client.chatReliability.computerReached": Record<string, never>;
   "client.chatReliability.computerSignInRequired": Record<string, never>;
-  "client.chatReliability.computerSIpAndPort": Record<string, never>;
-  "client.chatReliability.computerSPublicIpAndPort": Record<string, never>;
 }
