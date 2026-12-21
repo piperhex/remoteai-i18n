@@ -86,6 +86,8 @@ export interface MessageParams34 {
   "client.workbooks.blocked": Record<string, never>;
   "client.workbooks.cancel": Record<string, never>;
   "client.workbooks.changed": Record<string, never>;
+  "client.workbooks.clearRecent": Record<string, never>;
+  "client.workbooks.confirmClearRecent": Record<string, never>;
   "client.workbooks.confirmDelete": { "name": string | number };
   "client.workbooks.confirmSyncedDelete": { "name": string | number };
   "client.workbooks.conflict": Record<string, never>;
@@ -132,6 +134,7 @@ export interface MessageParams34 {
   "client.workbooks.import": Record<string, never>;
   "client.workbooks.importFailed": Record<string, never>;
   "client.workbooks.invalid": Record<string, never>;
+  "client.workbooks.lastPreview": Record<string, never>;
   "client.workbooks.latest": Record<string, never>;
   "client.workbooks.loadFailed": Record<string, never>;
   "client.workbooks.local": Record<string, never>;
@@ -145,14 +148,21 @@ export interface MessageParams34 {
   "client.workbooks.offline": Record<string, never>;
   "client.workbooks.opening": Record<string, never>;
   "client.workbooks.pending": Record<string, never>;
+  "client.workbooks.preview": Record<string, never>;
+  "client.workbooks.previewFailed": Record<string, never>;
   "client.workbooks.privacy": Record<string, never>;
+  "client.workbooks.recent": Record<string, never>;
+  "client.workbooks.recentFailed": Record<string, never>;
+  "client.workbooks.recentHint": Record<string, never>;
   "client.workbooks.redo": Record<string, never>;
   "client.workbooks.refresh": Record<string, never>;
   "client.workbooks.remote": Record<string, never>;
   "client.workbooks.removed": Record<string, never>;
+  "client.workbooks.removeRecent": Record<string, never>;
   "client.workbooks.rename": Record<string, never>;
   "client.workbooks.retry": Record<string, never>;
   "client.workbooks.save": Record<string, never>;
+  "client.workbooks.saveCopy": Record<string, never>;
   "client.workbooks.saved": Record<string, never>;
   "client.workbooks.saveFailed": Record<string, never>;
   "client.workbooks.saving": Record<string, never>;
@@ -190,14 +200,4 @@ export interface MessageParams34 {
   "client.workspaceActions.couldNotLoadTheSavedThemePleaseTryAgain": Record<string, never>;
   "client.workspaceActions.couldNotLoadTheSystemPromptPleaseTryAgain": Record<string, never>;
   "client.workspaceActions.couldNotLoadTheThemePleaseTryAgainLater": Record<string, never>;
-  "client.workspaceActions.couldNotLoadThisThemeSImageChooseItAgain": Record<string, never>;
-  "client.workspaceActions.couldNotLoadUndoHistoryItWillBeCheckedAgain": Record<string, never>;
-  "client.workspaceActions.couldNotOpenTheMenuPleaseTryAgain": Record<string, never>;
-  "client.workspaceActions.couldNotOpenThePreviewChooseAnotherAppToOpen": Record<string, never>;
-  "client.workspaceActions.couldNotOpenThePreviewPleaseTryAgainShortly": Record<string, never>;
-  "client.workspaceActions.couldNotPasteFilesCopyThemAgainAndRetry": Record<string, never>;
-  "client.workspaceActions.couldNotReadTheImagePleasePasteItAgain": Record<string, never>;
-  "client.workspaceActions.couldNotReconnectRemoteCodexPleaseTryAgainShortly": Record<string, never>;
-  "client.workspaceActions.couldNotSaveSettingsPleaseTryAgain": Record<string, never>;
-  "client.workspaceActions.couldNotSaveTheImagePleaseTryAgain": Record<string, never>;
 }
