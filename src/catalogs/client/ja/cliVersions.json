@@ -1,0 +1,22 @@
+{
+  "client.cliVersions.automatic": "自動更新はオンです",
+  "client.cliVersions.pause": "更新を一時停止",
+  "client.cliVersions.paused": "自動更新を一時停止中",
+  "client.cliVersions.resume": "自動更新を再開",
+  "client.cliVersions.pinned": "{version} に固定中",
+  "client.cliVersions.history": "過去のバージョンを選択",
+  "client.cliVersions.hint": "バージョンを固定すると、Codex CLI の自動更新が停止します。",
+  "client.cliVersions.search": "検索またはバージョン番号を入力",
+  "client.cliVersions.pin": "バージョンを固定",
+  "client.cliVersions.pinTo": "{version} に固定",
+  "client.cliVersions.switching": "{version} に切り替えています…",
+  "client.cliVersions.noMatch": "一致するバージョンがありません。完全なバージョン番号を入力してください。",
+  "client.cliVersions.loadFailed": "オンラインの一覧を取得できません。ダウンロード済みのバージョンは選択できます。",
+  "client.cliVersions.unavailable": "このコンピューターに対応するパッケージがありません。別のバージョンを選択してください。",
+  "client.cliVersions.busy": "実行中のタスクが完了してからバージョンを切り替えてください。",
+  "client.cliVersions.updating": "Codex CLI を更新中です。しばらくしてから再試行してください。",
+  "client.cliVersions.locked": "バージョンは固定されています。更新するには、パソコンの AgentHub で Codex CLI メニューを開き、自動更新を再開してください。",
+  "client.cliVersions.saveFailed": "Codex CLI の更新設定を変更できませんでした。もう一度お試しください。",
+  "client.cliVersions.updateHost": "更新の一時停止やバージョンの固定には、リモートコンピューターの Remote AI を更新してください。",
+  "client.cliVersions.importPaused": "パッケージをインポートしました。自動更新は一時停止中です。タスクの完了後に手動で更新してください。"
+}

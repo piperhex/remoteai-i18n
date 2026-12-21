@@ -1,0 +1,22 @@
+{
+  "client.cliVersions.automatic": "Automatic updates on",
+  "client.cliVersions.pause": "Pause updates",
+  "client.cliVersions.paused": "Automatic updates paused",
+  "client.cliVersions.resume": "Resume automatic updates",
+  "client.cliVersions.pinned": "Pinned to {version}",
+  "client.cliVersions.history": "Choose a previous version",
+  "client.cliVersions.hint": "Pinning a version turns off automatic updates for Codex CLI.",
+  "client.cliVersions.search": "Search or enter an exact version",
+  "client.cliVersions.pin": "Pin version",
+  "client.cliVersions.pinTo": "Pin to {version}",
+  "client.cliVersions.switching": "Switching to {version}…",
+  "client.cliVersions.noMatch": "No matches. Enter a full version number.",
+  "client.cliVersions.loadFailed": "Online versions are unavailable. You can still choose a downloaded version.",
+  "client.cliVersions.unavailable": "This version has no compatible package for this computer. Choose another version.",
+  "client.cliVersions.busy": "Wait for running tasks to finish before switching versions.",
+  "client.cliVersions.updating": "Codex CLI is updating. Try again shortly.",
+  "client.cliVersions.locked": "This version is pinned. To update, resume automatic updates from the Codex CLI menu in desktop AgentHub.",
+  "client.cliVersions.saveFailed": "Could not change the Codex CLI update settings. Try again.",
+  "client.cliVersions.updateHost": "Update Remote AI on the remote computer to pause updates or pin a version.",
+  "client.cliVersions.importPaused": "Package imported. Automatic updates are paused. Update manually when your tasks finish."
+}

@@ -1,0 +1,22 @@
+{
+  "client.cliVersions.automatic": "Автообновление включено",
+  "client.cliVersions.pause": "Приостановить",
+  "client.cliVersions.paused": "Автообновление приостановлено",
+  "client.cliVersions.resume": "Включить автообновление",
+  "client.cliVersions.pinned": "Закреплена версия {version}",
+  "client.cliVersions.history": "Выбрать предыдущую версию",
+  "client.cliVersions.hint": "Закрепление версии отключает автоматические обновления Codex CLI.",
+  "client.cliVersions.search": "Поиск или номер версии",
+  "client.cliVersions.pin": "Закрепить версию",
+  "client.cliVersions.pinTo": "Закрепить {version}",
+  "client.cliVersions.switching": "Переход на версию {version}…",
+  "client.cliVersions.noMatch": "Совпадений нет. Введите полный номер версии.",
+  "client.cliVersions.loadFailed": "Не удалось получить список версий. Можно выбрать уже загруженную версию.",
+  "client.cliVersions.unavailable": "Для этой версии нет пакета, совместимого с компьютером. Выберите другую версию.",
+  "client.cliVersions.busy": "Дождитесь завершения задач перед сменой версии.",
+  "client.cliVersions.updating": "Codex CLI обновляется. Повторите попытку позже.",
+  "client.cliVersions.locked": "Версия закреплена. Для обновления включите автообновление в меню Codex CLI в AgentHub на компьютере.",
+  "client.cliVersions.saveFailed": "Не удалось изменить параметры обновления Codex CLI. Повторите попытку.",
+  "client.cliVersions.updateHost": "Обновите Remote AI на удалённом компьютере, чтобы приостановить обновления или закрепить версию.",
+  "client.cliVersions.importPaused": "Пакет импортирован. Автообновление приостановлено. Обновите вручную после завершения задач."
+}

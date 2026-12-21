@@ -4,6 +4,7 @@ import officialAccounts from '../src/catalogs/client/zh/officialAccounts.json';
 import antigravity from '../src/catalogs/client/zh/antigravity.json';
 import imageEditor from '../src/catalogs/client/zh/imageEditor.json';
 import cliGui from '../src/catalogs/client/zh/cliGui.json';
+import cliVersions from '../src/catalogs/client/zh/cliVersions.json';
 import remoteCommand from '../src/catalogs/client/zh/remoteCommand.json';
 import computerUseAdmin from '../src/catalogs/client/zh/computerUseAdmin.json';
 import toolResults from '../src/catalogs/client/zh/toolResults.json';
@@ -92,6 +93,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(antigravity),
   ...Object.keys(taskRecovery),
   ...Object.keys(cliGui),
+  ...Object.keys(cliVersions),
   ...Object.keys(conversationSync),
   ...Object.keys(questions),
   ...Object.keys(remoteCommand),
@@ -180,6 +182,21 @@ it('preserves the complete pre-migration Chinese, English and Russian copy', () 
       .sort((a, b) => a[0].localeCompare(b[0], 'en'));
     expect(createHash('sha256').update(JSON.stringify(entries)).digest('hex'))
       .toBe(baselines[module as keyof typeof baselines]);
+  }
+});
+
+it('keeps CLI version controls offline and preserves exact versions across language changes', () => {
+  const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
+  const format = createErrorFormatter(client);
+  const version = '0.161.0';
+  for (const locale of enabledLanguages) {
+    app.setLocale(locale);
+    expect(app.t('client.cliVersions.pause')).toBe(client[locale]['client.cliVersions.pause']);
+    expect(app.t('client.cliVersions.pause')).not.toBe(app.t('client.cliVersions.resume'));
+    expect(app.t('client.cliVersions.pinTo', { version })).toContain(version);
+    expect(app.t('client.cliVersions.pinned', { version })).toContain(version);
+    expect(format(locale, 'client.cliVersions.locked')).toBe(client[locale]['client.cliVersions.locked']);
   }
 });
 

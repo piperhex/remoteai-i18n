@@ -1,0 +1,22 @@
+{
+  "client.cliVersions.automatic": "自动更新已开启",
+  "client.cliVersions.pause": "暂停更新",
+  "client.cliVersions.paused": "已暂停自动更新",
+  "client.cliVersions.resume": "恢复自动更新",
+  "client.cliVersions.pinned": "已固定为 {version}",
+  "client.cliVersions.history": "选择历史版本",
+  "client.cliVersions.hint": "固定版本后，Codex CLI 将停止自动更新。",
+  "client.cliVersions.search": "搜索或输入完整版本号",
+  "client.cliVersions.pin": "固定版本",
+  "client.cliVersions.pinTo": "固定为 {version}",
+  "client.cliVersions.switching": "正在切换到 {version}…",
+  "client.cliVersions.noMatch": "未找到匹配的版本，请输入完整版本号。",
+  "client.cliVersions.loadFailed": "无法获取在线版本，仍可选择已下载的版本。",
+  "client.cliVersions.unavailable": "此版本没有适用于这台电脑的安装包，请选择其他版本。",
+  "client.cliVersions.busy": "任务仍在运行，请在任务结束后切换版本。",
+  "client.cliVersions.updating": "Codex CLI 正在更新，请稍后再试。",
+  "client.cliVersions.locked": "版本已固定。如需更新，请在电脑端 AgentHub 的 Codex CLI 版本菜单中恢复自动更新。",
+  "client.cliVersions.saveFailed": "未能更改 Codex CLI 更新设置，请重试。",
+  "client.cliVersions.updateHost": "请先更新远程电脑上的 Remote AI，再暂停更新或固定版本。",
+  "client.cliVersions.importPaused": "安装包已导入。自动更新已暂停，请在任务结束后手动更新。"
+}
