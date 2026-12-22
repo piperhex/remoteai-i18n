@@ -6,6 +6,7 @@ import imageEditor from '../src/catalogs/client/zh/imageEditor.json';
 import cliGui from '../src/catalogs/client/zh/cliGui.json';
 import cliVersions from '../src/catalogs/client/zh/cliVersions.json';
 import remoteCommand from '../src/catalogs/client/zh/remoteCommand.json';
+import localAgent from '../src/catalogs/client/zh/localAgent.json';
 import computerUseAdmin from '../src/catalogs/client/zh/computerUseAdmin.json';
 import toolResults from '../src/catalogs/client/zh/toolResults.json';
 import { createHash } from 'node:crypto';
@@ -111,6 +112,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(totpBinding),
   ...Object.keys(deviceScreen),
   ...Object.keys(messageQueue),
+  ...Object.keys(localAgent),
   ...Object.keys(ssh),
   ...Object.keys(downloadSelection),
   ...Object.keys(downloadTiming),
@@ -198,6 +200,20 @@ it('keeps CLI version controls offline and preserves exact versions across langu
     expect(app.t('client.cliVersions.pinned', { version })).toContain(version);
     expect(format(locale, 'client.cliVersions.locked')).toBe(client[locale]['client.cliVersions.locked']);
   }
+});
+
+it('keeps the selected agent computer and the command status readable offline in every client language', () => {
+  const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
+  const format = createErrorFormatter(client);
+  for (const locale of enabledLanguages) {
+    app.setLocale(locale);
+    expect(app.t('client.localAgent.via', { computer: 'Office PC' })).toContain('Office PC');
+    expect(app.t('client.localAgent.description')).toContain(app.t('client.git.local'));
+    expect(format(locale, 'client.localAgent.unconfirmed')).toBe(client[locale]['client.localAgent.unconfirmed']);
+  }
+  const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
+  expect(fallback.t('client.localAgent.enabled')).toBe(client.en['client.localAgent.enabled']);
 });
 
 it('keeps Android device access prompts available offline after a language switch', () => {

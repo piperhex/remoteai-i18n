@@ -1,0 +1,12 @@
+{
+  "client.localAgent.enabled": "ほかのパソコンのエージェントをローカルで使う",
+  "client.localAgent.description": "両方のパソコンでリモートコマンドを有効にし、「ローカル」からエージェントを実行するパソコンを選びます。会話、コマンドの実行結果、ファイルの変更がここに表示されます。",
+  "client.localAgent.choose": "エージェントを実行するパソコンを選択",
+  "client.localAgent.hint": "会話履歴とコマンドの実行結果は、選んだパソコンから取得します。",
+  "client.localAgent.via": "ローカル · {computer}",
+  "client.localAgent.unavailable": "リモートコマンドは無効です",
+  "client.localAgent.disabled": "先に Agent Hub の設定で「メッセージ送信」からこの機能を有効にしてください。",
+  "client.localAgent.upgrade": "エージェントを使うには、選んだパソコンの Remote AI を更新してください。",
+  "client.localAgent.unconfirmed": "コマンドがすでに実行された可能性があります。再試行する前に、選んだパソコンの会話を確認してください。",
+  "client.localAgent.checkConnection": "両方のパソコンでリモートコマンドを有効にし、オンラインで同じアカウントにログインしていることを確認してください。"
+}

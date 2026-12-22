@@ -154,6 +154,16 @@ export interface MessageParams18 {
   "client.library.expandFileList": Record<string, never>;
   "client.library.folderChanged": Record<string, never>;
   "client.library.folderUnavailable": Record<string, never>;
+  "client.localAgent.checkConnection": Record<string, never>;
+  "client.localAgent.choose": Record<string, never>;
+  "client.localAgent.description": Record<string, never>;
+  "client.localAgent.disabled": Record<string, never>;
+  "client.localAgent.enabled": Record<string, never>;
+  "client.localAgent.hint": Record<string, never>;
+  "client.localAgent.unavailable": Record<string, never>;
+  "client.localAgent.unconfirmed": Record<string, never>;
+  "client.localAgent.upgrade": Record<string, never>;
+  "client.localAgent.via": { "computer": string | number };
   "client.lounge.about": Record<string, never>;
   "client.lounge.accountLookupAmbiguous": Record<string, never>;
   "client.lounge.accountLookupFailed": Record<string, never>;
@@ -190,14 +200,4 @@ export interface MessageParams18 {
   "client.lounge.chats": Record<string, never>;
   "client.lounge.chooseAvatar": Record<string, never>;
   "client.lounge.clearNickname": Record<string, never>;
-  "client.lounge.clearRemark": Record<string, never>;
-  "client.lounge.closePeople": Record<string, never>;
-  "client.lounge.connected": Record<string, never>;
-  "client.lounge.connecting": Record<string, never>;
-  "client.lounge.contactsSyncFailed": Record<string, never>;
-  "client.lounge.conversationReset": Record<string, never>;
-  "client.lounge.copyMessage": Record<string, never>;
-  "client.lounge.deleteChat": Record<string, never>;
-  "client.lounge.deleteConfirm": Record<string, never>;
-  "client.lounge.deleteFailed": Record<string, never>;
 }

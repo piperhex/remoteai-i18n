@@ -1,0 +1,12 @@
+{
+  "client.localAgent.enabled": "Use another computer’s agent locally",
+  "client.localAgent.description": "Enable Remote Command on both computers, then choose a computer under Local to run the agent. Chats, command results and file changes appear here.",
+  "client.localAgent.choose": "Choose where to run the agent",
+  "client.localAgent.hint": "Chat history and command results come from the selected computer.",
+  "client.localAgent.via": "Local · {computer}",
+  "client.localAgent.unavailable": "Remote Command off",
+  "client.localAgent.disabled": "Turn on this feature under Message sending in Agent Hub settings first.",
+  "client.localAgent.upgrade": "Update Remote AI on the selected computer before using its agent.",
+  "client.localAgent.unconfirmed": "The command may have run. Check the conversation on the selected computer before trying again.",
+  "client.localAgent.checkConnection": "Enable Remote Command on both computers. Make sure both are online and signed in to the same account."
+}
