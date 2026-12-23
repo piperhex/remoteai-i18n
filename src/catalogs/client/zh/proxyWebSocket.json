@@ -1,4 +1,7 @@
 {
+  "client.proxyImageReuse.agentHub": "Agent Hub 复用图片",
+  "client.proxyImageReuse.local": "本地代理复用图片",
+  "client.proxyImageReuse.description": "使用官方账号通过 HTTP 发送图片时，图片会上传到 OpenAI，后续请求可直接复用。关闭后不会删除已上传的图片。",
   "client.proxyWebSocket.tab": "代理设置",
   "client.proxyWebSocket.agentHub": "Agent Hub 的 WebSocket 支持",
   "client.proxyWebSocket.local": "本地代理的 WebSocket 支持",

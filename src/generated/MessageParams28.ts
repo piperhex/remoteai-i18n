@@ -82,6 +82,9 @@ export interface MessageParams28 {
   "client.projectPicker.documents": Record<string, never>;
   "client.projectPicker.useFolder": Record<string, never>;
   "client.projectPicker.workWithoutProject": Record<string, never>;
+  "client.proxyImageReuse.agentHub": Record<string, never>;
+  "client.proxyImageReuse.description": Record<string, never>;
+  "client.proxyImageReuse.local": Record<string, never>;
   "client.proxyWebSocket.agentHub": Record<string, never>;
   "client.proxyWebSocket.description": Record<string, never>;
   "client.proxyWebSocket.interrupted": Record<string, never>;
@@ -197,7 +200,4 @@ export interface MessageParams28 {
   "client.remoteDesktop.couldNotSwitchPrivacyScreenPleaseTryAgain": Record<string, never>;
   "client.remoteDesktop.couldNotSwitchPrivacyScreenReconnectAndTryAgain": Record<string, never>;
   "client.remoteDesktop.customFrameRate": Record<string, never>;
-  "client.remoteDesktop.decode": Record<string, never>;
-  "client.remoteDesktop.deviceFingerprint": Record<string, never>;
-  "client.remoteDesktop.display": Record<string, never>;
 }

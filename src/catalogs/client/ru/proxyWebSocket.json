@@ -1,4 +1,7 @@
 {
+  "client.proxyImageReuse.agentHub": "Повторное использование изображений в Agent Hub",
+  "client.proxyImageReuse.local": "Повторное использование изображений в локальном прокси",
+  "client.proxyImageReuse.description": "При запросах по HTTP с официальным аккаунтом изображения загружаются в OpenAI для повторного использования. Отключение этой настройки не удалит загруженные изображения.",
   "client.proxyWebSocket.tab": "Настройки прокси",
   "client.proxyWebSocket.agentHub": "Поддержка WebSocket в Agent Hub",
   "client.proxyWebSocket.local": "Поддержка WebSocket в локальном прокси",

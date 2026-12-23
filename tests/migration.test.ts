@@ -197,6 +197,9 @@ it('keeps the two WebSocket switches distinct and available offline after langua
     app.setLocale(locale);
     expect(app.t('client.proxyWebSocket.agentHub')).toContain('Agent Hub');
     expect(app.t('client.proxyWebSocket.local')).toContain('WebSocket');
+    expect(app.t('client.proxyImageReuse.agentHub')).toContain('Agent Hub');
+    expect(app.t('client.proxyImageReuse.local')).not.toBe(app.t('client.proxyImageReuse.agentHub'));
+    expect(app.t('client.proxyImageReuse.description')).toContain('OpenAI');
     expect(app.t('client.proxyWebSocket.agentHub')).not.toBe(app.t('client.proxyWebSocket.local'));
     expect(app.t('client.proxyWebSocket.description')).toContain('HTTP');
     expect(app.t('client.proxyWebSocket.restart')).toContain('Codex CLI');

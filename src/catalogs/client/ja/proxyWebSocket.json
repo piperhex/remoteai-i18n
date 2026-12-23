@@ -1,4 +1,7 @@
 {
+  "client.proxyImageReuse.agentHub": "Agent Hub で画像を再利用",
+  "client.proxyImageReuse.local": "ローカルプロキシで画像を再利用",
+  "client.proxyImageReuse.description": "公式アカウントで HTTP 経由で送る画像は、再利用のために OpenAI にアップロードされます。オフにしても、アップロード済みの画像は削除されません。",
   "client.proxyWebSocket.tab": "プロキシ設定",
   "client.proxyWebSocket.agentHub": "Agent Hub の WebSocket 対応",
   "client.proxyWebSocket.local": "ローカルプロキシの WebSocket 対応",

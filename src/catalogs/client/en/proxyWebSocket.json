@@ -1,4 +1,7 @@
 {
+  "client.proxyImageReuse.agentHub": "Reuse images in Agent Hub",
+  "client.proxyImageReuse.local": "Reuse images in the local proxy",
+  "client.proxyImageReuse.description": "For HTTP requests with an official account, images are uploaded to OpenAI for reuse. Turning this off won’t delete previous uploads.",
   "client.proxyWebSocket.tab": "Proxy settings",
   "client.proxyWebSocket.agentHub": "WebSocket support for Agent Hub",
   "client.proxyWebSocket.local": "WebSocket support for the local proxy",
