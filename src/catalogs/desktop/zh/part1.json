@@ -92,7 +92,7 @@
   "autoReset.saveError": "设置保存失败，请检查账户是否仍可用后重试。",
   "nav.skills": "插件",
   "nav.sessions": "会话管理",
-  "nav.proxySessions": "代理会话",
+  "nav.proxySessions": "代理日志",
   "nav.claudeCode": "三方 App 接入",
   "nav.systemPrompts": "系统提示词",
   "topbar.systemPromptsEyebrow": "代理 / 系统提示词",

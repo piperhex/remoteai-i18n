@@ -100,7 +100,7 @@
   "autoReset.saveError": "Не удалось сохранить настройки. Убедитесь, что выбранные аккаунты ещё доступны, и повторите попытку.",
   "nav.skills": "Плагины",
   "nav.sessions": "История чатов",
-  "nav.proxySessions": "Сеансы прокси",
+  "nav.proxySessions": "Журнал прокси",
   "nav.claudeCode": "Сторонние приложения",
   "nav.systemPrompts": "Системные инструкции",
   "topbar.systemPromptsEyebrow": "ПРОКСИ / СИСТЕМНЫЕ ИНСТРУКЦИИ",

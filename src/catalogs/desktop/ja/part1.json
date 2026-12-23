@@ -92,7 +92,7 @@
   "autoReset.saveError": "設定を保存できませんでした。選択したアカウントがまだ利用可能か確認して、やり直してください。",
   "nav.skills": "プラグイン",
   "nav.sessions": "セッション",
-  "nav.proxySessions": "プロキシセッション",
+  "nav.proxySessions": "プロキシログ",
   "nav.claudeCode": "サードパーティアプリケーション",
   "nav.systemPrompts": "システムプロンプト",
   "topbar.systemPromptsEyebrow": "プロキシ / システムプロンプト",

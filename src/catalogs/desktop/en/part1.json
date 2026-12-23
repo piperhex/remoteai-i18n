@@ -92,7 +92,7 @@
   "autoReset.saveError": "Could not save settings. Check that the selected accounts are still available and retry.",
   "nav.skills": "Plugins",
   "nav.sessions": "Sessions",
-  "nav.proxySessions": "Proxy sessions",
+  "nav.proxySessions": "Proxy logs",
   "nav.claudeCode": "Third-party Apps",
   "nav.systemPrompts": "System Prompts",
   "topbar.systemPromptsEyebrow": "PROXY / SYSTEM PROMPTS",
