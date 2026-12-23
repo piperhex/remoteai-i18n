@@ -197,6 +197,8 @@
   "providers.advanced.tooLarge": "These settings are too long. Shorten them and try again.",
   "providers.advanced.tooDeep": "Simplify the nested parameters and try again.",
   "providers.form.supportsFastModeHint": "Use the Normal / Fast switch at the top of the page. Clear this option if the API does not support Fast mode.",
+  "providers.form.imageUpload": "Upload and reuse images",
+  "providers.form.imageUploadHint": "The proxy uploads images in requests, including those in earlier messages and tool results, to this service for reuse. The service must support file uploads and image references. Turning this off won’t delete uploaded images.",
   "providers.form.keepApiKey": "Leave blank to keep saved key",
   "providers.form.newApiKey": "sk-...",
   "providers.form.upstreamApi": "Upstream API",

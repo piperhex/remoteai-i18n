@@ -197,6 +197,8 @@
   "providers.advanced.tooLarge": "設定が長すぎます。短くしてやり直してください。",
   "providers.advanced.tooDeep": "ネストされたパラメータを簡略化して、もう一度試してください。",
   "providers.form.supportsFastModeHint": "ページの上部にある 標準/高速 スイッチを使ってください。API が高速モードをサポートしていない場合は、このオプションを無効にしてください。",
+  "providers.form.imageUpload": "画像のアップロードと参照",
+  "providers.form.imageUploadHint": "プロキシは、過去のメッセージやツールの実行結果を含め、リクエスト内の画像をこのサービスにアップロードして再利用します。ファイルのアップロードと画像の参照に対応したサービスで利用できます。オフにしても、アップロード済みの画像は削除されません。",
   "providers.form.keepApiKey": "保存された鍵を保持するには空白にしておく",
   "providers.form.newApiKey": "sk-...",
   "providers.form.upstreamApi": "アップストリームAPI",

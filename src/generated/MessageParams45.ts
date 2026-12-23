@@ -85,6 +85,8 @@ export interface MessageParams45 {
   "providers.form.contextWindow": Record<string, never>;
   "providers.form.contextWindowHint": Record<string, never>;
   "providers.form.imageInputModels": Record<string, never>;
+  "providers.form.imageUpload": Record<string, never>;
+  "providers.form.imageUploadHint": Record<string, never>;
   "providers.form.keepApiKey": Record<string, never>;
   "providers.form.keepBalanceToken": Record<string, never>;
   "providers.form.keepWalletPassword": Record<string, never>;
@@ -198,6 +200,4 @@ export interface MessageParams45 {
   "providers.presets.title": Record<string, never>;
   "providers.proxy.activateOpenaiAuthAccount": Record<string, never>;
   "providers.proxy.addressesFailed": Record<string, never>;
-  "providers.proxy.agentIdentityProxyOnly": Record<string, never>;
-  "providers.proxy.agentIdentityUnsupported": Record<string, never>;
 }

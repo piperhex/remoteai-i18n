@@ -197,6 +197,8 @@
   "providers.advanced.tooLarge": "设置内容过长，请精简后重试。",
   "providers.advanced.tooDeep": "参数嵌套过多，请简化后重试。",
   "providers.form.supportsFastModeHint": "勾选后，可通过页面顶部的普通 / Fast 开关统一切换；API 不支持 Fast 时请取消勾选。",
+  "providers.form.imageUpload": "图片上传与引用",
+  "providers.form.imageUploadHint": "代理会把请求中的图片（包括历史消息和工具结果中的图片）上传到此服务，供后续请求引用。服务需支持文件上传和图片引用。关闭后不会删除已上传的图片。",
   "providers.form.keepApiKey": "留空则沿用已保存的密钥",
   "providers.form.newApiKey": "sk-...",
   "providers.form.upstreamApi": "上游 API",
