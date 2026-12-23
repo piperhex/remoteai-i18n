@@ -82,6 +82,13 @@ export interface MessageParams28 {
   "client.projectPicker.documents": Record<string, never>;
   "client.projectPicker.useFolder": Record<string, never>;
   "client.projectPicker.workWithoutProject": Record<string, never>;
+  "client.proxyWebSocket.agentHub": Record<string, never>;
+  "client.proxyWebSocket.description": Record<string, never>;
+  "client.proxyWebSocket.interrupted": Record<string, never>;
+  "client.proxyWebSocket.local": Record<string, never>;
+  "client.proxyWebSocket.nextMessage": Record<string, never>;
+  "client.proxyWebSocket.restart": Record<string, never>;
+  "client.proxyWebSocket.tab": Record<string, never>;
   "client.questions.customReply": Record<string, never>;
   "client.questions.next": Record<string, never>;
   "client.questions.position": { "current": string | number; "total": string | number };
@@ -193,11 +200,4 @@ export interface MessageParams28 {
   "client.remoteDesktop.decode": Record<string, never>;
   "client.remoteDesktop.deviceFingerprint": Record<string, never>;
   "client.remoteDesktop.display": Record<string, never>;
-  "client.remoteDesktop.displaySettings": Record<string, never>;
-  "client.remoteDesktop.displaySettingsOptions": Record<string, never>;
-  "client.remoteDesktop.displayWindowOpen": Record<string, never>;
-  "client.remoteDesktop.displayWindowUnavailable": Record<string, never>;
-  "client.remoteDesktop.dragging": Record<string, never>;
-  "client.remoteDesktop.dragTheHorizontalGripToMoveTheMousePanel": Record<string, never>;
-  "client.remoteDesktop.editSignInDetails": Record<string, never>;
 }

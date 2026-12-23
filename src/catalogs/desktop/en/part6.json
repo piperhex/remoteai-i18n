@@ -101,7 +101,7 @@
   "providers.proxy.localEndpoint": "This computer",
   "providers.proxy.lanEndpoint": "Local network",
   "providers.proxy.endpointsUnavailable": "Start the proxy to view its endpoints.",
-  "providers.proxy.settingsStopped": "Start the local proxy to change these settings.",
+  "providers.proxy.settingsStopped": "Start the local proxy to change LAN settings.",
   "providers.proxy.saveKeyBeforeLan": "Generate or enter an API key, then save it to enable LAN access.",
   "providers.proxy.configuredLanApiKey": "Key configured. Enter a new key to update it.",
   "providers.proxy.generateApiKey": "Generate",

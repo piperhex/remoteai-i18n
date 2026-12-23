@@ -66,6 +66,10 @@
       "target": "apps/desktop/src-tauri/src/storage/interface_copy_japanese.rs"
     },
     {
+      "source": "platform/desktop/src-tauri/src/local_proxy/responses_ws/copy.rs",
+      "target": "apps/desktop/src-tauri/src/local_proxy/responses_ws/copy.rs"
+    },
+    {
       "source": "platform/desktop/src-tauri/src/local_proxy/error_messages/russian.rs",
       "target": "apps/desktop/src-tauri/src/local_proxy/error_messages/russian.rs"
     },

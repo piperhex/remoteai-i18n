@@ -101,7 +101,7 @@
   "providers.proxy.localEndpoint": "本机",
   "providers.proxy.lanEndpoint": "局域网",
   "providers.proxy.endpointsUnavailable": "启动代理后即可查看端点。",
-  "providers.proxy.settingsStopped": "启动本地代理后即可修改设置。",
+  "providers.proxy.settingsStopped": "启动本地代理后即可修改局域网设置。",
   "providers.proxy.saveKeyBeforeLan": "请先生成或填写并保存 API Key，再开启局域网监听。",
   "providers.proxy.configuredLanApiKey": "已设置，可填写新 API Key",
   "providers.proxy.generateApiKey": "生成",

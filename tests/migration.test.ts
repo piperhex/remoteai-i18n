@@ -7,6 +7,7 @@ import cliGui from '../src/catalogs/client/zh/cliGui.json';
 import cliVersions from '../src/catalogs/client/zh/cliVersions.json';
 import remoteCommand from '../src/catalogs/client/zh/remoteCommand.json';
 import localAgent from '../src/catalogs/client/zh/localAgent.json';
+import proxyWebSocket from '../src/catalogs/client/zh/proxyWebSocket.json';
 import computerUseAdmin from '../src/catalogs/client/zh/computerUseAdmin.json';
 import toolResults from '../src/catalogs/client/zh/toolResults.json';
 import { createHash } from 'node:crypto';
@@ -113,6 +114,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(deviceScreen),
   ...Object.keys(messageQueue),
   ...Object.keys(localAgent),
+  ...Object.keys(proxyWebSocket),
   ...Object.keys(ssh),
   ...Object.keys(downloadSelection),
   ...Object.keys(downloadTiming),
@@ -185,6 +187,23 @@ it('preserves the complete pre-migration Chinese, English and Russian copy', () 
     expect(createHash('sha256').update(JSON.stringify(entries)).digest('hex'))
       .toBe(baselines[module as keyof typeof baselines]);
   }
+});
+
+it('keeps the two WebSocket switches distinct and available offline after language changes', () => {
+  const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
+  const format = createErrorFormatter(client);
+  for (const locale of enabledLanguages) {
+    app.setLocale(locale);
+    expect(app.t('client.proxyWebSocket.agentHub')).toContain('Agent Hub');
+    expect(app.t('client.proxyWebSocket.local')).toContain('WebSocket');
+    expect(app.t('client.proxyWebSocket.agentHub')).not.toBe(app.t('client.proxyWebSocket.local'));
+    expect(app.t('client.proxyWebSocket.description')).toContain('HTTP');
+    expect(app.t('client.proxyWebSocket.restart')).toContain('Codex CLI');
+    expect(format(locale, 'client.proxyWebSocket.interrupted')).toBe(client[locale]['client.proxyWebSocket.interrupted']);
+  }
+  const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
+  expect(fallback.t('client.proxyWebSocket.tab')).toBe(client.en['client.proxyWebSocket.tab']);
 });
 
 it('keeps CLI version controls offline and preserves exact versions across language changes', () => {

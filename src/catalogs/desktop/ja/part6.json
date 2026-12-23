@@ -101,7 +101,7 @@
   "providers.proxy.localEndpoint": "このコンピュータ",
   "providers.proxy.lanEndpoint": "ローカルネットワーク",
   "providers.proxy.endpointsUnavailable": "エンドポイントを表示するためにプロキシを開始します。",
-  "providers.proxy.settingsStopped": "これらの設定を変更するには、ローカルのプロキシを起動してください。",
+  "providers.proxy.settingsStopped": "LAN 設定を変更するには、ローカルプロキシを起動してください。",
   "providers.proxy.saveKeyBeforeLan": "次に、LANアクセスを有効にするために API キーを生成または入力し、保存します。",
   "providers.proxy.configuredLanApiKey": "鍵が設定されました。更新するには新しい鍵を入力してください。",
   "providers.proxy.generateApiKey": "生成",

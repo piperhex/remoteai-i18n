@@ -101,7 +101,7 @@
   "providers.proxy.localEndpoint": "Этот компьютер",
   "providers.proxy.lanEndpoint": "Локальная сеть",
   "providers.proxy.endpointsUnavailable": "Запустите прокси, чтобы увидеть его адреса API.",
-  "providers.proxy.settingsStopped": "Запустите локальный прокси, чтобы изменить эти настройки.",
+  "providers.proxy.settingsStopped": "Запустите локальный прокси, чтобы изменить настройки локальной сети.",
   "providers.proxy.saveKeyBeforeLan": "Создайте или введите ключ API и сохраните его, чтобы включить доступ из локальной сети.",
   "providers.proxy.configuredLanApiKey": "Ключ настроен. Введите новый ключ, чтобы обновить его.",
   "providers.proxy.generateApiKey": "Создать",

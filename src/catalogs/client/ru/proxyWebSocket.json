@@ -1,0 +1,9 @@
+{
+  "client.proxyWebSocket.tab": "Настройки прокси",
+  "client.proxyWebSocket.agentHub": "Поддержка WebSocket в Agent Hub",
+  "client.proxyWebSocket.local": "Поддержка WebSocket в локальном прокси",
+  "client.proxyWebSocket.description": "Изображения, сообщения и результаты работы инструментов реже отправляются повторно в одном чате. Если сервис не поддерживает WebSocket, прокси автоматически использует HTTP.",
+  "client.proxyWebSocket.nextMessage": "Изменение вступит в силу со следующего сообщения и не прервёт текущий ответ.",
+  "client.proxyWebSocket.restart": "Чтобы применить изменение, перезапустите открытые сеансы Codex CLI.",
+  "client.proxyWebSocket.interrupted": "Соединение прервано. Не удалось выяснить, выполнен ли запрос. Проверьте чат, прежде чем повторить попытку."
+}

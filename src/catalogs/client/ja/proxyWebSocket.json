@@ -1,0 +1,9 @@
+{
+  "client.proxyWebSocket.tab": "プロキシ設定",
+  "client.proxyWebSocket.agentHub": "Agent Hub の WebSocket 対応",
+  "client.proxyWebSocket.local": "ローカルプロキシの WebSocket 対応",
+  "client.proxyWebSocket.description": "同じ会話で画像やメッセージ、ツールの結果を繰り返し送信する回数を減らします。サービスが対応していない場合は、自動的に HTTP に切り替わります。",
+  "client.proxyWebSocket.nextMessage": "現在の返信を中断せず、次のメッセージから適用されます。",
+  "client.proxyWebSocket.restart": "起動中の Codex CLI には、再起動後に反映されます。",
+  "client.proxyWebSocket.interrupted": "接続が切れたため、リクエストが実行されたか確認できません。再試行する前に会話を確認してください。"
+}
