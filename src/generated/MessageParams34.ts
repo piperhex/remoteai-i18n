@@ -24,7 +24,9 @@ export interface MessageParams34 {
   "client.wifiDebug.actionTitle": Record<string, never>;
   "client.wifiDebug.adb": Record<string, never>;
   "client.wifiDebug.adbActive": Record<string, never>;
+  "client.wifiDebug.adbCommandChannel": Record<string, never>;
   "client.wifiDebug.adbRoot": Record<string, never>;
+  "client.wifiDebug.allowAdbBackgroundTitle": Record<string, never>;
   "client.wifiDebug.allowAll": Record<string, never>;
   "client.wifiDebug.allowAllActive": Record<string, never>;
   "client.wifiDebug.allowAllDetails": Record<string, never>;
@@ -198,6 +200,4 @@ export interface MessageParams34 {
   "client.workbooks.redo": Record<string, never>;
   "client.workbooks.refresh": Record<string, never>;
   "client.workbooks.remote": Record<string, never>;
-  "client.workbooks.removed": Record<string, never>;
-  "client.workbooks.removeRecent": Record<string, never>;
 }
