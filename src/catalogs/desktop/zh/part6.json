@@ -231,6 +231,8 @@
   "providers.proxy.sessionsRequestNumber": "请求",
   "providers.proxy.sessionsRequestStartedAt": "请求时间",
   "providers.proxy.sessionsRequestStatusCode": "状态码",
+  "providers.proxy.sessionsRequestProtocol": "协议",
+  "providers.proxy.sessionsRequestUpstreamProtocol": "上游协议",
   "providers.proxy.sessionsRequestPending": "等待中",
   "providers.proxy.sessionsRequestHeaders": "标头",
   "providers.proxy.sessionsRequestPayload": "载荷",

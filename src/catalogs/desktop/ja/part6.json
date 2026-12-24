@@ -231,6 +231,8 @@
   "providers.proxy.sessionsRequestNumber": "リクエスト",
   "providers.proxy.sessionsRequestStartedAt": "リクエスト時刻",
   "providers.proxy.sessionsRequestStatusCode": "ステータスコード",
+  "providers.proxy.sessionsRequestProtocol": "プロトコル",
+  "providers.proxy.sessionsRequestUpstreamProtocol": "上流のプロトコル",
   "providers.proxy.sessionsRequestPending": "待機中",
   "providers.proxy.sessionsRequestHeaders": "ヘッダー",
   "providers.proxy.sessionsRequestPayload": "ペイロード",

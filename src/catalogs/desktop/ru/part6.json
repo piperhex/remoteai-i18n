@@ -231,6 +231,8 @@
   "providers.proxy.sessionsRequestNumber": "Запрос",
   "providers.proxy.sessionsRequestStartedAt": "Время запроса",
   "providers.proxy.sessionsRequestStatusCode": "Код статуса",
+  "providers.proxy.sessionsRequestProtocol": "Протокол",
+  "providers.proxy.sessionsRequestUpstreamProtocol": "Протокол подключения к серверу",
   "providers.proxy.sessionsRequestPending": "Ожидание",
   "providers.proxy.sessionsRequestHeaders": "Заголовки",
   "providers.proxy.sessionsRequestPayload": "Данные запроса",

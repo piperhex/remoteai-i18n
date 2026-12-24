@@ -231,6 +231,8 @@
   "providers.proxy.sessionsRequestNumber": "Request",
   "providers.proxy.sessionsRequestStartedAt": "Started at",
   "providers.proxy.sessionsRequestStatusCode": "Status code",
+  "providers.proxy.sessionsRequestProtocol": "Protocol",
+  "providers.proxy.sessionsRequestUpstreamProtocol": "Upstream protocol",
   "providers.proxy.sessionsRequestPending": "Pending",
   "providers.proxy.sessionsRequestHeaders": "Headers",
   "providers.proxy.sessionsRequestPayload": "Payload",

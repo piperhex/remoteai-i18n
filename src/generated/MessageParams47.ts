@@ -20,6 +20,7 @@ export interface MessageParams47 {
   "providers.proxy.sessionsRequestPlainMode": Record<string, never>;
   "providers.proxy.sessionsRequestPreview": Record<string, never>;
   "providers.proxy.sessionsRequestPreviousMatch": Record<string, never>;
+  "providers.proxy.sessionsRequestProtocol": Record<string, never>;
   "providers.proxy.sessionsRequestReasoning": Record<string, never>;
   "providers.proxy.sessionsRequestResponded": { "time": string | number };
   "providers.proxy.sessionsRequestResponse": Record<string, never>;
@@ -37,6 +38,7 @@ export interface MessageParams47 {
   "providers.proxy.sessionsRequestTokensCalculating": Record<string, never>;
   "providers.proxy.sessionsRequestTokensTooltip": Record<string, never>;
   "providers.proxy.sessionsRequestUnknown": Record<string, never>;
+  "providers.proxy.sessionsRequestUpstreamProtocol": Record<string, never>;
   "providers.proxy.sessionsRequestViewConversation": Record<string, never>;
   "providers.proxy.sessionsTarget": Record<string, never>;
   "providers.proxy.sessionsTitle": Record<string, never>;
@@ -198,6 +200,4 @@ export interface MessageParams47 {
   "settings.floatingBubble.lowQuota": Record<string, never>;
   "settings.floatingBubble.primaryRemaining": Record<string, never>;
   "settings.floatingBubble.quotaStatus": Record<string, never>;
-  "settings.floatingBubble.remainingQuota": Record<string, never>;
-  "settings.floatingBubble.remainingResets": Record<string, never>;
 }
