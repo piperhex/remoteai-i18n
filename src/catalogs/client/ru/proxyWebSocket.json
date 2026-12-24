@@ -6,6 +6,9 @@
   "client.proxyWebSocket.agentHub": "Поддержка WebSocket в Agent Hub",
   "client.proxyWebSocket.local": "Поддержка WebSocket в локальном прокси",
   "client.proxyWebSocket.description": "Изображения, сообщения и результаты работы инструментов реже отправляются повторно в одном чате. Если сервис не поддерживает WebSocket, прокси автоматически использует HTTP.",
+  "client.proxyWebSocket.idleDisconnect": "Отключение при бездействии",
+  "client.proxyWebSocket.idleHint": "Выберите от 1 до 60 минут. Во время выполнения задач соединение сохраняется.",
+  "client.proxyWebSocket.idleInvalid": "Введите целое число от 1 до 60.",
   "client.proxyWebSocket.nextMessage": "Изменение вступит в силу со следующего сообщения и не прервёт текущий ответ.",
   "client.proxyWebSocket.restart": "Чтобы применить изменение, перезапустите открытые сеансы Codex CLI.",
   "client.proxyWebSocket.interrupted": "Соединение прервано. Не удалось выяснить, выполнен ли запрос. Проверьте чат, прежде чем повторить попытку."

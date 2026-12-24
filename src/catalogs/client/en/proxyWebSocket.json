@@ -6,6 +6,9 @@
   "client.proxyWebSocket.agentHub": "WebSocket support for Agent Hub",
   "client.proxyWebSocket.local": "WebSocket support for the local proxy",
   "client.proxyWebSocket.description": "Send fewer repeated images, messages and tool results in the same conversation. If the service doesn’t support WebSockets, the proxy uses HTTP automatically.",
+  "client.proxyWebSocket.idleDisconnect": "Disconnect when idle",
+  "client.proxyWebSocket.idleHint": "Choose 1–60 minutes. Active tasks keep their connection.",
+  "client.proxyWebSocket.idleInvalid": "Enter a whole number from 1 to 60.",
   "client.proxyWebSocket.nextMessage": "Applies to your next message without interrupting the current reply.",
   "client.proxyWebSocket.restart": "Restart any open Codex CLI sessions to apply this change.",
   "client.proxyWebSocket.interrupted": "The connection dropped before the request could be confirmed. Check the conversation before retrying."

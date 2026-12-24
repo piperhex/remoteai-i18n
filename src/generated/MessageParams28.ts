@@ -87,6 +87,9 @@ export interface MessageParams28 {
   "client.proxyImageReuse.local": Record<string, never>;
   "client.proxyWebSocket.agentHub": Record<string, never>;
   "client.proxyWebSocket.description": Record<string, never>;
+  "client.proxyWebSocket.idleDisconnect": Record<string, never>;
+  "client.proxyWebSocket.idleHint": Record<string, never>;
+  "client.proxyWebSocket.idleInvalid": Record<string, never>;
   "client.proxyWebSocket.interrupted": Record<string, never>;
   "client.proxyWebSocket.local": Record<string, never>;
   "client.proxyWebSocket.nextMessage": Record<string, never>;
@@ -197,7 +200,4 @@ export interface MessageParams28 {
   "client.remoteDesktop.couldNotChangeResolutionTryAnotherResolution": Record<string, never>;
   "client.remoteDesktop.couldNotResetPermissionRemoveTheOldAppFromPrivacy": Record<string, never>;
   "client.remoteDesktop.couldNotRestartQuitRemoteAiCompletelyThenOpenIt": Record<string, never>;
-  "client.remoteDesktop.couldNotSwitchPrivacyScreenPleaseTryAgain": Record<string, never>;
-  "client.remoteDesktop.couldNotSwitchPrivacyScreenReconnectAndTryAgain": Record<string, never>;
-  "client.remoteDesktop.customFrameRate": Record<string, never>;
 }

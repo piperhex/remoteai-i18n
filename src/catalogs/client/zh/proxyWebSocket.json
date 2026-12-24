@@ -6,6 +6,9 @@
   "client.proxyWebSocket.agentHub": "Agent Hub 的 WebSocket 支持",
   "client.proxyWebSocket.local": "本地代理的 WebSocket 支持",
   "client.proxyWebSocket.description": "同一对话中可减少重复发送图片、文字和工具结果。服务不支持时会自动改用 HTTP。",
+  "client.proxyWebSocket.idleDisconnect": "空闲自动断开",
+  "client.proxyWebSocket.idleHint": "可设置为 1–60 分钟。正在进行的任务不受影响。",
+  "client.proxyWebSocket.idleInvalid": "请输入 1 到 60 之间的整数。",
   "client.proxyWebSocket.nextMessage": "下次发送消息时生效，不会打断当前回复。",
   "client.proxyWebSocket.restart": "已打开的 Codex CLI 需要重启才能应用此设置。",
   "client.proxyWebSocket.interrupted": "连接中断，无法确认请求是否已执行。请先检查对话，再决定是否重试。"

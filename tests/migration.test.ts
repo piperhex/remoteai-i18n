@@ -197,6 +197,9 @@ it('keeps the two WebSocket switches distinct and available offline after langua
     app.setLocale(locale);
     expect(app.t('client.proxyWebSocket.agentHub')).toContain('Agent Hub');
     expect(app.t('client.proxyWebSocket.local')).toContain('WebSocket');
+    expect(app.t('client.proxyWebSocket.idleDisconnect')).toBe(client[locale]['client.proxyWebSocket.idleDisconnect']);
+    expect(app.t('client.proxyWebSocket.idleHint')).toContain('60');
+    expect(app.t('client.proxyWebSocket.idleInvalid')).toContain('60');
     expect(app.t('client.proxyImageReuse.agentHub')).toContain('Agent Hub');
     expect(app.t('client.proxyImageReuse.local')).not.toBe(app.t('client.proxyImageReuse.agentHub'));
     expect(app.t('client.proxyImageReuse.description')).toContain('OpenAI');
@@ -207,6 +210,7 @@ it('keeps the two WebSocket switches distinct and available offline after langua
   }
   const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
   expect(fallback.t('client.proxyWebSocket.tab')).toBe(client.en['client.proxyWebSocket.tab']);
+  expect(fallback.t('client.proxyWebSocket.idleDisconnect')).toBe(client.en['client.proxyWebSocket.idleDisconnect']);
 });
 
 it('keeps CLI version controls offline and preserves exact versions across language changes', () => {
