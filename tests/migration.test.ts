@@ -55,6 +55,7 @@ import projectExplorer from '../src/catalogs/client/zh/projectExplorer.json';
 import projectPicker from '../src/catalogs/client/zh/projectPicker.json';
 import mappingHub from '../src/catalogs/client/zh/mappingHub.json';
 import portManager from '../src/catalogs/client/zh/portManager.json';
+import androidDisplay from '../src/catalogs/client/zh/androidDisplay.json';
 import mappingEditor from '../src/catalogs/client/zh/mappingEditor.json';
 import mappingCertificate from '../src/catalogs/client/zh/mappingCertificate.json';
 import jsonPreview from '../src/catalogs/client/zh/jsonPreview.json';
@@ -142,6 +143,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(projectPicker),
   ...Object.keys(mappingHub),
   ...Object.keys(portManager),
+  ...Object.keys(androidDisplay),
   ...Object.keys(mappingEditor),
   ...Object.keys(mappingCertificate),
   ...Object.keys(jsonPreview),
@@ -187,6 +189,19 @@ it('preserves the complete pre-migration Chinese, English and Russian copy', () 
     expect(createHash('sha256').update(JSON.stringify(entries)).digest('hex'))
       .toBe(baselines[module as keyof typeof baselines]);
   }
+});
+
+it('has Android display copy and app-specific labels offline in every client language', () => {
+  const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
+  for (const language of enabledLanguages) {
+    app.setLocale(language);
+    expect(app.t('client.androidDisplay.title')).toBe(client[language]['client.androidDisplay.title']);
+    expect(app.t('client.androidDisplay.closeApp', { app: 'Example' })).toContain('Example');
+    expect(app.t('client.androidDisplay.mute')).not.toBe(app.t('client.androidDisplay.unmute'));
+  }
+  const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
+  expect(fallback.t('client.androidDisplay.title')).toBe(client.en['client.androidDisplay.title']);
 });
 
 it('keeps the two WebSocket switches distinct and available offline after language changes', () => {
