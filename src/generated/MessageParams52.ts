@@ -107,9 +107,13 @@ export interface MessageParams52 {
   "usage.remaining": Record<string, never>;
   "usage.secondaryMarker": Record<string, never>;
   "usage.speedFast": Record<string, never>;
+  "usage.speedFollowClient": Record<string, never>;
+  "usage.speedFollowHint": Record<string, never>;
   "usage.speedHint": Record<string, never>;
   "usage.speedMode": Record<string, never>;
   "usage.speedNormal": Record<string, never>;
+  "usage.speedOverrideHint": Record<string, never>;
+  "usage.speedProxyLabel": { "speed": string | number };
   "usage.speedProxyRequired": Record<string, never>;
   "usage.speedUnavailable": Record<string, never>;
   "usage.unit": Record<string, never>;
