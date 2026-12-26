@@ -45,6 +45,7 @@ export interface MessageParams26 {
   "client.notes.bodyHint": Record<string, never>;
   "client.notes.cancel": Record<string, never>;
   "client.notes.changed": Record<string, never>;
+  "client.notes.characters": Record<string, never>;
   "client.notes.collapseAll": Record<string, never>;
   "client.notes.confirmDelete": Record<string, never>;
   "client.notes.conflict": Record<string, never>;
@@ -61,9 +62,11 @@ export interface MessageParams26 {
   "client.notes.deleteLocal": Record<string, never>;
   "client.notes.deleteSyncedContents": Record<string, never>;
   "client.notes.dismiss": Record<string, never>;
+  "client.notes.document": Record<string, never>;
   "client.notes.drop": Record<string, never>;
   "client.notes.editor": Record<string, never>;
   "client.notes.empty": Record<string, never>;
+  "client.notes.emptyOutline": Record<string, never>;
   "client.notes.expandAll": Record<string, never>;
   "client.notes.export": Record<string, never>;
   "client.notes.exported": Record<string, never>;
@@ -72,6 +75,8 @@ export interface MessageParams26 {
   "client.notes.exporting": Record<string, never>;
   "client.notes.fetching": Record<string, never>;
   "client.notes.fileType": Record<string, never>;
+  "client.notes.focusHint": Record<string, never>;
+  "client.notes.focusMode": Record<string, never>;
   "client.notes.folderChanged": Record<string, never>;
   "client.notes.folderExists": Record<string, never>;
   "client.notes.folderLocal": Record<string, never>;
@@ -85,8 +90,10 @@ export interface MessageParams26 {
   "client.notes.insertTable": Record<string, never>;
   "client.notes.invalid": Record<string, never>;
   "client.notes.latest": Record<string, never>;
+  "client.notes.lines": Record<string, never>;
   "client.notes.local": Record<string, never>;
   "client.notes.localOnly": Record<string, never>;
+  "client.notes.minutes": { "minutes": string | number };
   "client.notes.missing": Record<string, never>;
   "client.notes.modePair": Record<string, never>;
   "client.notes.move": Record<string, never>;
@@ -95,8 +102,10 @@ export interface MessageParams26 {
   "client.notes.newer": { "version": string | number };
   "client.notes.noResults": Record<string, never>;
   "client.notes.offline": Record<string, never>;
+  "client.notes.outline": Record<string, never>;
   "client.notes.pending": Record<string, never>;
   "client.notes.privacy": Record<string, never>;
+  "client.notes.readingTime": Record<string, never>;
   "client.notes.refresh": Record<string, never>;
   "client.notes.remote": { "version": string | number };
   "client.notes.retry": Record<string, never>;
@@ -105,6 +114,7 @@ export interface MessageParams26 {
   "client.notes.saving": Record<string, never>;
   "client.notes.search": Record<string, never>;
   "client.notes.select": Record<string, never>;
+  "client.notes.selection": Record<string, never>;
   "client.notes.shortcutConflict": Record<string, never>;
   "client.notes.shortcutHint": Record<string, never>;
   "client.notes.shortcutInvalid": Record<string, never>;
@@ -113,6 +123,7 @@ export interface MessageParams26 {
   "client.notes.shortcutReset": Record<string, never>;
   "client.notes.shortcuts": Record<string, never>;
   "client.notes.shortcutSave": Record<string, never>;
+  "client.notes.statistics": Record<string, never>;
   "client.notes.storage": Record<string, never>;
   "client.notes.syncing": Record<string, never>;
   "client.notes.tableAbove": Record<string, never>;
@@ -147,7 +158,11 @@ export interface MessageParams26 {
   "client.notes.titleHint": Record<string, never>;
   "client.notes.toggleMode": Record<string, never>;
   "client.notes.tooLarge": { "size": string | number };
+  "client.notes.typewriterHint": Record<string, never>;
+  "client.notes.typewriterMode": Record<string, never>;
   "client.notes.untitled": Record<string, never>;
+  "client.notes.words": Record<string, never>;
+  "client.notes.writingModes": Record<string, never>;
   "client.npmScripts.invalid": Record<string, never>;
   "client.npmScripts.run": { "name": string | number };
   "client.npmScripts.stop": { "name": string | number };
@@ -185,19 +200,4 @@ export interface MessageParams26 {
   "client.officialAccounts.noDevice": Record<string, never>;
   "client.officialAccounts.openBrowser": Record<string, never>;
   "client.officialAccounts.openBrowserFailed": Record<string, never>;
-  "client.officialAccounts.pkceHint": Record<string, never>;
-  "client.officialAccounts.pkceLogin": Record<string, never>;
-  "client.officialAccounts.privateBrowserManual": Record<string, never>;
-  "client.officialAccounts.reauthorize": Record<string, never>;
-  "client.officialAccounts.refresh": Record<string, never>;
-  "client.officialAccounts.remove": Record<string, never>;
-  "client.officialAccounts.removeHint": Record<string, never>;
-  "client.officialAccounts.save": Record<string, never>;
-  "client.officialAccounts.saved": Record<string, never>;
-  "client.officialAccounts.selectDevice": Record<string, never>;
-  "client.officialAccounts.signInRequired": Record<string, never>;
-  "client.officialAccounts.source": Record<string, never>;
-  "client.officialAccounts.starting": Record<string, never>;
-  "client.officialAccounts.stateMismatch": Record<string, never>;
-  "client.officialAccounts.storageFailed": Record<string, never>;
 }
