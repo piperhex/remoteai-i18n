@@ -24,6 +24,8 @@
   "client.mindMap.fit": "全体を表示",
   "client.discovery.publishCoze": "「見つける」から Coze を開き、使用するコンテンツを公開してください。",
   "client.discovery.title": "見つける",
+  "client.discovery.referenceInAgentHub": "Agent Hub に引用",
+  "client.discovery.referenceReadFailed": "内容を読み込めませんでした。項目を開いてからもう一度お試しください。",
   "client.discovery.twoFactor": "2FA",
   "client.discovery.back": "見つけるに戻る",
   "client.discovery.ssh": "SSH",

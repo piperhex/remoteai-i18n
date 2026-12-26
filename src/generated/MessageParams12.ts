@@ -114,6 +114,8 @@ export interface MessageParams12 {
   "client.dictation.yourSessionExpiredSignInAgainAndRetry": Record<string, never>;
   "client.discovery.back": Record<string, never>;
   "client.discovery.publishCoze": Record<string, never>;
+  "client.discovery.referenceInAgentHub": Record<string, never>;
+  "client.discovery.referenceReadFailed": Record<string, never>;
   "client.discovery.ssh": Record<string, never>;
   "client.discovery.sshComputerHint": Record<string, never>;
   "client.discovery.sshViaComputer": { "name": string | number };
@@ -198,6 +200,4 @@ export interface MessageParams12 {
   "client.downloads.incomplete": Record<string, never>;
   "client.downloads.interruptedDownloadsRetryAutomaticallyUpTo5Times": Record<string, never>;
   "client.downloads.invalidDownloadDataReconnectAndTryAgain": Record<string, never>;
-  "client.downloads.keep": Record<string, never>;
-  "client.downloads.keepUsingTheAppCheckProgressHereOrInNotifications": Record<string, never>;
 }

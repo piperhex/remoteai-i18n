@@ -24,6 +24,8 @@
   "client.mindMap.fit": "Показать всю карту",
   "client.discovery.publishCoze": "Откройте Coze в разделе «Обзор» и опубликуйте нужное содержимое.",
   "client.discovery.title": "Обзор",
+  "client.discovery.referenceInAgentHub": "Добавить в чат Agent Hub",
+  "client.discovery.referenceReadFailed": "Не удалось прочитать содержимое. Откройте файл и попробуйте ещё раз.",
   "client.discovery.twoFactor": "2FA",
   "client.discovery.back": "Назад к обзору",
   "client.discovery.ssh": "SSH",

@@ -24,6 +24,8 @@
   "client.mindMap.fit": "适应画布",
   "client.discovery.publishCoze": "请在「发现」中打开 Coze，发布需要使用的内容。",
   "client.discovery.title": "发现",
+  "client.discovery.referenceInAgentHub": "引用到 Agent Hub",
+  "client.discovery.referenceReadFailed": "暂时无法读取这份内容，请打开后重试。",
   "client.discovery.twoFactor": "2FA",
   "client.discovery.back": "返回发现",
   "client.discovery.ssh": "SSH",
