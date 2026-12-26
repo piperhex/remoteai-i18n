@@ -112,11 +112,22 @@ export interface MessageParams12 {
   "client.dictation.voiceRecordingIsUnsupportedPleaseUpdateYourAppOrBrowser": Record<string, never>;
   "client.dictation.voiceTranscriptionIsCurrentlyUnavailableForThisAccount": Record<string, never>;
   "client.dictation.yourSessionExpiredSignInAgainAndRetry": Record<string, never>;
+  "client.discovery.ask": Record<string, never>;
+  "client.discovery.assistant": Record<string, never>;
   "client.discovery.back": Record<string, never>;
+  "client.discovery.documentContext": Record<string, never>;
+  "client.discovery.exampleBoard": Record<string, never>;
+  "client.discovery.exampleMap": Record<string, never>;
+  "client.discovery.exampleNote": Record<string, never>;
+  "client.discovery.examplePresentation": Record<string, never>;
+  "client.discovery.exampleWorkbook": Record<string, never>;
+  "client.discovery.moveChat": Record<string, never>;
   "client.discovery.ppt": Record<string, never>;
   "client.discovery.publishCoze": Record<string, never>;
   "client.discovery.referenceInAgentHub": Record<string, never>;
   "client.discovery.referenceReadFailed": Record<string, never>;
+  "client.discovery.resizeChat": Record<string, never>;
+  "client.discovery.selectComputer": Record<string, never>;
   "client.discovery.ssh": Record<string, never>;
   "client.discovery.sshComputerHint": Record<string, never>;
   "client.discovery.sshViaComputer": { "name": string | number };
@@ -189,15 +200,4 @@ export interface MessageParams12 {
   "client.downloads.downloadsContinueBetweenPagesReopenThisTabToResumeWhen": Record<string, never>;
   "client.downloads.downloadsContinueBetweenPagesSaveFilesToYourDeviceWhen": Record<string, never>;
   "client.downloads.downloadsContinueInTheBackgroundTrackProgressInDownloads": Record<string, never>;
-  "client.downloads.durationHours": { "hours": string | number; "minutes": string | number; "seconds": string | number };
-  "client.downloads.durationLessThanSecond": Record<string, never>;
-  "client.downloads.durationMinutes": { "minutes": string | number; "seconds": string | number };
-  "client.downloads.durationSeconds": { "seconds": string | number };
-  "client.downloads.editedFiles": { "count": string | number };
-  "client.downloads.fileDownload": Record<string, never>;
-  "client.downloads.fileVerificationFailedPleaseTryAgain": Record<string, never>;
-  "client.downloads.goBack": Record<string, never>;
-  "client.downloads.htmlPreview": Record<string, never>;
-  "client.downloads.incomplete": Record<string, never>;
-  "client.downloads.interruptedDownloadsRetryAutomaticallyUpTo5Times": Record<string, never>;
 }
