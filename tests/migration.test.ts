@@ -25,6 +25,7 @@ import library from '../src/catalogs/client/zh/library.json';
 import boards from '../src/catalogs/client/zh/boards.json';
 import notes from '../src/catalogs/client/zh/notes.json';
 import workbooks from '../src/catalogs/client/zh/workbooks.json';
+import presentations from '../src/catalogs/client/zh/presentations.json';
 import totpBinding from '../src/catalogs/client/zh/totpBinding.json';
 import deviceScreen from '../src/catalogs/client/zh/deviceScreen.json';
 import messageQueue from '../src/catalogs/client/zh/messageQueue.json';
@@ -111,6 +112,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(boards),
   ...Object.keys(notes),
   ...Object.keys(workbooks),
+  ...Object.keys(presentations),
   ...Object.keys(totpBinding),
   ...Object.keys(deviceScreen),
   ...Object.keys(messageQueue),
