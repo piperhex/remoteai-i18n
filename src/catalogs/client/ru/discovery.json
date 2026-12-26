@@ -27,6 +27,7 @@
   "client.discovery.referenceInAgentHub": "Добавить в чат Agent Hub",
   "client.discovery.referenceReadFailed": "Не удалось прочитать содержимое. Откройте файл и попробуйте ещё раз.",
   "client.discovery.twoFactor": "2FA",
+  "client.discovery.ppt": "PPT",
   "client.discovery.back": "Назад к обзору",
   "client.discovery.ssh": "SSH",
   "client.discovery.sshComputerHint": "Выберите компьютер в сети, чтобы открыть терминал SSH.",

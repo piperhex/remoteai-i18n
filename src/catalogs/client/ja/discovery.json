@@ -27,6 +27,7 @@
   "client.discovery.referenceInAgentHub": "Agent Hub に引用",
   "client.discovery.referenceReadFailed": "内容を読み込めませんでした。項目を開いてからもう一度お試しください。",
   "client.discovery.twoFactor": "2FA",
+  "client.discovery.ppt": "PPT",
   "client.discovery.back": "見つけるに戻る",
   "client.discovery.ssh": "SSH",
   "client.discovery.sshComputerHint": "SSH ターミナルを開くには、オンラインのパソコンを選択してください。",

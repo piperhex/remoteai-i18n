@@ -27,6 +27,7 @@
   "client.discovery.referenceInAgentHub": "Reference in Agent Hub",
   "client.discovery.referenceReadFailed": "Couldn’t read this item. Open it and try again.",
   "client.discovery.twoFactor": "2FA",
+  "client.discovery.ppt": "PPT",
   "client.discovery.back": "Back to Discover",
   "client.discovery.ssh": "SSH",
   "client.discovery.sshComputerHint": "Choose an online computer to open an SSH terminal.",
