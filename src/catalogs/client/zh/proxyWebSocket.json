@@ -11,5 +11,11 @@
   "client.proxyWebSocket.idleInvalid": "请输入 1 到 60 之间的整数。",
   "client.proxyWebSocket.nextMessage": "下次发送消息时生效，不会打断当前回复。",
   "client.proxyWebSocket.restart": "已打开的 Codex CLI 需要重启才能应用此设置。",
-  "client.proxyWebSocket.interrupted": "连接中断，无法确认请求是否已执行。请先检查对话，再决定是否重试。"
+  "client.proxyWebSocket.interrupted": "连接中断，无法确认请求是否已执行。请先检查对话，再决定是否重试。",
+  "client.proxyWebSocket.serviceRestart": "服务重启时连接中断，回复未能完成。重试前，请先核对已完成的操作。",
+  "client.proxyWebSocket.tryLater": "服务暂时无法继续处理请求。请先核对操作结果，稍后再试。",
+  "client.proxyWebSocket.timeout": "等待服务回复超时。重试前，请先核对已完成的操作。",
+  "client.proxyWebSocket.invalidReply": "收到的回复无法读取。重试前，请先核对已完成的操作。",
+  "client.proxyWebSocket.connectionClosed": "回复尚未接收完整，连接就已断开。重试前，请先核对已完成的操作。",
+  "client.proxyWebSocket.unknownReason": "未记录这次中断的具体原因。重试前，请先核对已完成的操作。"
 }

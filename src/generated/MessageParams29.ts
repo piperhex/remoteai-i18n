@@ -31,15 +31,21 @@ export interface MessageParams29 {
   "client.proxyImageReuse.description": Record<string, never>;
   "client.proxyImageReuse.local": Record<string, never>;
   "client.proxyWebSocket.agentHub": Record<string, never>;
+  "client.proxyWebSocket.connectionClosed": Record<string, never>;
   "client.proxyWebSocket.description": Record<string, never>;
   "client.proxyWebSocket.idleDisconnect": Record<string, never>;
   "client.proxyWebSocket.idleHint": Record<string, never>;
   "client.proxyWebSocket.idleInvalid": Record<string, never>;
   "client.proxyWebSocket.interrupted": Record<string, never>;
+  "client.proxyWebSocket.invalidReply": Record<string, never>;
   "client.proxyWebSocket.local": Record<string, never>;
   "client.proxyWebSocket.nextMessage": Record<string, never>;
   "client.proxyWebSocket.restart": Record<string, never>;
+  "client.proxyWebSocket.serviceRestart": Record<string, never>;
   "client.proxyWebSocket.tab": Record<string, never>;
+  "client.proxyWebSocket.timeout": Record<string, never>;
+  "client.proxyWebSocket.tryLater": Record<string, never>;
+  "client.proxyWebSocket.unknownReason": Record<string, never>;
   "client.questions.customReply": Record<string, never>;
   "client.questions.next": Record<string, never>;
   "client.questions.position": { "current": string | number; "total": string | number };
@@ -194,10 +200,4 @@ export interface MessageParams29 {
   "client.remoteDesktop.invalidSecurityOptionsPleaseTryAgain": Record<string, never>;
   "client.remoteDesktop.keepConnectionStatsOffTheScreen": Record<string, never>;
   "client.remoteDesktop.keyboard": Record<string, never>;
-  "client.remoteDesktop.keyCombinations": Record<string, never>;
-  "client.remoteDesktop.latency": Record<string, never>;
-  "client.remoteDesktop.left": Record<string, never>;
-  "client.remoteDesktop.leftMouseButton": Record<string, never>;
-  "client.remoteDesktop.letterKeys": Record<string, never>;
-  "client.remoteDesktop.loadingTheDesktop": Record<string, never>;
 }

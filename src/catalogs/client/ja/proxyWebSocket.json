@@ -11,5 +11,11 @@
   "client.proxyWebSocket.idleInvalid": "1～60 の整数を入力してください。",
   "client.proxyWebSocket.nextMessage": "現在の返信を中断せず、次のメッセージから適用されます。",
   "client.proxyWebSocket.restart": "起動中の Codex CLI には、再起動後に反映されます。",
-  "client.proxyWebSocket.interrupted": "接続が切れたため、リクエストが実行されたか確認できません。再試行する前に会話を確認してください。"
+  "client.proxyWebSocket.interrupted": "接続が切れたため、リクエストが実行されたか確認できません。再試行する前に会話を確認してください。",
+  "client.proxyWebSocket.serviceRestart": "サービスの再起動により、返信の途中で接続が切れました。再試行する前に、どの操作が完了したかを確認してください。",
+  "client.proxyWebSocket.tryLater": "一時的にサービスを利用できません。操作結果を確認し、しばらくしてからもう一度お試しください。",
+  "client.proxyWebSocket.timeout": "サービスからの応答がタイムアウトしました。再試行する前に、どの操作が完了したかを確認してください。",
+  "client.proxyWebSocket.invalidReply": "返信を読み取れませんでした。再試行する前に、どの操作が完了したかを確認してください。",
+  "client.proxyWebSocket.connectionClosed": "返信を最後まで受信する前に接続が切れました。再試行する前に、どの操作が完了したかを確認してください。",
+  "client.proxyWebSocket.unknownReason": "接続が切れた原因は記録されていません。再試行する前に、どの操作が完了したかを確認してください。"
 }

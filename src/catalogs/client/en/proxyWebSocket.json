@@ -11,5 +11,11 @@
   "client.proxyWebSocket.idleInvalid": "Enter a whole number from 1 to 60.",
   "client.proxyWebSocket.nextMessage": "Applies to your next message without interrupting the current reply.",
   "client.proxyWebSocket.restart": "Restart any open Codex CLI sessions to apply this change.",
-  "client.proxyWebSocket.interrupted": "The connection dropped before the request could be confirmed. Check the conversation before retrying."
+  "client.proxyWebSocket.interrupted": "The connection dropped before the request could be confirmed. Check the conversation before retrying.",
+  "client.proxyWebSocket.serviceRestart": "The service restarted before the reply finished. Check which actions completed before retrying.",
+  "client.proxyWebSocket.tryLater": "The service is temporarily unavailable. Check the results of any actions and try again later.",
+  "client.proxyWebSocket.timeout": "The service took too long to respond. Check which actions completed before retrying.",
+  "client.proxyWebSocket.invalidReply": "The reply could not be read. Check which actions completed before retrying.",
+  "client.proxyWebSocket.connectionClosed": "The connection closed before the full reply arrived. Check which actions completed before retrying.",
+  "client.proxyWebSocket.unknownReason": "No reason was recorded for this interruption. Check which actions completed before retrying."
 }
