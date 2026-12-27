@@ -126,6 +126,10 @@ export interface MessageParams19 {
   "client.lounge.adminDurationHint": Record<string, never>;
   "client.lounge.adminOnlineCount": { "count": string | number };
   "client.lounge.adminSettings": Record<string, never>;
+  "client.lounge.agentAccess": { "count": string | number; "hours": string | number };
+  "client.lounge.agentAddReference": Record<string, never>;
+  "client.lounge.agentReferenceUnavailable": Record<string, never>;
+  "client.lounge.agentSend": Record<string, never>;
   "client.lounge.assistance.confirm": { "email": string | number };
   "client.lounge.assistance.desktopRequired": Record<string, never>;
   "client.lounge.assistance.recipient": { "email": string | number };
@@ -196,8 +200,4 @@ export interface MessageParams19 {
   "client.lounge.historyCancelSelection": Record<string, never>;
   "client.lounge.historyClear": Record<string, never>;
   "client.lounge.historyClearConfirm": Record<string, never>;
-  "client.lounge.historyClearTitle": Record<string, never>;
-  "client.lounge.historyCount": { "count": string | number };
-  "client.lounge.historyDeleteConfirm": { "count": string | number };
-  "client.lounge.historyDeleteFailed": Record<string, never>;
 }
