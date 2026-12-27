@@ -75,6 +75,7 @@ export interface MessageParams17 {
   "client.filePreview.jsonPlainText": { "limit": string | number };
   "client.filePreview.openInBuiltInBrowser": Record<string, never>;
   "client.filePreview.openInExternalApp": Record<string, never>;
+  "client.filePreview.originalImage": Record<string, never>;
   "client.filePreview.pdfDocumentPage": { "name": string | number; "page": string | number };
   "client.filePreview.pdfNavigation": Record<string, never>;
   "client.filePreview.pdfNoOutline": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams17 {
   "client.git.resetFailedCheckUncommittedChangesOrUnfinishedGitOperations": Record<string, never>;
   "client.git.resetMode": Record<string, never>;
   "client.git.resizeGitPanel": Record<string, never>;
-  "client.git.resolveConflictsOrFinishTheMergeOnYourComputerFirst": Record<string, never>;
 }
