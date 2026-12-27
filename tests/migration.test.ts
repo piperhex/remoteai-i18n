@@ -28,6 +28,7 @@ import workbooks from '../src/catalogs/client/zh/workbooks.json';
 import presentations from '../src/catalogs/client/zh/presentations.json';
 import totpBinding from '../src/catalogs/client/zh/totpBinding.json';
 import deviceScreen from '../src/catalogs/client/zh/deviceScreen.json';
+import webhooks from '../src/catalogs/client/zh/webhooks.json';
 import messageQueue from '../src/catalogs/client/zh/messageQueue.json';
 import ssh from '../src/catalogs/client/zh/ssh.json';
 import downloadSelection from '../src/catalogs/client/zh/downloadSelection.json';
@@ -119,6 +120,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(presentations),
   ...Object.keys(totpBinding),
   ...Object.keys(deviceScreen),
+  ...Object.keys(webhooks),
   ...Object.keys(messageQueue),
   ...Object.keys(localAgent),
   ...Object.keys(proxyWebSocket),
@@ -199,6 +201,19 @@ it('preserves the complete pre-migration Chinese, English and Russian copy', () 
     expect(createHash('sha256').update(JSON.stringify(entries)).digest('hex'))
       .toBe(baselines[module as keyof typeof baselines]);
   }
+});
+
+it('explains webhook permissions and delivery in each offline language and falls back to English', () => {
+  const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
+  for (const language of enabledLanguages) {
+    app.setLocale(language);
+    expect(app.t('client.webhooks.permission')).toBe(client[language]['client.webhooks.permission']);
+    expect(app.t('client.webhooks.lastUsed', { time: '12:34' })).toContain('12:34');
+    expect(app.t('client.webhooks.deliverHint')).not.toBe(app.t('client.webhooks.createHint'));
+  }
+  const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
+  expect(fallback.t('client.webhooks.saveKey')).toBe(client.en['client.webhooks.saveKey']);
 });
 
 it('has Android display copy and app-specific labels offline in every client language', () => {
