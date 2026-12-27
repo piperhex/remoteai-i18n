@@ -223,10 +223,13 @@ it('has Android display copy and app-specific labels offline in every client lan
     app.setLocale(language);
     expect(app.t('client.androidDisplay.title')).toBe(client[language]['client.androidDisplay.title']);
     expect(app.t('client.androidDisplay.closeApp', { app: 'Example' })).toContain('Example');
+    expect(app.t('client.androidDisplay.uninstalled', { app: 'Example' })).toContain('Example');
+    expect(app.t('client.androidDisplay.importApk')).toContain('APK');
     expect(app.t('client.androidDisplay.mute')).not.toBe(app.t('client.androidDisplay.unmute'));
   }
   const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
   expect(fallback.t('client.androidDisplay.title')).toBe(client.en['client.androidDisplay.title']);
+  expect(fallback.t('client.androidDisplay.uninstallHint')).toBe(client.en['client.androidDisplay.uninstallHint']);
 });
 
 it('keeps the two WebSocket switches distinct and available offline after language changes', () => {
