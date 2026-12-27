@@ -64,6 +64,10 @@ import modelSelection from '../src/catalogs/client/zh/modelSelection.json';
 import npmScripts from '../src/catalogs/client/zh/npmScripts.json';
 import gitBlame from '../src/catalogs/client/zh/gitBlame.json';
 import gitUpdate from '../src/catalogs/client/zh/gitUpdate.json';
+import gitSync from '../src/catalogs/client/zh/gitSync.json';
+import gitTimeline from '../src/catalogs/client/zh/gitTimeline.json';
+import gitStaging from '../src/catalogs/client/zh/gitStaging.json';
+import gitExtras from '../src/catalogs/client/zh/gitExtras.json';
 import remoteDesktopAccess from '../src/catalogs/client/zh/remoteDesktopAccess.json';
 import lounge from '../src/catalogs/client/zh/lounge.json';
 import loungeModeration from '../src/catalogs/client/zh/loungeModeration.json';
@@ -153,6 +157,10 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(npmScripts),
   ...Object.keys(gitBlame),
   ...Object.keys(gitUpdate),
+  ...Object.keys(gitSync),
+  ...Object.keys(gitTimeline),
+  ...Object.keys(gitStaging),
+  ...Object.keys(gitExtras),
   ...Object.keys(remoteDesktopAccess),
   ...Object.keys(lounge),
   ...Object.keys(loungeModeration),
@@ -349,4 +357,18 @@ it('keeps context separate and accepts code + params without interpreting parame
   expect(format('ru', 'account_id=42 /home/project/source.ts {name}'))
     .toBe('account_id=42 /home/project/source.ts {name}');
   expect(app.text('取消')).toBe('取消');
+});
+
+it('ships Git review, sync, history and workspace actions offline in every client locale', () => {
+  const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
+  const keys = ['client.gitStaging.preview', 'client.gitSync.pushTitle',
+    'client.gitTimeline.search', 'client.gitExtras.saves'] as const;
+  for (const locale of enabledLanguages) {
+    app.setLocale(locale);
+    for (const key of keys) expect(app.t(key)).toBe(client[locale][key]);
+    expect(app.t('client.gitExtras.mergeConfirm', { branch: 'feature/a-1' })).toContain('feature/a-1');
+  }
+  const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
+  for (const key of keys) expect(fallback.t(key)).toBe(client.en[key]);
 });
