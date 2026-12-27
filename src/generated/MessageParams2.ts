@@ -73,6 +73,9 @@ export interface MessageParams2 {
   "client.androidDisplay.closeWindowHint": Record<string, never>;
   "client.androidDisplay.closeWindowTitle": Record<string, never>;
   "client.androidDisplay.collapse": Record<string, never>;
+  "client.androidDisplay.computerInput": Record<string, never>;
+  "client.androidDisplay.computerInputHint": Record<string, never>;
+  "client.androidDisplay.computerInputRequires": Record<string, never>;
   "client.androidDisplay.connect": Record<string, never>;
   "client.androidDisplay.connectFailed": Record<string, never>;
   "client.androidDisplay.count": { "count": string | number };
@@ -102,6 +105,9 @@ export interface MessageParams2 {
   "client.androidDisplay.height": Record<string, never>;
   "client.androidDisplay.home": Record<string, never>;
   "client.androidDisplay.importApk": Record<string, never>;
+  "client.androidDisplay.inputRestartHint": Record<string, never>;
+  "client.androidDisplay.inputTooLong": Record<string, never>;
+  "client.androidDisplay.inputUnavailable": Record<string, never>;
   "client.androidDisplay.install": Record<string, never>;
   "client.androidDisplay.installApp": Record<string, never>;
   "client.androidDisplay.installed": Record<string, never>;
@@ -184,6 +190,8 @@ export interface MessageParams2 {
   "client.androidDisplay.update": Record<string, never>;
   "client.androidDisplay.usb": Record<string, never>;
   "client.androidDisplay.usbGuide": Record<string, never>;
+  "client.androidDisplay.usingComputerInput": Record<string, never>;
+  "client.androidDisplay.usingPhoneInput": Record<string, never>;
   "client.androidDisplay.version": Record<string, never>;
   "client.androidDisplay.volume": Record<string, never>;
   "client.androidDisplay.waiting": Record<string, never>;
@@ -192,12 +200,4 @@ export interface MessageParams2 {
   "client.androidDisplay.wifiGuide": Record<string, never>;
   "client.androidDisplay.windowGroup": { "number": string | number };
   "client.androidDisplay.windowName": { "app": string | number; "number": string | number };
-  "client.androidDisplay.zoom": Record<string, never>;
-  "client.antigravity.callback": Record<string, never>;
-  "client.antigravity.callbackHint": Record<string, never>;
-  "client.antigravity.hint": Record<string, never>;
-  "client.antigravity.managedAccount": Record<string, never>;
-  "client.antigravity.menuHint": Record<string, never>;
-  "client.antigravity.networkFailed": Record<string, never>;
-  "client.antigravity.noModels": Record<string, never>;
 }
