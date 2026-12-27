@@ -128,8 +128,10 @@ export interface MessageParams19 {
   "client.lounge.adminSettings": Record<string, never>;
   "client.lounge.agentAccess": { "count": string | number; "hours": string | number };
   "client.lounge.agentAddReference": Record<string, never>;
+  "client.lounge.agentReadName": { "chat": string | number; "name": string | number; "time": string | number };
   "client.lounge.agentReferenceUnavailable": Record<string, never>;
   "client.lounge.agentSend": Record<string, never>;
+  "client.lounge.agentSendName": { "chat": string | number; "name": string | number; "time": string | number };
   "client.lounge.assistance.confirm": { "email": string | number };
   "client.lounge.assistance.desktopRequired": Record<string, never>;
   "client.lounge.assistance.recipient": { "email": string | number };
@@ -198,6 +200,4 @@ export interface MessageParams19 {
   "client.lounge.groupReadersTitle": Record<string, never>;
   "client.lounge.history": Record<string, never>;
   "client.lounge.historyCancelSelection": Record<string, never>;
-  "client.lounge.historyClear": Record<string, never>;
-  "client.lounge.historyClearConfirm": Record<string, never>;
 }
