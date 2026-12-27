@@ -80,6 +80,16 @@ export interface MessageParams7 {
   "client.cliGui.permissionMode.auto": Record<string, never>;
   "client.cliGui.permissionMode.bypass": Record<string, never>;
   "client.cliGui.permissionMode.plan": Record<string, never>;
+  "client.cliGui.projectAgent": Record<string, never>;
+  "client.cliGui.projectChoose": { "computer": string | number };
+  "client.cliGui.projectComputer": Record<string, never>;
+  "client.cliGui.projectFixed": Record<string, never>;
+  "client.cliGui.projectHint": { "agent": string | number };
+  "client.cliGui.projectInterrupted": Record<string, never>;
+  "client.cliGui.projectOn": { "computer": string | number };
+  "client.cliGui.projectRequirements": Record<string, never>;
+  "client.cliGui.projectUnavailable": Record<string, never>;
+  "client.cliGui.projectUnsupported": Record<string, never>;
   "client.cliGui.reasoning": Record<string, never>;
   "client.cliGui.refresh": Record<string, never>;
   "client.cliGui.requestFailed": Record<string, never>;
@@ -190,14 +200,4 @@ export interface MessageParams7 {
   "client.composer.confirm": Record<string, never>;
   "client.composer.conversationSettings": Record<string, never>;
   "client.composer.copyFile": Record<string, never>;
-  "client.composer.copyFileOnRemoteComputer": Record<string, never>;
-  "client.composer.copyPath": Record<string, never>;
-  "client.composer.couldNotConfirmWhetherTheMessageWasSentYourEdits": Record<string, never>;
-  "client.composer.couldNotLoadAppsPleaseReopenTheMenu": Record<string, never>;
-  "client.composer.couldNotLoadImage": Record<string, never>;
-  "client.composer.couldNotLoadTheGoalPleaseRetryOrUpdateCodex": Record<string, never>;
-  "client.composer.couldNotSelectTheFilePleaseTryAgainShortly": Record<string, never>;
-  "client.composer.couldNotUpdateTheGoalPleaseRetryOrUpdateCodex": Record<string, never>;
-  "client.composer.createProject": Record<string, never>;
-  "client.composer.defaultApp": Record<string, never>;
 }
