@@ -128,6 +128,7 @@ export interface MessageParams12 {
   "client.discovery.ask": Record<string, never>;
   "client.discovery.assistant": Record<string, never>;
   "client.discovery.back": Record<string, never>;
+  "client.discovery.devicesAndRemoteDesktop": Record<string, never>;
   "client.discovery.documentContext": Record<string, never>;
   "client.discovery.exampleBoard": Record<string, never>;
   "client.discovery.exampleMap": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams12 {
   "client.downloads.downloadHistoryIsFullRemoveRecordsYouNoLongerNeed": Record<string, never>;
   "client.downloads.downloadIncompleteCheckTheConnectionAndStorageThenRetry": Record<string, never>;
   "client.downloads.downloadIncompleteTapToOpenTheAppAndRetry": Record<string, never>;
-  "client.downloads.downloading": { "percent": string | number };
 }
