@@ -1,4 +1,11 @@
 {
+  "client.gitStaging.differenceCount": { "other": "差分 {count} 件" },
+  "client.gitStaging.keepWhitespace": "空白を無視しない",
+  "client.gitStaging.highlightWords": "単語単位で強調",
+  "client.gitStaging.highlightLines": "行単位で強調",
+  "client.gitStaging.syncScroll": "スクロールを同期",
+  "client.gitStaging.collapseUnchanged": "変更のない行を折りたたむ",
+  "client.gitStaging.expandUnchanged": "変更のない行を展開",
   "client.gitStaging.commit": "コミット",
   "client.gitStaging.shelfTab": "シェルフ",
   "client.gitStaging.stashTab": "スタッシュ",

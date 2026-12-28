@@ -1,4 +1,11 @@
 {
+  "client.gitStaging.differenceCount": { "one": "{count} difference", "other": "{count} differences" },
+  "client.gitStaging.keepWhitespace": "Do not ignore",
+  "client.gitStaging.highlightWords": "Highlight words",
+  "client.gitStaging.highlightLines": "Highlight lines",
+  "client.gitStaging.syncScroll": "Synchronize scrolling",
+  "client.gitStaging.collapseUnchanged": "Collapse unchanged lines",
+  "client.gitStaging.expandUnchanged": "Expand unchanged lines",
   "client.gitStaging.commit": "Commit",
   "client.gitStaging.shelfTab": "Shelf",
   "client.gitStaging.stashTab": "Stash",

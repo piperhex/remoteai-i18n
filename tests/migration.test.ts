@@ -215,12 +215,18 @@ it('switches the offline Git panel labels and pluralizes directory counts', () =
     app.setLocale(language);
     expect(app.t('client.gitStaging.logTab')).toBe(client[language]['client.gitStaging.logTab']);
     expect(app.t('client.gitStaging.fileCount', { count: 2 })).toContain('2');
+    expect(app.t('client.gitStaging.differenceCount', { count: 2 })).toContain('2');
+    expect(app.t('client.gitStaging.syncScroll')).toBe(client[language]['client.gitStaging.syncScroll']);
   }
   app.setLocale('en');
   expect(app.t('client.gitStaging.fileCount', { count: 1 })).toBe('1 file');
   expect(app.t('client.gitStaging.fileCount', { count: 3 })).toBe('3 files');
+  expect(app.t('client.gitStaging.differenceCount', { count: 1 })).toBe('1 difference');
+  expect(app.t('client.gitStaging.differenceCount', { count: 4 })).toBe('4 differences');
   app.setLocale('ru');
   expect(app.t('client.gitStaging.fileCount', { count: 5 })).toBe('5 файлов');
+  expect(app.t('client.gitStaging.differenceCount', { count: 2 })).toBe('2 отличия');
+  expect(app.t('client.gitStaging.differenceCount', { count: 5 })).toBe('5 отличий');
 });
 
 it('explains webhook permissions and delivery in each offline language and falls back to English', () => {

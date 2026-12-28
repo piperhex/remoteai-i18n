@@ -106,12 +106,14 @@ export interface MessageParams19 {
   "client.gitStaging.checks": Record<string, never>;
   "client.gitStaging.clean": Record<string, never>;
   "client.gitStaging.collapseAll": Record<string, never>;
+  "client.gitStaging.collapseUnchanged": Record<string, never>;
   "client.gitStaging.commit": Record<string, never>;
   "client.gitStaging.conflictMarker": Record<string, never>;
   "client.gitStaging.crlf": Record<string, never>;
   "client.gitStaging.deleteKeep": Record<string, never>;
   "client.gitStaging.deleteUnstage": Record<string, never>;
   "client.gitStaging.detached": Record<string, never>;
+  "client.gitStaging.differenceCount": { "count": number };
   "client.gitStaging.discardConfirm": Record<string, never>;
   "client.gitStaging.discarded": Record<string, never>;
   "client.gitStaging.discardLines": Record<string, never>;
@@ -119,15 +121,19 @@ export interface MessageParams19 {
   "client.gitStaging.emptyShelf": Record<string, never>;
   "client.gitStaging.emptyStash": Record<string, never>;
   "client.gitStaging.expandAll": Record<string, never>;
+  "client.gitStaging.expandUnchanged": Record<string, never>;
   "client.gitStaging.fileCount": { "count": number };
   "client.gitStaging.generate": Record<string, never>;
   "client.gitStaging.goToCommit": Record<string, never>;
   "client.gitStaging.hiddenWhitespace": Record<string, never>;
+  "client.gitStaging.highlightLines": Record<string, never>;
+  "client.gitStaging.highlightWords": Record<string, never>;
   "client.gitStaging.ignoreWhitespace": Record<string, never>;
   "client.gitStaging.include": Record<string, never>;
   "client.gitStaging.invalidAuthor": Record<string, never>;
   "client.gitStaging.jump": Record<string, never>;
   "client.gitStaging.jumpLine": { "n": string | number };
+  "client.gitStaging.keepWhitespace": Record<string, never>;
   "client.gitStaging.largeFile": Record<string, never>;
   "client.gitStaging.lastCommit": Record<string, never>;
   "client.gitStaging.leaveEditor": Record<string, never>;
@@ -172,6 +178,7 @@ export interface MessageParams19 {
   "client.gitStaging.stalePreview": Record<string, never>;
   "client.gitStaging.stashSelected": Record<string, never>;
   "client.gitStaging.stashTab": Record<string, never>;
+  "client.gitStaging.syncScroll": Record<string, never>;
   "client.gitStaging.todo": Record<string, never>;
   "client.gitStaging.unavailable": Record<string, never>;
   "client.gitStaging.unstage": Record<string, never>;
@@ -193,11 +200,4 @@ export interface MessageParams19 {
   "client.gitSync.cancelled": Record<string, never>;
   "client.gitSync.changeTarget": Record<string, never>;
   "client.gitSync.checkoutNew": Record<string, never>;
-  "client.gitSync.checkoutTag": Record<string, never>;
-  "client.gitSync.checkoutTagHint": Record<string, never>;
-  "client.gitSync.chooseTarget": Record<string, never>;
-  "client.gitSync.clone": Record<string, never>;
-  "client.gitSync.cloneFailed": Record<string, never>;
-  "client.gitSync.commitScope": Record<string, never>;
-  "client.gitSync.compare": Record<string, never>;
 }

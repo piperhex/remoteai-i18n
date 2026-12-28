@@ -1,4 +1,16 @@
 {
+  "client.gitStaging.differenceCount": {
+    "one": "{count} отличие",
+    "few": "{count} отличия",
+    "many": "{count} отличий",
+    "other": "{count} отличия"
+  },
+  "client.gitStaging.keepWhitespace": "Учитывать пробелы",
+  "client.gitStaging.highlightWords": "Выделять слова",
+  "client.gitStaging.highlightLines": "Выделять строки",
+  "client.gitStaging.syncScroll": "Синхронная прокрутка",
+  "client.gitStaging.collapseUnchanged": "Свернуть строки без изменений",
+  "client.gitStaging.expandUnchanged": "Развернуть строки без изменений",
   "client.gitStaging.commit": "Коммит",
   "client.gitStaging.shelfTab": "Полка",
   "client.gitStaging.stashTab": "Стеш",

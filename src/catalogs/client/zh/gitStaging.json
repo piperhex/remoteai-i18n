@@ -1,4 +1,11 @@
 {
+  "client.gitStaging.differenceCount": { "other": "{count} 处差异" },
+  "client.gitStaging.keepWhitespace": "保留空白",
+  "client.gitStaging.highlightWords": "按词高亮",
+  "client.gitStaging.highlightLines": "按行高亮",
+  "client.gitStaging.syncScroll": "同步滚动",
+  "client.gitStaging.collapseUnchanged": "折叠未修改的行",
+  "client.gitStaging.expandUnchanged": "展开未修改的行",
   "client.gitStaging.commit": "提交",
   "client.gitStaging.shelfTab": "搁置",
   "client.gitStaging.stashTab": "贮藏",
