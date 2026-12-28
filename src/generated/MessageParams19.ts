@@ -103,6 +103,8 @@ export interface MessageParams19 {
   "client.gitStaging.clean": Record<string, never>;
   "client.gitStaging.conflictMarker": Record<string, never>;
   "client.gitStaging.crlf": Record<string, never>;
+  "client.gitStaging.deleteKeep": Record<string, never>;
+  "client.gitStaging.deleteUnstage": Record<string, never>;
   "client.gitStaging.detached": Record<string, never>;
   "client.gitStaging.discardConfirm": Record<string, never>;
   "client.gitStaging.discarded": Record<string, never>;
@@ -198,6 +200,4 @@ export interface MessageParams19 {
   "client.gitSync.fetchTitle": Record<string, never>;
   "client.gitSync.ffHint": { "branch": string | number; "source": string | number };
   "client.gitSync.ffOnly": Record<string, never>;
-  "client.gitSync.files": Record<string, never>;
-  "client.gitSync.filter": Record<string, never>;
 }

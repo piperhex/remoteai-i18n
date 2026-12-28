@@ -4,6 +4,8 @@
   "client.gitStaging.unstage": "取消暂存",
   "client.gitStaging.stageSelected": "暂存所选文件",
   "client.gitStaging.unstageSelected": "取消暂存所选文件",
+  "client.gitStaging.deleteUnstage": "将同时取消暂存",
+  "client.gitStaging.deleteKeep": "将保留暂存版本",
   "client.gitStaging.onlyStaged": "仅选已暂存",
   "client.gitStaging.mixedHint": "部分暂存的文件仅提交已暂存的内容。",
   "client.gitStaging.upgradeMixed": "当前版本无法单独提交已暂存的内容。请更新项目所在电脑上的应用，或取消选择部分暂存的文件。",

@@ -4,6 +4,8 @@
   "client.gitStaging.unstage": "ステージから外す",
   "client.gitStaging.stageSelected": "選択したファイルをステージ",
   "client.gitStaging.unstageSelected": "選択したファイルをステージから外す",
+  "client.gitStaging.deleteUnstage": "ステージからも外します",
+  "client.gitStaging.deleteKeep": "ステージ済みの内容は残ります",
   "client.gitStaging.onlyStaged": "ステージ済みのみ選択",
   "client.gitStaging.mixedHint": "一部のみステージしたファイルでは、ステージ済みの変更だけをコミットします。",
   "client.gitStaging.upgradeMixed": "ステージ済みの変更だけをコミットするには、プロジェクトのあるパソコンのアプリを更新するか、一部のみステージしたファイルの選択を解除してください。",

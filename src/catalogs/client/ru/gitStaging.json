@@ -4,6 +4,8 @@
   "client.gitStaging.unstage": "Убрать из индекса",
   "client.gitStaging.stageSelected": "Добавить выбранные файлы в индекс",
   "client.gitStaging.unstageSelected": "Убрать выбранные файлы из индекса",
+  "client.gitStaging.deleteUnstage": "Файл также будет удалён из индекса",
+  "client.gitStaging.deleteKeep": "Версия в индексе сохранится",
   "client.gitStaging.onlyStaged": "Выбрать только индексированные",
   "client.gitStaging.mixedHint": "Для частично индексированных файлов в коммит попадут только изменения из индекса.",
   "client.gitStaging.upgradeMixed": "Чтобы зафиксировать изменения из индекса отдельно, обновите приложение на компьютере с проектом или снимите выбор с частично индексированных файлов.",

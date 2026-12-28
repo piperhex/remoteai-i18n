@@ -4,6 +4,8 @@
   "client.gitStaging.unstage": "Unstage",
   "client.gitStaging.stageSelected": "Stage selected files",
   "client.gitStaging.unstageSelected": "Unstage selected files",
+  "client.gitStaging.deleteUnstage": "Will also be unstaged",
+  "client.gitStaging.deleteKeep": "Staged version will be kept",
   "client.gitStaging.onlyStaged": "Select staged only",
   "client.gitStaging.mixedHint": "Only staged changes in partially staged files will be committed.",
   "client.gitStaging.upgradeMixed": "To commit staged changes separately, update the app on the project computer or deselect partially staged files.",
