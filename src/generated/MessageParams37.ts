@@ -155,6 +155,7 @@ export interface MessageParams37 {
   "client.webhooks.busy": Record<string, never>;
   "client.webhooks.cancel": Record<string, never>;
   "client.webhooks.choose": Record<string, never>;
+  "client.webhooks.chooseProject": Record<string, never>;
   "client.webhooks.chooseThread": Record<string, never>;
   "client.webhooks.copied": Record<string, never>;
   "client.webhooks.copyAddress": Record<string, never>;
@@ -166,6 +167,7 @@ export interface MessageParams37 {
   "client.webhooks.createChat": Record<string, never>;
   "client.webhooks.created": Record<string, never>;
   "client.webhooks.createHint": Record<string, never>;
+  "client.webhooks.defaultProject": Record<string, never>;
   "client.webhooks.delete": Record<string, never>;
   "client.webhooks.deleteConfirm": Record<string, never>;
   "client.webhooks.deliver": Record<string, never>;
@@ -173,6 +175,7 @@ export interface MessageParams37 {
   "client.webhooks.device": Record<string, never>;
   "client.webhooks.disable": Record<string, never>;
   "client.webhooks.disabled": Record<string, never>;
+  "client.webhooks.editProject": Record<string, never>;
   "client.webhooks.empty": Record<string, never>;
   "client.webhooks.emptyHint": Record<string, never>;
   "client.webhooks.enable": Record<string, never>;
@@ -197,7 +200,4 @@ export interface MessageParams37 {
   "client.webhooks.manage": Record<string, never>;
   "client.webhooks.message": Record<string, never>;
   "client.webhooks.more": Record<string, never>;
-  "client.webhooks.name": Record<string, never>;
-  "client.webhooks.nameHint": Record<string, never>;
-  "client.webhooks.noHooks": Record<string, never>;
 }
