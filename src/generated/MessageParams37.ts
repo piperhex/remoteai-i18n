@@ -160,6 +160,7 @@ export interface MessageParams37 {
   "client.usage.weeks": { "value1": string | number };
   "client.webhooks.address": Record<string, never>;
   "client.webhooks.all": Record<string, never>;
+  "client.webhooks.allProjects": Record<string, never>;
   "client.webhooks.append": Record<string, never>;
   "client.webhooks.appendHint": Record<string, never>;
   "client.webhooks.back": Record<string, never>;
@@ -167,6 +168,7 @@ export interface MessageParams37 {
   "client.webhooks.byRequest": Record<string, never>;
   "client.webhooks.cancel": Record<string, never>;
   "client.webhooks.choose": Record<string, never>;
+  "client.webhooks.chooseComputer": Record<string, never>;
   "client.webhooks.chooseProject": Record<string, never>;
   "client.webhooks.chooseThread": Record<string, never>;
   "client.webhooks.copied": Record<string, never>;
@@ -198,6 +200,4 @@ export interface MessageParams37 {
   "client.webhooks.enable": Record<string, never>;
   "client.webhooks.enabled": Record<string, never>;
   "client.webhooks.example": Record<string, never>;
-  "client.webhooks.failed": Record<string, never>;
-  "client.webhooks.filter": Record<string, never>;
 }

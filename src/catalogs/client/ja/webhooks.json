@@ -1,4 +1,12 @@
 {
+  "client.webhooks.forwardProject": "プロジェクト",
+  "client.webhooks.withoutProject": "プロジェクトを指定しない",
+  "client.webhooks.allProjects": "すべてのプロジェクト",
+  "client.webhooks.chooseComputer": "パソコンを選択",
+  "client.webhooks.forwardOffline": "このパソコンは現在利用できません。オンラインの別のパソコンを選択してください。",
+  "client.webhooks.forwardLegacy": "サーバーを更新すると、転送時にパソコンを変更したり、プロジェクトで会話を絞り込んだりできます。",
+  "client.webhooks.forwardPending": "前回の送信結果を確認できていません。重複を避けるため、まず選択したパソコンで会話を確認してください。",
+  "client.webhooks.forwardScope": "選択内容はこのメッセージにのみ適用されます。Webhook の設定は変わりません。",
   "client.webhooks.title": "Webhook",
   "client.webhooks.intro": "他のアプリからメッセージを受信",
   "client.webhooks.introBody": "Dot からコードレビューを受け取れます。同じアカウントのパソコンで受信箱と設定を共有し、新着通知を受け取れます。",

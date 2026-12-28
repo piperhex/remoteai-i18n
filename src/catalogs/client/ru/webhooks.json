@@ -1,4 +1,12 @@
 {
+  "client.webhooks.forwardProject": "Проект",
+  "client.webhooks.withoutProject": "Без проекта",
+  "client.webhooks.allProjects": "Все проекты",
+  "client.webhooks.chooseComputer": "Выберите компьютер",
+  "client.webhooks.forwardOffline": "Этот компьютер недоступен. Выберите другой компьютер в сети.",
+  "client.webhooks.forwardLegacy": "Обновите сервер, чтобы при пересылке можно было менять компьютер и фильтровать диалоги по проекту.",
+  "client.webhooks.forwardPending": "Результат предыдущей отправки неизвестен. Сначала проверьте диалог на выбранном компьютере, чтобы не отправить сообщение дважды.",
+  "client.webhooks.forwardScope": "Этот выбор действует только для текущего сообщения. Настройки вебхука не изменятся.",
   "client.webhooks.title": "Webhook",
   "client.webhooks.intro": "Получайте сообщения из других приложений",
   "client.webhooks.introBody": "Получайте проверки кода от Dot. Все компьютеры в аккаунте используют общие входящие и настройки и получают уведомления о новых сообщениях.",

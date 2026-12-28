@@ -1,4 +1,12 @@
 {
+  "client.webhooks.forwardProject": "项目",
+  "client.webhooks.withoutProject": "不指定项目",
+  "client.webhooks.allProjects": "全部项目",
+  "client.webhooks.chooseComputer": "选择电脑",
+  "client.webhooks.forwardOffline": "这台电脑暂不可用，请选择其他在线电脑。",
+  "client.webhooks.forwardLegacy": "升级服务器后，转发时可以更换电脑或按项目筛选对话。",
+  "client.webhooks.forwardPending": "上次发送的结果尚未确认，请先在所选电脑上查看对话，避免重复发送。",
+  "client.webhooks.forwardScope": "本次选择只用于这条消息，不会更改 Webhook 设置。",
   "client.webhooks.title": "Webhook",
   "client.webhooks.intro": "接收其他应用的消息",
   "client.webhooks.introBody": "让 Dot 把代码评审发到这里。同一账号的电脑共享收件箱和设置，收到消息时都会提醒你。",

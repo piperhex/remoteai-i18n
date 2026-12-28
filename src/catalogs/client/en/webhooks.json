@@ -1,4 +1,12 @@
 {
+  "client.webhooks.forwardProject": "Project",
+  "client.webhooks.withoutProject": "No project",
+  "client.webhooks.allProjects": "All projects",
+  "client.webhooks.chooseComputer": "Choose a computer",
+  "client.webhooks.forwardOffline": "This computer is unavailable. Choose another online computer.",
+  "client.webhooks.forwardLegacy": "Update the server to switch computers or filter conversations by project when forwarding.",
+  "client.webhooks.forwardPending": "The last send is unconfirmed. Check the conversation on the selected computer before trying again to avoid duplicates.",
+  "client.webhooks.forwardScope": "These choices apply only to this message. Your webhook settings stay the same.",
   "client.webhooks.title": "Webhook",
   "client.webhooks.intro": "Receive messages from other apps",
   "client.webhooks.introBody": "Have Dot send code reviews here. All computers on your account share the inbox and settings and get notified of new messages.",
