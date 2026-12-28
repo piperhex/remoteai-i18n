@@ -162,12 +162,14 @@ export interface MessageParams37 {
   "client.webhooks.appendHint": Record<string, never>;
   "client.webhooks.back": Record<string, never>;
   "client.webhooks.busy": Record<string, never>;
+  "client.webhooks.byRequest": Record<string, never>;
   "client.webhooks.cancel": Record<string, never>;
   "client.webhooks.choose": Record<string, never>;
   "client.webhooks.chooseProject": Record<string, never>;
   "client.webhooks.chooseThread": Record<string, never>;
   "client.webhooks.copied": Record<string, never>;
   "client.webhooks.copyAddress": Record<string, never>;
+  "client.webhooks.copyAll": Record<string, never>;
   "client.webhooks.copyExample": Record<string, never>;
   "client.webhooks.copyFailed": Record<string, never>;
   "client.webhooks.copyKey": Record<string, never>;
@@ -182,9 +184,13 @@ export interface MessageParams37 {
   "client.webhooks.deliver": Record<string, never>;
   "client.webhooks.deliverHint": Record<string, never>;
   "client.webhooks.device": Record<string, never>;
+  "client.webhooks.deviceHint": Record<string, never>;
+  "client.webhooks.devices": Record<string, never>;
+  "client.webhooks.devicesHint": Record<string, never>;
   "client.webhooks.disable": Record<string, never>;
   "client.webhooks.disabled": Record<string, never>;
   "client.webhooks.editProject": Record<string, never>;
+  "client.webhooks.editTarget": Record<string, never>;
   "client.webhooks.empty": Record<string, never>;
   "client.webhooks.emptyHint": Record<string, never>;
   "client.webhooks.enable": Record<string, never>;
@@ -192,12 +198,6 @@ export interface MessageParams37 {
   "client.webhooks.example": Record<string, never>;
   "client.webhooks.failed": Record<string, never>;
   "client.webhooks.filter": Record<string, never>;
+  "client.webhooks.fixedHint": Record<string, never>;
   "client.webhooks.folder": Record<string, never>;
-  "client.webhooks.folderHint": Record<string, never>;
-  "client.webhooks.handled": Record<string, never>;
-  "client.webhooks.inbox": Record<string, never>;
-  "client.webhooks.intro": Record<string, never>;
-  "client.webhooks.introBody": Record<string, never>;
-  "client.webhooks.invalid": Record<string, never>;
-  "client.webhooks.key": Record<string, never>;
 }

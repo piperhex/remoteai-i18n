@@ -211,9 +211,15 @@ it('explains webhook permissions and delivery in each offline language and falls
     expect(app.t('client.webhooks.permission')).toBe(client[language]['client.webhooks.permission']);
     expect(app.t('client.webhooks.lastUsed', { time: '12:34' })).toContain('12:34');
     expect(app.t('client.webhooks.deliverHint')).not.toBe(app.t('client.webhooks.createHint'));
+    expect(app.t('client.webhooks.copyAll')).toBe(client[language]['client.webhooks.copyAll']);
+    expect(app.t('client.webhooks.devicesHint')).toContain('deviceId');
+    expect(app.t('client.webhooks.deviceHint')).toContain('device.list');
+    expect(app.t('client.webhooks.guideTitle')).toContain('title');
+    expect(app.t('client.webhooks.guideRetry')).toContain('requestId');
   }
   const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
   expect(fallback.t('client.webhooks.saveKey')).toBe(client.en['client.webhooks.saveKey']);
+  expect(fallback.t('client.webhooks.guideIntro')).toBe(client.en['client.webhooks.guideIntro']);
 });
 
 it('has Android display copy and app-specific labels offline in every client language', () => {
