@@ -1,4 +1,13 @@
 {
+  "client.androidDisplay.adbRequired": "连接 Android 设备需要 ADB",
+  "client.androidDisplay.adbInstallHint": "将从 Google 下载 Android SDK 平台工具，并把 ADB 安装到「{computer}」的 Remote AI 目录中。",
+  "client.androidDisplay.installAdb": "一键安装 ADB",
+  "client.androidDisplay.adbLicense": "点击安装即表示你同意《Android SDK 许可协议》。",
+  "client.androidDisplay.adbDownloading": "正在下载 ADB…",
+  "client.androidDisplay.adbInstalling": "正在安装 ADB…",
+  "client.androidDisplay.adbDownloadFailed": "下载失败。请检查这台电脑的网络连接后重试。",
+  "client.androidDisplay.adbVerificationFailed": "下载的文件未通过校验，请重新下载。",
+  "client.androidDisplay.adbInstallFailed": "安装失败。请检查剩余空间和写入权限，或手动安装 Android SDK 平台工具。",
   "client.androidDisplay.importApk": "导入 APK",
   "client.androidDisplay.installApp": "安装应用",
   "client.androidDisplay.install": "确认安装",

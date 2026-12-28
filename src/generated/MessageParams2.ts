@@ -44,8 +44,16 @@ export interface MessageParams2 {
   "client.aggregateRouting.usePriorityOrder": Record<string, never>;
   "client.aggregateRouting.useTheLast100SuccessfulOrFailedRequestsCanceledRequests": Record<string, never>;
   "client.androidDisplay.actions": { "app": string | number };
+  "client.androidDisplay.adbDownloadFailed": Record<string, never>;
+  "client.androidDisplay.adbDownloading": Record<string, never>;
   "client.androidDisplay.adbFailed": Record<string, never>;
+  "client.androidDisplay.adbInstallFailed": Record<string, never>;
+  "client.androidDisplay.adbInstallHint": { "computer": string | number };
+  "client.androidDisplay.adbInstalling": Record<string, never>;
+  "client.androidDisplay.adbLicense": Record<string, never>;
   "client.androidDisplay.adbMissing": Record<string, never>;
+  "client.androidDisplay.adbRequired": Record<string, never>;
+  "client.androidDisplay.adbVerificationFailed": Record<string, never>;
   "client.androidDisplay.addDevice": Record<string, never>;
   "client.androidDisplay.address": Record<string, never>;
   "client.androidDisplay.all": Record<string, never>;
@@ -109,6 +117,7 @@ export interface MessageParams2 {
   "client.androidDisplay.inputTooLong": Record<string, never>;
   "client.androidDisplay.inputUnavailable": Record<string, never>;
   "client.androidDisplay.install": Record<string, never>;
+  "client.androidDisplay.installAdb": Record<string, never>;
   "client.androidDisplay.installApp": Record<string, never>;
   "client.androidDisplay.installed": Record<string, never>;
   "client.androidDisplay.installFailed": Record<string, never>;
@@ -191,13 +200,4 @@ export interface MessageParams2 {
   "client.androidDisplay.usb": Record<string, never>;
   "client.androidDisplay.usbGuide": Record<string, never>;
   "client.androidDisplay.usingComputerInput": Record<string, never>;
-  "client.androidDisplay.usingPhoneInput": Record<string, never>;
-  "client.androidDisplay.version": Record<string, never>;
-  "client.androidDisplay.volume": Record<string, never>;
-  "client.androidDisplay.waiting": Record<string, never>;
-  "client.androidDisplay.width": Record<string, never>;
-  "client.androidDisplay.wifi": Record<string, never>;
-  "client.androidDisplay.wifiGuide": Record<string, never>;
-  "client.androidDisplay.windowGroup": { "number": string | number };
-  "client.androidDisplay.windowName": { "app": string | number; "number": string | number };
 }

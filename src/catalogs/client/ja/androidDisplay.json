@@ -1,4 +1,13 @@
 {
+  "client.androidDisplay.adbRequired": "Android デバイスの接続には ADB が必要です",
+  "client.androidDisplay.adbInstallHint": "Google から Android SDK Platform Tools をダウンロードし、「{computer}」の Remote AI フォルダに ADB をインストールします。",
+  "client.androidDisplay.installAdb": "ADB をインストール",
+  "client.androidDisplay.adbLicense": "インストールすると、Android SDK ライセンス契約に同意したことになります。",
+  "client.androidDisplay.adbDownloading": "ADB をダウンロード中…",
+  "client.androidDisplay.adbInstalling": "ADB をインストール中…",
+  "client.androidDisplay.adbDownloadFailed": "ダウンロードに失敗しました。パソコンのインターネット接続を確認して、もう一度お試しください。",
+  "client.androidDisplay.adbVerificationFailed": "ダウンロードしたファイルを検証できませんでした。もう一度ダウンロードしてください。",
+  "client.androidDisplay.adbInstallFailed": "インストールに失敗しました。空き容量と書き込み権限を確認するか、Android SDK Platform Tools を手動でインストールしてください。",
   "client.androidDisplay.importApk": "APK を読み込む",
   "client.androidDisplay.installApp": "アプリのインストール",
   "client.androidDisplay.install": "インストール",

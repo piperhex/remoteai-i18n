@@ -1,4 +1,13 @@
 {
+  "client.androidDisplay.adbRequired": "ADB is required to connect an Android device",
+  "client.androidDisplay.adbInstallHint": "Remote AI will download Android SDK Platform Tools from Google and install ADB in the Remote AI folder on “{computer}”.",
+  "client.androidDisplay.installAdb": "Install ADB",
+  "client.androidDisplay.adbLicense": "By installing, you agree to the Android SDK License Agreement.",
+  "client.androidDisplay.adbDownloading": "Downloading ADB…",
+  "client.androidDisplay.adbInstalling": "Installing ADB…",
+  "client.androidDisplay.adbDownloadFailed": "Download failed. Check the computer’s internet connection and try again.",
+  "client.androidDisplay.adbVerificationFailed": "The downloaded file failed verification. Download it again.",
+  "client.androidDisplay.adbInstallFailed": "Installation failed. Check free space and write permissions, or install Android SDK Platform Tools manually.",
   "client.androidDisplay.importApk": "Import APK",
   "client.androidDisplay.installApp": "Install app",
   "client.androidDisplay.install": "Install",
