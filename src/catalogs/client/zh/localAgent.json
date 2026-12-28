@@ -10,7 +10,7 @@
   "client.cliGui.projectInterrupted": "项目电脑已断开。请先检查文件和命令结果，再决定是否重试。",
   "client.cliGui.projectAgent": "运行 Agent 的电脑",
   "client.localAgent.enabled": "在本地使用其他电脑的 Agent",
-  "client.localAgent.description": "在“本地”菜单中选择运行 Agent 的电脑。新建 Codex GUI、Claude GUI 或 Gemini GUI 对话时，还可以选择项目所在的电脑。请在两台电脑上启用远程命令。",
+  "client.localAgent.description": "点击电脑名称，使用这台电脑的 Agent。点击右侧的“本地”、“远程”或箭头，可以选择其他电脑的 Agent。两台电脑都需开启远程命令。",
   "client.localAgent.choose": "选择运行 Agent 的电脑",
   "client.localAgent.hint": "对话记录和命令执行结果来自所选电脑。",
   "client.localAgent.via": "本地 · {computer}",

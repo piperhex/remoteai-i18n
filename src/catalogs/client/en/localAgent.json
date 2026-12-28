@@ -10,7 +10,7 @@
   "client.cliGui.projectInterrupted": "Project computer disconnected. Check files and command results before trying again.",
   "client.cliGui.projectAgent": "Agent computer",
   "client.localAgent.enabled": "Use another computer’s agent locally",
-  "client.localAgent.description": "Under Local, choose the computer that runs the agent. In a new Codex GUI, Claude GUI or Gemini GUI chat, you can choose a different computer for the project. Enable Remote Command on both computers.",
+  "client.localAgent.description": "Click a computer’s name to use its own agent. To run the agent on another computer, click Local, Remote or the arrow on the right. Enable Remote Command on both computers.",
   "client.localAgent.choose": "Choose where to run the agent",
   "client.localAgent.hint": "Chat history and command results come from the selected computer.",
   "client.localAgent.via": "Local · {computer}",

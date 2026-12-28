@@ -10,7 +10,7 @@
   "client.cliGui.projectInterrupted": "プロジェクトの PC が切断されました。再試行する前に、ファイルとコマンドの結果を確認してください。",
   "client.cliGui.projectAgent": "エージェントを実行する PC",
   "client.localAgent.enabled": "ほかのパソコンのエージェントをローカルで使う",
-  "client.localAgent.description": "「ローカル」でエージェントを実行する PC を選びます。Codex GUI、Claude GUI、Gemini GUI の新しいチャットでは、プロジェクト用に別の PC を選べます。両方の PC でリモートコマンドを有効にしてください。",
+  "client.localAgent.description": "PC 名をクリックすると、その PC のエージェントを使います。別の PC のエージェントを選ぶには、右側の「ローカル」「リモート」または矢印をクリックします。両方の PC でリモートコマンドを有効にしてください。",
   "client.localAgent.choose": "エージェントを実行するパソコンを選択",
   "client.localAgent.hint": "会話履歴とコマンドの実行結果は、選んだパソコンから取得します。",
   "client.localAgent.via": "ローカル · {computer}",

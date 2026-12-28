@@ -279,6 +279,7 @@ it('keeps the selected agent computer and the command status readable offline in
     app.setLocale(locale);
     expect(app.t('client.localAgent.via', { computer: 'Office PC' })).toContain('Office PC');
     expect(app.t('client.localAgent.description')).toContain(app.t('client.git.local'));
+    expect(app.t('client.localAgent.description')).toContain(app.t('client.git.remote'));
     expect(format(locale, 'client.localAgent.unconfirmed')).toBe(client[locale]['client.localAgent.unconfirmed']);
   }
   const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
