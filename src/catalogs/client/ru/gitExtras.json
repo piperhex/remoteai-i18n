@@ -32,7 +32,7 @@
   "client.gitExtras.name": "Имя",
   "client.gitExtras.savedName": "Назовите изменения",
   "client.gitExtras.saveHint": "Сохранить все изменения выбранных файлов и убрать эти изменения из рабочего дерева.",
-  "client.gitExtras.pickFirst": "Сначала выберите файлы этого репозитория на вкладке изменений.",
+  "client.gitExtras.pickFirst": "Сначала выберите файлы этого репозитория на вкладке «Коммит».",
   "client.gitExtras.includeUntracked": "Включить неотслеживаемые файлы",
   "client.gitExtras.keepIndex": "Оставить изменения в индексе",
   "client.gitExtras.restoreIndex": "Восстановить также индекс",

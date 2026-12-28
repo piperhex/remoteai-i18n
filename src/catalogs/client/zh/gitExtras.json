@@ -32,7 +32,7 @@
   "client.gitExtras.name": "名称",
   "client.gitExtras.savedName": "为改动命名",
   "client.gitExtras.saveHint": "保存并从工作区移出所选文件的全部改动。",
-  "client.gitExtras.pickFirst": "在“改动”中勾选此仓库的文件后再操作。",
+  "client.gitExtras.pickFirst": "请先在“提交”中勾选这个仓库的文件。",
   "client.gitExtras.includeUntracked": "包括未跟踪文件",
   "client.gitExtras.keepIndex": "保留暂存内容",
   "client.gitExtras.restoreIndex": "同时恢复暂存状态",

@@ -32,7 +32,7 @@
   "client.gitExtras.name": "名前",
   "client.gitExtras.savedName": "変更に名前を付ける",
   "client.gitExtras.saveHint": "選択したファイルの変更をすべて保存し、作業ツリーから取り除きます。",
-  "client.gitExtras.pickFirst": "「変更」タブでこのリポジトリのファイルを選択してください。",
+  "client.gitExtras.pickFirst": "「コミット」タブでこのリポジトリのファイルを選択してください。",
   "client.gitExtras.includeUntracked": "未追跡ファイルを含める",
   "client.gitExtras.keepIndex": "ステージ済みの変更を残す",
   "client.gitExtras.restoreIndex": "ステージ状態も復元する",

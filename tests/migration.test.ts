@@ -15,6 +15,7 @@ import taskRecovery from '../src/catalogs/client/zh/taskRecovery.json';
 import { expect, it } from 'vitest';
 import { resources as client } from '../src/catalogs/client';
 import { createI18n } from '../src/engine';
+import type { Messages } from '../src/messages';
 import { createErrorFormatter } from '../src/errors';
 import gitConflicts from '../src/catalogs/client/zh/git-conflicts.json';
 import gitActivity from '../src/catalogs/client/zh/gitActivity.json';
@@ -193,14 +194,33 @@ const additions = new Set(['client.chat.usePlugin',
 
 it('preserves the complete pre-migration Chinese, English and Russian copy', () => {
   for (const [module, resources] of Object.entries({ client })) {
-    const dictionaries = resources as Record<string, Record<string, string>>;
+    const dictionaries: Record<string, Messages> = resources;
+    const legacyText = (language: string, key: string) => {
+      const value = dictionaries[language][key];
+      if (typeof value !== 'string') throw new Error(`Expected legacy text for ${language}/${key}`);
+      return value;
+    };
     const entries = Object.keys(dictionaries.zh)
       .filter(key => key !== 'client.app.webPageTitle' && !key.startsWith('client.skills.') && !additions.has(key))
-      .map(key => [dictionaries.zh[key], dictionaries.en[key], dictionaries.ru[key]])
+      .map(key => ['zh', 'en', 'ru'].map(language => legacyText(language, key)))
       .sort((a, b) => a[0].localeCompare(b[0], 'en'));
     expect(createHash('sha256').update(JSON.stringify(entries)).digest('hex'))
       .toBe(baselines[module as keyof typeof baselines]);
   }
+});
+
+it('switches the offline Git panel labels and pluralizes directory counts', () => {
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages: ['zh', 'en', 'ja', 'ru'] });
+  for (const language of ['zh', 'en', 'ja', 'ru'] as const) {
+    app.setLocale(language);
+    expect(app.t('client.gitStaging.logTab')).toBe(client[language]['client.gitStaging.logTab']);
+    expect(app.t('client.gitStaging.fileCount', { count: 2 })).toContain('2');
+  }
+  app.setLocale('en');
+  expect(app.t('client.gitStaging.fileCount', { count: 1 })).toBe('1 file');
+  expect(app.t('client.gitStaging.fileCount', { count: 3 })).toBe('3 files');
+  app.setLocale('ru');
+  expect(app.t('client.gitStaging.fileCount', { count: 5 })).toBe('5 файлов');
 });
 
 it('explains webhook permissions and delivery in each offline language and falls back to English', () => {

@@ -32,7 +32,7 @@
   "client.gitExtras.name": "Name",
   "client.gitExtras.savedName": "Name these changes",
   "client.gitExtras.saveHint": "Save all changes to the selected files and remove those changes from the working tree.",
-  "client.gitExtras.pickFirst": "Select files in this repository on the Changes tab first.",
+  "client.gitExtras.pickFirst": "Select files from this repository on the Commit tab first.",
   "client.gitExtras.includeUntracked": "Include untracked files",
   "client.gitExtras.keepIndex": "Keep staged changes",
   "client.gitExtras.restoreIndex": "Restore the index too",
