@@ -108,9 +108,10 @@ export interface MessageParams37 {
   "client.tabletDisplay.actual": { "hz": string | number };
   "client.tabletDisplay.auto": Record<string, never>;
   "client.tabletDisplay.autoHint": Record<string, never>;
+  "client.tabletDisplay.bitrate": { "mbps": string | number };
+  "client.tabletDisplay.browserMode": Record<string, never>;
   "client.tabletDisplay.busy": Record<string, never>;
-  "client.tabletDisplay.camera": Record<string, never>;
-  "client.tabletDisplay.chooseUsb": Record<string, never>;
+  "client.tabletDisplay.checkUsb": Record<string, never>;
   "client.tabletDisplay.connect": Record<string, never>;
   "client.tabletDisplay.connected": Record<string, never>;
   "client.tabletDisplay.connecting": Record<string, never>;
@@ -123,6 +124,7 @@ export interface MessageParams37 {
   "client.tabletDisplay.fullscreen": Record<string, never>;
   "client.tabletDisplay.host": Record<string, never>;
   "client.tabletDisplay.hostHint": Record<string, never>;
+  "client.tabletDisplay.hostReady": Record<string, never>;
   "client.tabletDisplay.hostSelect": Record<string, never>;
   "client.tabletDisplay.invalid": Record<string, never>;
   "client.tabletDisplay.lan": Record<string, never>;
@@ -130,26 +132,25 @@ export interface MessageParams37 {
   "client.tabletDisplay.lanHint": Record<string, never>;
   "client.tabletDisplay.lanOnly": Record<string, never>;
   "client.tabletDisplay.latency": { "ms": string | number };
+  "client.tabletDisplay.local": Record<string, never>;
+  "client.tabletDisplay.localReady": Record<string, never>;
   "client.tabletDisplay.lost": Record<string, never>;
   "client.tabletDisplay.maximum": Record<string, never>;
   "client.tabletDisplay.mode": { "fps": string | number; "height": string | number; "width": string | number };
   "client.tabletDisplay.modeError": Record<string, never>;
   "client.tabletDisplay.noLan": Record<string, never>;
+  "client.tabletDisplay.noPc": Record<string, never>;
   "client.tabletDisplay.noUsb": Record<string, never>;
-  "client.tabletDisplay.pair": Record<string, never>;
   "client.tabletDisplay.paused": Record<string, never>;
+  "client.tabletDisplay.pending": { "count": string | number };
   "client.tabletDisplay.portrait": Record<string, never>;
-  "client.tabletDisplay.qr": Record<string, never>;
-  "client.tabletDisplay.qrHint": Record<string, never>;
+  "client.tabletDisplay.readyForTablet": Record<string, never>;
   "client.tabletDisplay.received": { "fps": string | number };
   "client.tabletDisplay.receiverHint": Record<string, never>;
   "client.tabletDisplay.reconnecting": Record<string, never>;
-  "client.tabletDisplay.scan": Record<string, never>;
-  "client.tabletDisplay.scanHint": Record<string, never>;
   "client.tabletDisplay.screenHint": Record<string, never>;
   "client.tabletDisplay.stats": Record<string, never>;
   "client.tabletDisplay.stop": Record<string, never>;
-  "client.tabletDisplay.tablet": Record<string, never>;
   "client.tabletDisplay.title": Record<string, never>;
   "client.tabletDisplay.toolbar": Record<string, never>;
   "client.tabletDisplay.transport": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams37 {
   "client.taskReview.noConflictsFoundInThePreviewFilesWillBeChecked": Record<string, never>;
   "client.taskReview.notRun": Record<string, never>;
   "client.taskReview.passed": Record<string, never>;
-  "client.taskReview.prAndCi": Record<string, never>;
 }

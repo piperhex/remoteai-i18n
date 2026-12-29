@@ -220,6 +220,8 @@ it('distinguishes the tablet receiver from Android app displays across offline l
   for (const locale of ['zh', 'en', 'ja', 'ru'] as const) {
     app.setLocale(locale);
     expect(app.t('client.tabletDisplay.title')).not.toBe(app.t('client.androidDisplay.title'));
+    expect(app.t('client.tabletDisplay.receiverHint')).toContain('Windows');
+    expect(app.t('client.tabletDisplay.bitrate', { mbps: 64 })).toContain('64');
     expect(app.t('client.tabletDisplay.mode', { width: 3200, height: 2136, fps: 144 }))
       .toContain('3200 × 2136 · 144');
   }
