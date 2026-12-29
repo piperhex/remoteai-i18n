@@ -59,6 +59,7 @@ import projectPicker from '../src/catalogs/client/zh/projectPicker.json';
 import mappingHub from '../src/catalogs/client/zh/mappingHub.json';
 import portManager from '../src/catalogs/client/zh/portManager.json';
 import androidDisplay from '../src/catalogs/client/zh/androidDisplay.json';
+import tabletDisplay from '../src/catalogs/client/zh/tabletDisplay.json';
 import mappingEditor from '../src/catalogs/client/zh/mappingEditor.json';
 import mappingCertificate from '../src/catalogs/client/zh/mappingCertificate.json';
 import jsonPreview from '../src/catalogs/client/zh/jsonPreview.json';
@@ -154,6 +155,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(mappingHub),
   ...Object.keys(portManager),
   ...Object.keys(androidDisplay),
+  ...Object.keys(tabletDisplay),
   ...Object.keys(mappingEditor),
   ...Object.keys(mappingCertificate),
   ...Object.keys(jsonPreview),
@@ -211,6 +213,18 @@ it('explains offline that Agent Hub appearance stays on the viewing computer in 
   }
   const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
   expect(fallback.t('client.workspaceSettings.skinScope')).toBe(client.en['client.workspaceSettings.skinScope']);
+});
+
+it('distinguishes the tablet receiver from Android app displays across offline languages', () => {
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages: ['zh', 'en', 'ja', 'ru'] });
+  for (const locale of ['zh', 'en', 'ja', 'ru'] as const) {
+    app.setLocale(locale);
+    expect(app.t('client.tabletDisplay.title')).not.toBe(app.t('client.androidDisplay.title'));
+    expect(app.t('client.tabletDisplay.mode', { width: 3200, height: 2136, fps: 144 }))
+      .toContain('3200 × 2136 · 144');
+  }
+  const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
+  expect(fallback.t('client.tabletDisplay.title')).toBe(client.en['client.tabletDisplay.title']);
 });
 
 it('preserves the complete pre-migration Chinese, English and Russian copy', () => {
