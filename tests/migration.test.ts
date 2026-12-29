@@ -415,6 +415,21 @@ it('keeps context separate and accepts code + params without interpreting parame
   expect(app.text('取消')).toBe('取消');
 });
 
+it('keeps the Wi-Fi root warning and connection details available offline', () => {
+  const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
+  for (const locale of enabledLanguages) {
+    app.setLocale(locale);
+    expect(app.t('client.wifiDebug.adbRootTitle')).toMatch(/root/i);
+    expect(app.t('client.wifiDebug.adbRootDetails')).toMatch(/root/i);
+    expect(app.t('client.wifiDebug.adbRootNotice')).toMatch(/root/i);
+    expect(app.t('client.wifiDebug.adbRootConnected', { port: 41235 })).toMatch(/root.*41235/i);
+    expect(app.t('client.wifiDebug.adbRootConfirm')).toBe(client[locale]['client.wifiDebug.adbRootConfirm']);
+  }
+  const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
+  expect(fallback.t('client.wifiDebug.adbRootScope')).toBe(client.en['client.wifiDebug.adbRootScope']);
+});
+
 it('ships Git review, sync, history and workspace actions offline in every client locale', () => {
   const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
   const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });

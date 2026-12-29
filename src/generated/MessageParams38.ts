@@ -187,17 +187,17 @@ export interface MessageParams38 {
   "client.wifiDebug.adbActive": Record<string, never>;
   "client.wifiDebug.adbCommandChannel": Record<string, never>;
   "client.wifiDebug.adbRoot": Record<string, never>;
+  "client.wifiDebug.adbRootConfirm": Record<string, never>;
+  "client.wifiDebug.adbRootConnected": { "port": string | number };
+  "client.wifiDebug.adbRootDetails": Record<string, never>;
+  "client.wifiDebug.adbRootNotice": Record<string, never>;
+  "client.wifiDebug.adbRootScope": Record<string, never>;
+  "client.wifiDebug.adbRootStatus": Record<string, never>;
+  "client.wifiDebug.adbRootTitle": Record<string, never>;
   "client.wifiDebug.allowAdbBackgroundTitle": Record<string, never>;
   "client.wifiDebug.allowAll": Record<string, never>;
   "client.wifiDebug.allowAllActive": Record<string, never>;
   "client.wifiDebug.allowAllDetails": Record<string, never>;
   "client.wifiDebug.allowAllReset": Record<string, never>;
   "client.wifiDebug.allowAllTitle": Record<string, never>;
-  "client.wifiDebug.allowAlways": Record<string, never>;
-  "client.wifiDebug.allowAlwaysHint": Record<string, never>;
-  "client.wifiDebug.allowAlwaysTitle": Record<string, never>;
-  "client.wifiDebug.allowNotifications": Record<string, never>;
-  "client.wifiDebug.approvalMode": Record<string, never>;
-  "client.wifiDebug.approve": Record<string, never>;
-  "client.wifiDebug.approveHint": Record<string, never>;
 }
