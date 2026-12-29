@@ -26,6 +26,7 @@ export interface MessageParams41 {
   "client.workspaceSettings.signInToChooseAnotherComputer": Record<string, never>;
   "client.workspaceSettings.signInToChooseAnotherDevice": Record<string, never>;
   "client.workspaceSettings.skinScope": Record<string, never>;
+  "client.workspaceSettings.skinTab": Record<string, never>;
   "client.workspaceSettings.switchAccountsAutomatically": Record<string, never>;
   "client.workspaceSettings.switchComputer": { "value1": string | number };
   "client.workspaceSettings.switchDevice": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams41 {
   "dreamSkin.market.cached": Record<string, never>;
   "dreamSkin.market.communityCached": Record<string, never>;
   "dreamSkin.market.communityFailed": Record<string, never>;
-  "dreamSkin.market.contribute": Record<string, never>;
 }

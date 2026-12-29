@@ -185,7 +185,7 @@ const additions = new Set(['client.chat.usePlugin',
   'client.appearance.globalFontSize', 'client.appearance.globalFontDescription',
   'client.appearance.followGlobalFont', 'client.appearance.followGlobalFontDescription',
   'client.appearance.guiFontSettings',
-  'client.workspaceSettings.themeScope', 'client.workspaceSettings.skinScope',
+  'client.workspaceSettings.themeScope', 'client.workspaceSettings.skinTab', 'client.workspaceSettings.skinScope',
   'client.settings.followSystem',
   'client.settings.twoFactorKeyCloudSync',
   'client.chat.attachments.count', 'client.chat.attachments.view', 'client.chat.attachments.details',
@@ -203,6 +203,7 @@ it('explains offline that Agent Hub appearance stays on the viewing computer in 
   };
   for (const locale of enabledLanguages) {
     app.setLocale(locale);
+    expect(app.t('client.workspaceSettings.skinTab')).not.toBe(app.t('client.configLabels.theme'));
     for (const key of ['client.workspaceSettings.themeScope', 'client.workspaceSettings.skinScope'] as const) {
       expect(app.t(key)).toContain(localOnly[locale]);
       expect(app.t(key)).toMatch(/远程|remote|リモート|удалённом/);
