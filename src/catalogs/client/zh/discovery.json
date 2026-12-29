@@ -38,6 +38,7 @@
   "client.discovery.referenceInAgentHub": "引用到 Agent Hub",
   "client.discovery.referenceReadFailed": "暂时无法读取这份内容，请打开后重试。",
   "client.discovery.twoFactor": "2FA",
+  "client.discovery.connectPhone": "连接手机",
   "client.discovery.devicesAndRemoteDesktop": "设备&远程桌面",
   "client.discovery.ppt": "PPT",
   "client.discovery.back": "返回发现",

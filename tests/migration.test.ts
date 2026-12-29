@@ -299,6 +299,8 @@ it('has Android display copy and app-specific labels offline in every client lan
   for (const language of enabledLanguages) {
     app.setLocale(language);
     expect(app.t('client.androidDisplay.title')).toBe(client[language]['client.androidDisplay.title']);
+    expect(app.t('client.discovery.connectPhone')).toBe(client[language]['client.discovery.connectPhone']);
+    expect(app.t('client.discovery.connectPhone')).not.toBe(app.t('client.androidDisplay.title'));
     expect(app.t('client.androidDisplay.closeApp', { app: 'Example' })).toContain('Example');
     expect(app.t('client.androidDisplay.uninstalled', { app: 'Example' })).toContain('Example');
     expect(app.t('client.androidDisplay.importApk')).toContain('APK');
@@ -306,6 +308,7 @@ it('has Android display copy and app-specific labels offline in every client lan
   }
   const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
   expect(fallback.t('client.androidDisplay.title')).toBe(client.en['client.androidDisplay.title']);
+  expect(fallback.t('client.discovery.connectPhone')).toBe(client.en['client.discovery.connectPhone']);
   expect(fallback.t('client.androidDisplay.uninstallHint')).toBe(client.en['client.androidDisplay.uninstallHint']);
 });
 
