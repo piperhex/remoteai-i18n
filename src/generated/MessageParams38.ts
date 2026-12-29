@@ -144,11 +144,15 @@ export interface MessageParams38 {
   "client.usage.watchQuota": Record<string, never>;
   "client.usage.weeks": { "value1": string | number };
   "client.webhooks.address": Record<string, never>;
+  "client.webhooks.addToDraft": Record<string, never>;
   "client.webhooks.all": Record<string, never>;
   "client.webhooks.allProjects": Record<string, never>;
   "client.webhooks.append": Record<string, never>;
   "client.webhooks.appendHint": Record<string, never>;
   "client.webhooks.back": Record<string, never>;
+  "client.webhooks.batch": Record<string, never>;
+  "client.webhooks.batchChanged": Record<string, never>;
+  "client.webhooks.batchLegacy": Record<string, never>;
   "client.webhooks.busy": Record<string, never>;
   "client.webhooks.byRequest": Record<string, never>;
   "client.webhooks.cancel": Record<string, never>;
@@ -178,6 +182,9 @@ export interface MessageParams38 {
   "client.webhooks.devicesHint": Record<string, never>;
   "client.webhooks.disable": Record<string, never>;
   "client.webhooks.disabled": Record<string, never>;
+  "client.webhooks.draftAccess": Record<string, never>;
+  "client.webhooks.draftFailed": Record<string, never>;
+  "client.webhooks.draftHint": Record<string, never>;
   "client.webhooks.editProject": Record<string, never>;
   "client.webhooks.editTarget": Record<string, never>;
   "client.webhooks.empty": Record<string, never>;
@@ -193,11 +200,4 @@ export interface MessageParams38 {
   "client.webhooks.forwardLegacy": Record<string, never>;
   "client.webhooks.forwardOffline": Record<string, never>;
   "client.webhooks.forwardPending": Record<string, never>;
-  "client.webhooks.forwardProject": Record<string, never>;
-  "client.webhooks.forwardScope": Record<string, never>;
-  "client.webhooks.guideFailures": Record<string, never>;
-  "client.webhooks.guideIds": Record<string, never>;
-  "client.webhooks.guideIntro": Record<string, never>;
-  "client.webhooks.guideResults": Record<string, never>;
-  "client.webhooks.guideRetry": Record<string, never>;
 }

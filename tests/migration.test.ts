@@ -280,6 +280,10 @@ it('explains webhook permissions and delivery in each offline language and falls
   for (const language of enabledLanguages) {
     app.setLocale(language);
     expect(app.t('client.webhooks.permission')).toBe(client[language]['client.webhooks.permission']);
+    expect(app.t('client.webhooks.selectPending')).toBe(client[language]['client.webhooks.selectPending']);
+    expect(app.t('client.webhooks.selectedCount', { count: 18 })).toContain('18');
+    expect(app.t('client.webhooks.referenceName', { count: 18 })).toContain('18');
+    expect(app.t('client.webhooks.addToDraft')).not.toBe(app.t('client.webhooks.send'));
     expect(app.t('client.webhooks.lastUsed', { time: '12:34' })).toContain('12:34');
     expect(app.t('client.webhooks.deliverHint')).not.toBe(app.t('client.webhooks.createHint'));
     expect(app.t('client.webhooks.copyAll')).toBe(client[language]['client.webhooks.copyAll']);
@@ -290,6 +294,7 @@ it('explains webhook permissions and delivery in each offline language and falls
   }
   const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
   expect(fallback.t('client.webhooks.saveKey')).toBe(client.en['client.webhooks.saveKey']);
+  expect(fallback.t('client.webhooks.draftHint')).toBe(client.en['client.webhooks.draftHint']);
   expect(fallback.t('client.webhooks.guideIntro')).toBe(client.en['client.webhooks.guideIntro']);
 });
 
