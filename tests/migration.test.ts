@@ -67,6 +67,7 @@ import npmScripts from '../src/catalogs/client/zh/npmScripts.json';
 import gitBlame from '../src/catalogs/client/zh/gitBlame.json';
 import gitUpdate from '../src/catalogs/client/zh/gitUpdate.json';
 import gitSync from '../src/catalogs/client/zh/gitSync.json';
+import gitProject from '../src/catalogs/client/zh/gitProject.json';
 import gitTimeline from '../src/catalogs/client/zh/gitTimeline.json';
 import gitStaging from '../src/catalogs/client/zh/gitStaging.json';
 import gitExtras from '../src/catalogs/client/zh/gitExtras.json';
@@ -161,6 +162,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(gitBlame),
   ...Object.keys(gitUpdate),
   ...Object.keys(gitSync),
+  ...Object.keys(gitProject),
   ...Object.keys(gitTimeline),
   ...Object.keys(gitStaging),
   ...Object.keys(gitExtras),
@@ -213,6 +215,9 @@ it('switches the offline Git panel labels and pluralizes directory counts', () =
   const app = createI18n({ locale: 'zh', resources: client, enabledLanguages: ['zh', 'en', 'ja', 'ru'] });
   for (const language of ['zh', 'en', 'ja', 'ru'] as const) {
     app.setLocale(language);
+    expect(app.t('client.gitProject.new')).toBe(client[language]['client.gitProject.new']);
+    expect(app.t('client.gitProject.trustHint', { host: 'source.example' })).toContain('source.example');
+    expect(app.t('client.gitProject.receiving', { percent: 42 })).toContain('42');
     expect(app.t('client.gitStaging.logTab')).toBe(client[language]['client.gitStaging.logTab']);
     expect(app.t('client.gitStaging.fileCount', { count: 2 })).toContain('2');
     expect(app.t('client.gitStaging.differenceCount', { count: 2 })).toContain('2');
