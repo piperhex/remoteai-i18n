@@ -1,4 +1,12 @@
 {
+  "client.projectActions.chatCount": { "one": "{count} chat", "other": "{count} chats" },
+  "client.projectActions.edit": "Edit project",
+  "client.projectActions.replaceFolder": "Replace folder",
+  "client.projectActions.removeLocal": "Remove local project",
+  "client.projectActions.folderInUse": "Another project uses this folder. Choose a different folder.",
+  "client.projectActions.changed": "This project has changed. Reopen it to edit it.",
+  "client.projectActions.replaceHint": "Once you save, chats in this project will use the new folder. Your files will stay where they are.",
+  "client.projectActions.fixedFolder": "Chats in this project are tied to the original folder. You can still rename the project.",
   "client.projectActions.longPressHint": "Long press to manage this project",
   "client.projectActions.removeTitle": "Remove this project?",
   "client.projectActions.removeDescription": "The project will be removed from the list. Its chats will stay in Recent, and files on your computer will remain unchanged."

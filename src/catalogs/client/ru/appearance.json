@@ -4,5 +4,8 @@
   "client.appearance.globalFontDescription": "Настройте размер текста во всём приложении. По умолчанию Codex GUI использует этот размер.",
   "client.appearance.followGlobalFont": "Использовать общий размер шрифта",
   "client.appearance.followGlobalFontDescription": "Следовать общей настройке. Выбор размера здесь отключает эту опцию.",
-  "client.appearance.guiFontSettings": "Размер шрифта Codex GUI"
+  "client.appearance.guiFontSettings": "Размер шрифта Codex GUI",
+  "client.workspaceSettings.themeScope": "Настройки темы Agent Hub сохраняются только на этом компьютере и действуют как в локальном, так и в удалённом режиме.",
+  "client.workspaceSettings.skinTab": "Фон",
+  "client.workspaceSettings.skinScope": "Выберите фон для Agent Hub. Настройки фона сохраняются только на этом компьютере и действуют как в локальном, так и в удалённом режиме."
 }

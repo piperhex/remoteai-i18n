@@ -4,5 +4,8 @@
   "client.appearance.globalFontDescription": "调整应用内的文字大小，Codex GUI 默认跟随此设置。",
   "client.appearance.followGlobalFont": "跟随全局字号",
   "client.appearance.followGlobalFontDescription": "开启后随全局字号变化，单独调整字号会关闭此开关。",
-  "client.appearance.guiFontSettings": "Codex GUI 字号设置"
+  "client.appearance.guiFontSettings": "Codex GUI 字号设置",
+  "client.workspaceSettings.themeScope": "Agent Hub 的主题设置只保存在本机，本地和远程模式共用。",
+  "client.workspaceSettings.skinTab": "皮肤",
+  "client.workspaceSettings.skinScope": "为 Agent Hub 选择背景。皮肤设置只保存在本机，本地和远程模式共用。"
 }
