@@ -223,6 +223,9 @@ it('distinguishes the PC tablet controls from Android app displays across offlin
     expect(app.t('client.tabletDisplay.hostSelect')).toContain('Windows');
     expect(app.t('client.tabletDisplay.hostReady')).toContain('Android');
     expect(app.t('client.tabletDisplay.sent', { fps: 144 })).toContain('144');
+    expect(app.t('client.tabletDisplay.refresh', { hz: 144 })).toContain('144');
+    expect(app.t('client.tabletDisplay.refreshHint')).toContain('USB');
+    expect(app.t('client.tabletDisplay.refreshFailed')).toContain('USB');
     expect(app.t('client.tabletDisplay.bitrate', { mbps: 64 })).toContain('64');
     expect(app.t('client.tabletDisplay.mode', { width: 3200, height: 2136, fps: 144 }))
       .toContain('3200 × 2136 · 144');

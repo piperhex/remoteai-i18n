@@ -146,6 +146,9 @@ export interface MessageParams37 {
   "client.tabletDisplay.pending": { "count": string | number };
   "client.tabletDisplay.received": { "fps": string | number };
   "client.tabletDisplay.reconnecting": Record<string, never>;
+  "client.tabletDisplay.refresh": { "hz": string | number };
+  "client.tabletDisplay.refreshFailed": Record<string, never>;
+  "client.tabletDisplay.refreshHint": Record<string, never>;
   "client.tabletDisplay.retry": Record<string, never>;
   "client.tabletDisplay.screenHint": Record<string, never>;
   "client.tabletDisplay.select": Record<string, never>;
@@ -197,7 +200,4 @@ export interface MessageParams37 {
   "client.taskReview.newChangesAreCheckedFirstConflictingFilesWillNotBe": Record<string, never>;
   "client.taskReview.noCiResultsYet": Record<string, never>;
   "client.taskReview.noCommitYet": Record<string, never>;
-  "client.taskReview.noConflictsFoundInThePreviewFilesWillBeChecked": Record<string, never>;
-  "client.taskReview.notRun": Record<string, never>;
-  "client.taskReview.passed": Record<string, never>;
 }
