@@ -88,9 +88,17 @@ export interface MessageParams31 {
   "client.presentations.undo": Record<string, never>;
   "client.presentations.unsaved": Record<string, never>;
   "client.presentations.untitled": Record<string, never>;
+  "client.projectActions.changed": Record<string, never>;
+  "client.projectActions.chatCount": { "count": number };
+  "client.projectActions.edit": Record<string, never>;
+  "client.projectActions.fixedFolder": Record<string, never>;
+  "client.projectActions.folderInUse": Record<string, never>;
   "client.projectActions.longPressHint": Record<string, never>;
   "client.projectActions.removeDescription": Record<string, never>;
+  "client.projectActions.removeLocal": Record<string, never>;
   "client.projectActions.removeTitle": Record<string, never>;
+  "client.projectActions.replaceFolder": Record<string, never>;
+  "client.projectActions.replaceHint": Record<string, never>;
   "client.projectBrowser.10Seconds": Record<string, never>;
   "client.projectBrowser.1Second": Record<string, never>;
   "client.projectBrowser.2Seconds": Record<string, never>;
@@ -192,12 +200,4 @@ export interface MessageParams31 {
   "client.projectBrowser.selectAFileToViewItsContents": Record<string, never>;
   "client.projectBrowser.selectAll": Record<string, never>;
   "client.projectBrowser.splitAndMoveDown": Record<string, never>;
-  "client.projectBrowser.splitAndMoveRight": Record<string, never>;
-  "client.projectBrowser.splitDown": Record<string, never>;
-  "client.projectBrowser.splitRight": Record<string, never>;
-  "client.projectBrowser.syntaxHighlightingIsUnavailable": Record<string, never>;
-  "client.projectBrowser.systemFileBrowser": Record<string, never>;
-  "client.projectBrowser.tabActions": Record<string, never>;
-  "client.projectBrowser.terminal": Record<string, never>;
-  "client.projectBrowser.textActions": Record<string, never>;
 }

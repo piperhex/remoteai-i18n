@@ -1,4 +1,12 @@
 {
+  "client.projectActions.chatCount": { "other": "チャット {count} 件" },
+  "client.projectActions.edit": "プロジェクトを編集",
+  "client.projectActions.replaceFolder": "フォルダーを変更",
+  "client.projectActions.removeLocal": "ローカルプロジェクトを外す",
+  "client.projectActions.folderInUse": "このフォルダーは別のプロジェクトで使用中です。別のフォルダーを選んでください。",
+  "client.projectActions.changed": "プロジェクトが変更されました。もう一度開いてから編集してください。",
+  "client.projectActions.replaceHint": "保存すると、このプロジェクトのチャットで新しいフォルダーが使われます。ファイルは移動しません。",
+  "client.projectActions.fixedFolder": "このプロジェクトのチャットは元のフォルダーに固定されています。プロジェクト名は変更できます。",
   "client.projectActions.longPressHint": "長押ししてプロジェクトを管理",
   "client.projectActions.removeTitle": "このプロジェクトをリストから外しますか？",
   "client.projectActions.removeDescription": "プロジェクトをリストから外します。チャットは「最近」に残り、パソコン上のファイルは削除されません。"

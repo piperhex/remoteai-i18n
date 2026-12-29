@@ -1,4 +1,12 @@
 {
+  "client.projectActions.chatCount": { "other": "{count} 次聊天" },
+  "client.projectActions.edit": "编辑项目",
+  "client.projectActions.replaceFolder": "替换文件夹",
+  "client.projectActions.removeLocal": "移除本地项目",
+  "client.projectActions.folderInUse": "这个文件夹已用于其他项目，请选择另一个文件夹。",
+  "client.projectActions.changed": "项目已更改，请重新打开后再编辑。",
+  "client.projectActions.replaceHint": "保存后，项目中的对话将使用新文件夹，原文件不会移动。",
+  "client.projectActions.fixedFolder": "此项目的对话已绑定到原文件夹，无法替换。你仍可修改项目名称。",
   "client.projectActions.longPressHint": "长按管理项目",
   "client.projectActions.removeTitle": "移除这个项目？",
   "client.projectActions.removeDescription": "项目将从列表中移除，对话会保留在“最近”中。电脑上的文件不会删除。"

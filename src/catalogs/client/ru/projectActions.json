@@ -1,4 +1,14 @@
 {
+  "client.projectActions.chatCount": {
+    "one": "{count} чат", "few": "{count} чата", "many": "{count} чатов", "other": "{count} чата"
+  },
+  "client.projectActions.edit": "Изменить проект",
+  "client.projectActions.replaceFolder": "Заменить папку",
+  "client.projectActions.removeLocal": "Убрать локальный проект",
+  "client.projectActions.folderInUse": "Эта папка уже используется другим проектом. Выберите другую папку.",
+  "client.projectActions.changed": "Проект изменился. Откройте его заново для редактирования.",
+  "client.projectActions.replaceHint": "После сохранения чаты проекта будут использовать новую папку. Файлы останутся на месте.",
+  "client.projectActions.fixedFolder": "Чаты проекта привязаны к исходной папке. Название проекта можно изменить.",
   "client.projectActions.longPressHint": "Нажмите и удерживайте для управления проектом",
   "client.projectActions.removeTitle": "Убрать этот проект?",
   "client.projectActions.removeDescription": "Проект будет убран из списка. Его чаты останутся в разделе «Недавние», а файлы на компьютере не будут удалены."
