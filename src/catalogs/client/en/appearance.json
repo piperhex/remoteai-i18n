@@ -4,5 +4,7 @@
   "client.appearance.globalFontDescription": "Adjust text size across the app. Codex GUI follows this setting by default.",
   "client.appearance.followGlobalFont": "Follow global font size",
   "client.appearance.followGlobalFontDescription": "Keep text in sync with the global size. Choosing a size here turns this off.",
-  "client.appearance.guiFontSettings": "Codex GUI font size"
+  "client.appearance.guiFontSettings": "Codex GUI font size",
+  "client.workspaceSettings.themeScope": "Agent Hub saves your theme only on this computer and uses it in both local and remote modes.",
+  "client.workspaceSettings.skinScope": "Choose a background for Agent Hub. It’s saved only on this computer and used in both local and remote modes."
 }

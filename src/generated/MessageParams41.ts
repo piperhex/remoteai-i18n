@@ -17,6 +17,7 @@ export interface MessageParams41 {
   "client.workspaceSettings.shareYourIdea": Record<string, never>;
   "client.workspaceSettings.signInToChooseAnotherComputer": Record<string, never>;
   "client.workspaceSettings.signInToChooseAnotherDevice": Record<string, never>;
+  "client.workspaceSettings.skinScope": Record<string, never>;
   "client.workspaceSettings.switchAccountsAutomatically": Record<string, never>;
   "client.workspaceSettings.switchComputer": { "value1": string | number };
   "client.workspaceSettings.switchDevice": Record<string, never>;
@@ -28,6 +29,7 @@ export interface MessageParams41 {
   "client.workspaceSettings.theme": Record<string, never>;
   "client.workspaceSettings.themeBehavior": Record<string, never>;
   "client.workspaceSettings.themePreview": Record<string, never>;
+  "client.workspaceSettings.themeScope": Record<string, never>;
   "client.workspaceSettings.themeSettings": Record<string, never>;
   "client.workspaceSettings.themeSource": Record<string, never>;
   "client.workspaceSettings.thePreviousFallbackProviderIsNoLongerAvailable": Record<string, never>;
@@ -198,6 +200,4 @@ export interface MessageParams41 {
   "dreamSkin.market.loadedCount": { "loaded": string | number; "total": string | number };
   "dreamSkin.market.loading": Record<string, never>;
   "dreamSkin.market.loadingMore": Record<string, never>;
-  "dreamSkin.market.onlinePreview": Record<string, never>;
-  "dreamSkin.market.packageSize": { "size": string | number };
 }

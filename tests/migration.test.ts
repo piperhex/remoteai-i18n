@@ -185,6 +185,7 @@ const additions = new Set(['client.chat.usePlugin',
   'client.appearance.globalFontSize', 'client.appearance.globalFontDescription',
   'client.appearance.followGlobalFont', 'client.appearance.followGlobalFontDescription',
   'client.appearance.guiFontSettings',
+  'client.workspaceSettings.themeScope', 'client.workspaceSettings.skinScope',
   'client.settings.followSystem',
   'client.settings.twoFactorKeyCloudSync',
   'client.chat.attachments.count', 'client.chat.attachments.view', 'client.chat.attachments.details',
@@ -193,6 +194,23 @@ const additions = new Set(['client.chat.usePlugin',
   'client.chat.attachments.loading', 'client.chat.attachments.unavailable', 'client.chat.attachments.pathPending',
   'client.chat.attachments.folderSize',
 ]);
+
+it('explains offline that Agent Hub appearance stays on the viewing computer in both modes', () => {
+  const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
+  const localOnly = {
+    zh: '只保存在本机', en: 'only on this computer', ja: 'この PC にのみ', ru: 'только на этом компьютере',
+  };
+  for (const locale of enabledLanguages) {
+    app.setLocale(locale);
+    for (const key of ['client.workspaceSettings.themeScope', 'client.workspaceSettings.skinScope'] as const) {
+      expect(app.t(key)).toContain(localOnly[locale]);
+      expect(app.t(key)).toMatch(/远程|remote|リモート|удалённом/);
+    }
+  }
+  const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
+  expect(fallback.t('client.workspaceSettings.skinScope')).toBe(client.en['client.workspaceSettings.skinScope']);
+});
 
 it('preserves the complete pre-migration Chinese, English and Russian copy', () => {
   for (const [module, resources] of Object.entries({ client })) {
