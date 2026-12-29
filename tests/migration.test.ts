@@ -215,12 +215,14 @@ it('explains offline that Agent Hub appearance stays on the viewing computer in 
   expect(fallback.t('client.workspaceSettings.skinScope')).toBe(client.en['client.workspaceSettings.skinScope']);
 });
 
-it('distinguishes the tablet receiver from Android app displays across offline languages', () => {
+it('distinguishes the PC tablet controls from Android app displays across offline languages', () => {
   const app = createI18n({ locale: 'zh', resources: client, enabledLanguages: ['zh', 'en', 'ja', 'ru'] });
   for (const locale of ['zh', 'en', 'ja', 'ru'] as const) {
     app.setLocale(locale);
     expect(app.t('client.tabletDisplay.title')).not.toBe(app.t('client.androidDisplay.title'));
-    expect(app.t('client.tabletDisplay.receiverHint')).toContain('Windows');
+    expect(app.t('client.tabletDisplay.hostSelect')).toContain('Windows');
+    expect(app.t('client.tabletDisplay.hostReady')).toContain('Android');
+    expect(app.t('client.tabletDisplay.sent', { fps: 144 })).toContain('144');
     expect(app.t('client.tabletDisplay.bitrate', { mbps: 64 })).toContain('64');
     expect(app.t('client.tabletDisplay.mode', { width: 3200, height: 2136, fps: 144 }))
       .toContain('3200 × 2136 · 144');
