@@ -59,6 +59,7 @@ import projectPicker from '../src/catalogs/client/zh/projectPicker.json';
 import mappingHub from '../src/catalogs/client/zh/mappingHub.json';
 import portManager from '../src/catalogs/client/zh/portManager.json';
 import androidDisplay from '../src/catalogs/client/zh/androidDisplay.json';
+import tabletDisplay from '../src/catalogs/client/zh/tabletDisplay.json';
 import mappingEditor from '../src/catalogs/client/zh/mappingEditor.json';
 import mappingCertificate from '../src/catalogs/client/zh/mappingCertificate.json';
 import jsonPreview from '../src/catalogs/client/zh/jsonPreview.json';
@@ -154,6 +155,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(mappingHub),
   ...Object.keys(portManager),
   ...Object.keys(androidDisplay),
+  ...Object.keys(tabletDisplay),
   ...Object.keys(mappingEditor),
   ...Object.keys(mappingCertificate),
   ...Object.keys(jsonPreview),
@@ -213,6 +215,25 @@ it('explains offline that Agent Hub appearance stays on the viewing computer in 
   expect(fallback.t('client.workspaceSettings.skinScope')).toBe(client.en['client.workspaceSettings.skinScope']);
 });
 
+it('distinguishes the PC tablet controls from Android app displays across offline languages', () => {
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages: ['zh', 'en', 'ja', 'ru'] });
+  for (const locale of ['zh', 'en', 'ja', 'ru'] as const) {
+    app.setLocale(locale);
+    expect(app.t('client.tabletDisplay.title')).not.toBe(app.t('client.androidDisplay.title'));
+    expect(app.t('client.tabletDisplay.hostSelect')).toContain('Windows');
+    expect(app.t('client.tabletDisplay.hostReady')).toContain('Android');
+    expect(app.t('client.tabletDisplay.sent', { fps: 144 })).toContain('144');
+    expect(app.t('client.tabletDisplay.refresh', { hz: 144 })).toContain('144');
+    expect(app.t('client.tabletDisplay.refreshHint')).toContain('USB');
+    expect(app.t('client.tabletDisplay.refreshFailed')).toContain('USB');
+    expect(app.t('client.tabletDisplay.bitrate', { mbps: 64 })).toContain('64');
+    expect(app.t('client.tabletDisplay.mode', { width: 3200, height: 2136, fps: 144 }))
+      .toContain('3200 × 2136 · 144');
+  }
+  const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
+  expect(fallback.t('client.tabletDisplay.title')).toBe(client.en['client.tabletDisplay.title']);
+});
+
 it('preserves the complete pre-migration Chinese, English and Russian copy', () => {
   for (const [module, resources] of Object.entries({ client })) {
     const dictionaries: Record<string, Messages> = resources;
@@ -232,8 +253,11 @@ it('preserves the complete pre-migration Chinese, English and Russian copy', () 
 
 it('switches the offline Git panel labels and pluralizes directory counts', () => {
   const app = createI18n({ locale: 'zh', resources: client, enabledLanguages: ['zh', 'en', 'ja', 'ru'] });
+  const currentVersion = { zh: '当前版本', en: 'Current Version', ja: '現在のバージョン', ru: 'Текущая версия' };
   for (const language of ['zh', 'en', 'ja', 'ru'] as const) {
     app.setLocale(language);
+    expect(app.t('client.gitTimeline.workspace')).toBe(currentVersion[language]);
+    expect(app.t('client.gitSync.workingTree')).toContain(currentVersion[language]);
     expect(app.t('client.gitProject.new')).toBe(client[language]['client.gitProject.new']);
     expect(app.t('client.gitProject.trustHint', { host: 'source.example' })).toContain('source.example');
     expect(app.t('client.gitProject.receiving', { percent: 42 })).toContain('42');
@@ -259,6 +283,10 @@ it('explains webhook permissions and delivery in each offline language and falls
   for (const language of enabledLanguages) {
     app.setLocale(language);
     expect(app.t('client.webhooks.permission')).toBe(client[language]['client.webhooks.permission']);
+    expect(app.t('client.webhooks.selectPending')).toBe(client[language]['client.webhooks.selectPending']);
+    expect(app.t('client.webhooks.selectedCount', { count: 18 })).toContain('18');
+    expect(app.t('client.webhooks.referenceName', { count: 18 })).toContain('18');
+    expect(app.t('client.webhooks.addToDraft')).not.toBe(app.t('client.webhooks.send'));
     expect(app.t('client.webhooks.lastUsed', { time: '12:34' })).toContain('12:34');
     expect(app.t('client.webhooks.deliverHint')).not.toBe(app.t('client.webhooks.createHint'));
     expect(app.t('client.webhooks.copyAll')).toBe(client[language]['client.webhooks.copyAll']);
@@ -269,6 +297,7 @@ it('explains webhook permissions and delivery in each offline language and falls
   }
   const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
   expect(fallback.t('client.webhooks.saveKey')).toBe(client.en['client.webhooks.saveKey']);
+  expect(fallback.t('client.webhooks.draftHint')).toBe(client.en['client.webhooks.draftHint']);
   expect(fallback.t('client.webhooks.guideIntro')).toBe(client.en['client.webhooks.guideIntro']);
 });
 
@@ -278,6 +307,8 @@ it('has Android display copy and app-specific labels offline in every client lan
   for (const language of enabledLanguages) {
     app.setLocale(language);
     expect(app.t('client.androidDisplay.title')).toBe(client[language]['client.androidDisplay.title']);
+    expect(app.t('client.discovery.connectPhone')).toBe(client[language]['client.discovery.connectPhone']);
+    expect(app.t('client.discovery.connectPhone')).not.toBe(app.t('client.androidDisplay.title'));
     expect(app.t('client.androidDisplay.closeApp', { app: 'Example' })).toContain('Example');
     expect(app.t('client.androidDisplay.uninstalled', { app: 'Example' })).toContain('Example');
     expect(app.t('client.androidDisplay.importApk')).toContain('APK');
@@ -285,6 +316,7 @@ it('has Android display copy and app-specific labels offline in every client lan
   }
   const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
   expect(fallback.t('client.androidDisplay.title')).toBe(client.en['client.androidDisplay.title']);
+  expect(fallback.t('client.discovery.connectPhone')).toBe(client.en['client.discovery.connectPhone']);
   expect(fallback.t('client.androidDisplay.uninstallHint')).toBe(client.en['client.androidDisplay.uninstallHint']);
 });
 
@@ -453,7 +485,8 @@ it('ships Git review, sync, history and workspace actions offline in every clien
   const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
   const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
   const keys = ['client.gitStaging.preview', 'client.gitSync.pushTitle',
-    'client.gitTimeline.search', 'client.gitExtras.saves'] as const;
+    'client.gitTimeline.search', 'client.gitTimeline.viewOptions', 'client.gitTimeline.notPicked',
+    'client.gitTimeline.tagNames', 'client.gitExtras.saves'] as const;
   for (const locale of enabledLanguages) {
     app.setLocale(locale);
     for (const key of keys) expect(app.t(key)).toBe(client[locale][key]);

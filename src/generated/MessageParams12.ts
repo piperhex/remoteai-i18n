@@ -189,6 +189,7 @@ export interface MessageParams12 {
   "client.discovery.ask": Record<string, never>;
   "client.discovery.assistant": Record<string, never>;
   "client.discovery.back": Record<string, never>;
+  "client.discovery.connectPhone": Record<string, never>;
   "client.discovery.devicesAndRemoteDesktop": Record<string, never>;
   "client.discovery.documentContext": Record<string, never>;
   "client.discovery.exampleBoard": Record<string, never>;
@@ -199,5 +200,4 @@ export interface MessageParams12 {
   "client.discovery.moveChat": Record<string, never>;
   "client.discovery.ppt": Record<string, never>;
   "client.discovery.publishCoze": Record<string, never>;
-  "client.discovery.referenceInAgentHub": Record<string, never>;
 }
