@@ -1,6 +1,7 @@
 import loungeAttachments from '../src/catalogs/client/zh/loungeAttachments.json';
 import lanWeb from '../src/catalogs/client/zh/lanWeb.json';
 import officialAccounts from '../src/catalogs/client/zh/officialAccounts.json';
+import modelFingerprint from '../src/catalogs/client/zh/modelFingerprint.json';
 import antigravity from '../src/catalogs/client/zh/antigravity.json';
 import imageEditor from '../src/catalogs/client/zh/imageEditor.json';
 import cliGui from '../src/catalogs/client/zh/cliGui.json';
@@ -102,6 +103,7 @@ const additions = new Set(['client.chat.usePlugin',
   'client.terminal.openInSidebarBrowser', 'client.terminal.openInStandaloneBrowser',
   'client.terminal.openInExternalBrowser',
   ...Object.keys(officialAccounts),
+  ...Object.keys(modelFingerprint),
   ...Object.keys(antigravity),
   ...Object.keys(taskRecovery),
   ...Object.keys(cliGui),
@@ -220,8 +222,13 @@ it('distinguishes the PC tablet controls from Android app displays across offlin
   for (const locale of ['zh', 'en', 'ja', 'ru'] as const) {
     app.setLocale(locale);
     expect(app.t('client.tabletDisplay.title')).not.toBe(app.t('client.androidDisplay.title'));
-    expect(app.t('client.tabletDisplay.hostSelect')).toContain('Windows');
-    expect(app.t('client.tabletDisplay.hostReady')).toContain('Android');
+    for (const platform of ['Windows', 'Mac', 'Android']) {
+      expect(app.t('client.tabletDisplay.hostReady')).toContain(platform);
+    }
+    expect(app.t('client.tabletDisplay.macPermissions')).toContain('Mac');
+    expect(app.t('client.tabletDisplay.macVersion')).toContain('macOS 13');
+    expect(app.t('client.tabletDisplay.service')).toContain('Windows');
+    expect(app.t('client.tabletDisplay.adbMissing')).toContain(app.t('client.discovery.connectPhone'));
     expect(app.t('client.tabletDisplay.sent', { fps: 144 })).toContain('144');
     expect(app.t('client.tabletDisplay.refresh', { hz: 144 })).toContain('144');
     expect(app.t('client.tabletDisplay.refreshHint')).toContain('USB');
@@ -232,6 +239,7 @@ it('distinguishes the PC tablet controls from Android app displays across offlin
   }
   const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
   expect(fallback.t('client.tabletDisplay.title')).toBe(client.en['client.tabletDisplay.title']);
+  expect(fallback.t('client.tabletDisplay.macPermissions')).toBe(client.en['client.tabletDisplay.macPermissions']);
 });
 
 it('preserves the complete pre-migration Chinese, English and Russian copy', () => {
@@ -249,6 +257,20 @@ it('preserves the complete pre-migration Chinese, English and Russian copy', () 
     expect(createHash('sha256').update(JSON.stringify(entries)).digest('hex'))
       .toBe(baselines[module as keyof typeof baselines]);
   }
+});
+
+it('localizes offline model comparisons and their request limits', () => {
+  const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
+  for (const language of enabledLanguages) {
+    app.setLocale(language);
+    expect(app.t('client.modelFingerprint.title')).toBe(client[language]['client.modelFingerprint.title']);
+    expect(app.t('client.modelFingerprint.confirm', { count: 12 })).toContain('12');
+    expect(app.t('client.modelFingerprint.confidence', { value: '89%' })).toContain('89%');
+    expect(app.t('client.modelFingerprint.model', { name: 'Sample' })).toContain('Sample');
+  }
+  const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
+  expect(fallback.t('client.modelFingerprint.caution')).toBe(client.en['client.modelFingerprint.caution']);
 });
 
 it('switches the offline Git panel labels and pluralizes directory counts', () => {
