@@ -253,8 +253,11 @@ it('preserves the complete pre-migration Chinese, English and Russian copy', () 
 
 it('switches the offline Git panel labels and pluralizes directory counts', () => {
   const app = createI18n({ locale: 'zh', resources: client, enabledLanguages: ['zh', 'en', 'ja', 'ru'] });
+  const currentVersion = { zh: '当前版本', en: 'Current Version', ja: '現在のバージョン', ru: 'Текущая версия' };
   for (const language of ['zh', 'en', 'ja', 'ru'] as const) {
     app.setLocale(language);
+    expect(app.t('client.gitTimeline.workspace')).toBe(currentVersion[language]);
+    expect(app.t('client.gitSync.workingTree')).toContain(currentVersion[language]);
     expect(app.t('client.gitProject.new')).toBe(client[language]['client.gitProject.new']);
     expect(app.t('client.gitProject.trustHint', { host: 'source.example' })).toContain('source.example');
     expect(app.t('client.gitProject.receiving', { percent: 42 })).toContain('42');
