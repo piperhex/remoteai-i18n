@@ -127,6 +127,7 @@ export interface MessageParams37 {
   "client.ssh.zmodemSelect": Record<string, never>;
   "client.ssh.zmodemSendTooLarge": Record<string, never>;
   "client.tabletDisplay.actual": { "hz": string | number };
+  "client.tabletDisplay.adbMissing": Record<string, never>;
   "client.tabletDisplay.auto": Record<string, never>;
   "client.tabletDisplay.autoHint": Record<string, never>;
   "client.tabletDisplay.bitrate": { "mbps": string | number };
@@ -155,6 +156,9 @@ export interface MessageParams37 {
   "client.tabletDisplay.link": Record<string, never>;
   "client.tabletDisplay.local": Record<string, never>;
   "client.tabletDisplay.lost": Record<string, never>;
+  "client.tabletDisplay.macDisplay": Record<string, never>;
+  "client.tabletDisplay.macPermissions": Record<string, never>;
+  "client.tabletDisplay.macVersion": Record<string, never>;
   "client.tabletDisplay.maximum": Record<string, never>;
   "client.tabletDisplay.mode": { "fps": string | number; "height": string | number; "width": string | number };
   "client.tabletDisplay.modeError": Record<string, never>;
@@ -174,6 +178,7 @@ export interface MessageParams37 {
   "client.tabletDisplay.screenHint": Record<string, never>;
   "client.tabletDisplay.select": Record<string, never>;
   "client.tabletDisplay.sent": { "fps": string | number };
+  "client.tabletDisplay.service": Record<string, never>;
   "client.tabletDisplay.stats": Record<string, never>;
   "client.tabletDisplay.stop": Record<string, never>;
   "client.tabletDisplay.tablet": Record<string, never>;
@@ -195,9 +200,4 @@ export interface MessageParams37 {
   "client.taskReview.aProjectCheckIsAlreadyRunningWaitForItTo": Record<string, never>;
   "client.taskReview.baseBranchLeaveBlankForDefault": Record<string, never>;
   "client.taskReview.changedFiles": { "value1": string | number };
-  "client.taskReview.checkInterrupted": Record<string, never>;
-  "client.taskReview.checksRunAgainstTheCurrentProjectClaimsInChatDo": Record<string, never>;
-  "client.taskReview.ciRefersToADifferentCodeVersionCommitAndPush": Record<string, never>;
-  "client.taskReview.codeVersion": Record<string, never>;
-  "client.taskReview.comment": Record<string, never>;
 }

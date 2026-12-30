@@ -220,8 +220,13 @@ it('distinguishes the PC tablet controls from Android app displays across offlin
   for (const locale of ['zh', 'en', 'ja', 'ru'] as const) {
     app.setLocale(locale);
     expect(app.t('client.tabletDisplay.title')).not.toBe(app.t('client.androidDisplay.title'));
-    expect(app.t('client.tabletDisplay.hostSelect')).toContain('Windows');
-    expect(app.t('client.tabletDisplay.hostReady')).toContain('Android');
+    for (const platform of ['Windows', 'Mac', 'Android']) {
+      expect(app.t('client.tabletDisplay.hostReady')).toContain(platform);
+    }
+    expect(app.t('client.tabletDisplay.macPermissions')).toContain('Mac');
+    expect(app.t('client.tabletDisplay.macVersion')).toContain('macOS 13');
+    expect(app.t('client.tabletDisplay.service')).toContain('Windows');
+    expect(app.t('client.tabletDisplay.adbMissing')).toContain(app.t('client.discovery.connectPhone'));
     expect(app.t('client.tabletDisplay.sent', { fps: 144 })).toContain('144');
     expect(app.t('client.tabletDisplay.refresh', { hz: 144 })).toContain('144');
     expect(app.t('client.tabletDisplay.refreshHint')).toContain('USB');
@@ -232,6 +237,7 @@ it('distinguishes the PC tablet controls from Android app displays across offlin
   }
   const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
   expect(fallback.t('client.tabletDisplay.title')).toBe(client.en['client.tabletDisplay.title']);
+  expect(fallback.t('client.tabletDisplay.macPermissions')).toBe(client.en['client.tabletDisplay.macPermissions']);
 });
 
 it('preserves the complete pre-migration Chinese, English and Russian copy', () => {
