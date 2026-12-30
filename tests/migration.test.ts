@@ -482,7 +482,8 @@ it('ships Git review, sync, history and workspace actions offline in every clien
   const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
   const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
   const keys = ['client.gitStaging.preview', 'client.gitSync.pushTitle',
-    'client.gitTimeline.search', 'client.gitExtras.saves'] as const;
+    'client.gitTimeline.search', 'client.gitTimeline.viewOptions', 'client.gitTimeline.notPicked',
+    'client.gitTimeline.tagNames', 'client.gitExtras.saves'] as const;
   for (const locale of enabledLanguages) {
     app.setLocale(locale);
     for (const key of keys) expect(app.t(key)).toBe(client[locale][key]);
