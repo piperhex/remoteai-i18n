@@ -1,4 +1,6 @@
 {
+  "client.remoteCommand.computerUseAccess": "让 Codex 查看屏幕、点击和输入。启用远程命令后，同账号的其他电脑也能操作这台电脑。",
+  "client.remoteCommand.desktopAccess": "在同账号的电脑间执行命令。目标电脑启用电脑助手后，还能用 #@ 查看和操作它的桌面。",
   "client.phoneChat.phones": "手机",
   "client.phoneChat.host": "选择操作电脑",
   "client.phoneChat.hint": "所选电脑将操作 {phone}，并单独保存这部手机的对话。",

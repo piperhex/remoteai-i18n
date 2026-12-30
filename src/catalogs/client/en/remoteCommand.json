@@ -1,4 +1,6 @@
 {
+  "client.remoteCommand.computerUseAccess": "Codex can view your screen, click and type. With Remote Commands on, other PCs on your account can too.",
+  "client.remoteCommand.desktopAccess": "Run commands across PCs on your account. Use #@ to view and control a desktop with Computer Use enabled.",
   "client.phoneChat.phones": "Phones",
   "client.phoneChat.host": "Choose a computer",
   "client.phoneChat.hint": "The selected computer will control {phone} and keep its chats separate.",

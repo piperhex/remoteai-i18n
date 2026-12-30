@@ -1,4 +1,6 @@
 {
+  "client.remoteCommand.computerUseAccess": "Codex видит экран, нажимает и вводит текст. С удалёнными командами это доступно и с других ПК вашего аккаунта.",
+  "client.remoteCommand.desktopAccess": "Выполняйте команды на ПК своего аккаунта. Если включён Computer Use, через #@ можно управлять рабочим столом.",
   "client.phoneChat.phones": "Телефоны",
   "client.phoneChat.host": "Выберите компьютер",
   "client.phoneChat.hint": "Выбранный компьютер будет управлять устройством {phone} и хранить его чаты отдельно.",

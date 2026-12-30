@@ -190,6 +190,8 @@ export interface MessageParams32 {
   "client.remoteAssistance.thisInvitationHasEnded": Record<string, never>;
   "client.remoteAssistance.wouldLikeYouToControlThisComputerAndHelpResolve": Record<string, never>;
   "client.remoteCommand.busy": Record<string, never>;
+  "client.remoteCommand.computerUseAccess": Record<string, never>;
+  "client.remoteCommand.desktopAccess": Record<string, never>;
   "client.remoteDesktop.aClipboardTransferIsInProgressPleaseWait": Record<string, never>;
   "client.remoteDesktop.adjustHowYourRemoteDesktopLooks": Record<string, never>;
   "client.remoteDesktop.adjustingTheDisplay": Record<string, never>;
@@ -198,6 +200,4 @@ export interface MessageParams32 {
   "client.remoteDesktop.allowAccessibilityOnTheMacAndRestartRemoteAiIf": Record<string, never>;
   "client.remoteDesktop.allowAccessibilityOnTheMacToConnectAutomaticallyRestartRemote": Record<string, never>;
   "client.remoteDesktop.allowClipboardAccessInYourBrowserOrCopyTheContent": Record<string, never>;
-  "client.remoteDesktop.allowScreenRecordingOnTheMacAndRestartRemoteAi": Record<string, never>;
-  "client.remoteDesktop.allowScreenRecordingOnTheMacToConnectAutomaticallyRestart": Record<string, never>;
 }

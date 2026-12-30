@@ -1,4 +1,6 @@
 {
+  "client.remoteCommand.computerUseAccess": "Codex が画面を確認し、クリックや入力を行います。リモートコマンドが有効な場合、同じアカウントの別の PC からも操作できます。",
+  "client.remoteCommand.desktopAccess": "同じアカウントの PC でコマンドを実行します。相手の PC で Computer Use が有効なら、#@ で画面を確認して操作できます。",
   "client.phoneChat.phones": "スマートフォン",
   "client.phoneChat.host": "操作するパソコンを選択",
   "client.phoneChat.hint": "選択したパソコンで {phone} を操作し、この端末のチャットを分けて保存します。",
