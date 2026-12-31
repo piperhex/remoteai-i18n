@@ -1,0 +1,5 @@
+{
+  "client.accounts.summaryCount": { "one": "{count} account", "other": "{count} accounts" },
+  "client.accounts.summaryOnline": { "one": "{count} device online", "other": "{count} devices online" },
+  "client.accounts.summaryUpdated": "Updated {time}"
+}

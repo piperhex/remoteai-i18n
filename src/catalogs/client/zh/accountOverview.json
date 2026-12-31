@@ -1,0 +1,5 @@
+{
+  "client.accounts.summaryCount": { "other": "{count} 个账号" },
+  "client.accounts.summaryOnline": { "other": "{count} 台在线设备" },
+  "client.accounts.summaryUpdated": "{time} 更新"
+}

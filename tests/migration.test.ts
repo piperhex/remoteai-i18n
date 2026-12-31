@@ -52,6 +52,7 @@ import projectBrowserFiles from '../src/catalogs/client/zh/projectBrowserFiles.j
 import projectEditorWindow from '../src/catalogs/client/zh/projectEditorWindow.json';
 import conversationWorkspace from '../src/catalogs/client/zh/conversationWorkspace.json';
 import accountAlias from '../src/catalogs/client/zh/accountAlias.json';
+import accountOverview from '../src/catalogs/client/zh/accountOverview.json';
 import filePreview from '../src/catalogs/client/zh/filePreview.json';
 import pdfReader from '../src/catalogs/client/zh/pdfReader.json';
 import projectActions from '../src/catalogs/client/zh/projectActions.json';
@@ -150,6 +151,7 @@ const additions = new Set(['client.chat.usePlugin',
   ...Object.keys(projectEditorWindow),
   ...Object.keys(conversationWorkspace),
   ...Object.keys(accountAlias),
+  ...Object.keys(accountOverview),
   ...Object.keys(filePreview),
   ...Object.keys(pdfReader),
   ...Object.keys(projectActions),
@@ -259,6 +261,22 @@ it('preserves the complete pre-migration Chinese, English and Russian copy', () 
     expect(createHash('sha256').update(JSON.stringify(entries)).digest('hex'))
       .toBe(baselines[module as keyof typeof baselines]);
   }
+});
+
+it('localizes compact account totals and update times offline', () => {
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages: ['zh', 'en', 'ja', 'ru'] });
+  expect(app.t('client.accounts.summaryCount', { count: 3 })).toBe('3 个账号');
+  expect(app.t('client.accounts.summaryOnline', { count: 6 })).toBe('6 台在线设备');
+  expect(app.t('client.accounts.summaryUpdated', { time: '14:54' })).toBe('14:54 更新');
+  app.setLocale('en');
+  expect(app.t('client.accounts.summaryCount', { count: 1 })).toBe('1 account');
+  app.setLocale('ja');
+  expect(app.t('client.accounts.summaryOnline', { count: 2 })).toBe('オンライン 2 台');
+  app.setLocale('ru');
+  expect(app.t('client.accounts.summaryCount', { count: 2 })).toBe('2 аккаунта');
+  expect(app.t('client.accounts.summaryOnline', { count: 0 })).toBe('0 устройств в сети');
+  const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
+  expect(fallback.t('client.accounts.summaryOnline', { count: 2 })).toBe('2 devices online');
 });
 
 it('switches composer modes offline and falls back when the selected catalog is missing', () => {

@@ -172,6 +172,9 @@ export interface MessageParams1 {
   "client.accounts.secondaryUsageWindow": Record<string, never>;
   "client.accounts.showAccountEmails": Record<string, never>;
   "client.accounts.showPassword": Record<string, never>;
+  "client.accounts.summaryCount": { "count": number };
+  "client.accounts.summaryOnline": { "count": number };
+  "client.accounts.summaryUpdated": { "time": string | number };
   "client.accounts.switch": Record<string, never>;
   "client.accounts.switchedToAnOfficialModel": Record<string, never>;
   "client.accounts.switchOnADevice": Record<string, never>;
@@ -197,7 +200,4 @@ export interface MessageParams1 {
   "client.accountUsage.couldNotRefreshUsagePleaseTryAgainLater": Record<string, never>;
   "client.accountUsage.disconnectedRefreshUsageBeforeConsumingAgainToAvoidADuplicate": Record<string, never>;
   "client.accountUsage.invalidAccountSelectAnAccountAgain": Record<string, never>;
-  "client.accountUsage.invalidRequestSelectAnAccountAgain": Record<string, never>;
-  "client.accountUsage.noComputersAreOnlineOpenRemoteAiOnYourComputer": Record<string, never>;
-  "client.accountUsage.quotaWasConsumedButUsageCouldNotBeRefreshedRefresh": Record<string, never>;
 }

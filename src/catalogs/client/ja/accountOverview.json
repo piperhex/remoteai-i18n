@@ -1,0 +1,5 @@
+{
+  "client.accounts.summaryCount": { "other": "{count} アカウント" },
+  "client.accounts.summaryOnline": { "other": "オンライン {count} 台" },
+  "client.accounts.summaryUpdated": "{time} 更新"
+}
