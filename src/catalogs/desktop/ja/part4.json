@@ -109,7 +109,7 @@
   "actions.refresh": "更新",
   "actions.refreshAll": "すべての使用量を更新",
   "actions.refreshResetCredits": "リセットカードを更新",
-  "actions.toolbox": "ツールボックス",
+  "actions.toolbox": "その他の機能",
   "actions.chatGpt": "ChatGPTツール",
   "actions.startChatGpt": "ChatGPT を起動",
   "actions.restartChatGpt": "再起動 ChatGPT",
