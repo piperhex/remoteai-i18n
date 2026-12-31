@@ -110,7 +110,7 @@
   "actions.refreshAll": "すべての使用量を更新",
   "actions.refreshResetCredits": "リセットカードを更新",
   "actions.toolbox": "ツールボックス",
-  "actions.chatGpt": "ChatGPT",
+  "actions.chatGpt": "ChatGPTツール",
   "actions.startChatGpt": "ChatGPT を起動",
   "actions.restartChatGpt": "再起動 ChatGPT",
   "actions.restartChatGptHint": "プロキシを有効にした後またはプロキシが無効のまま切り替えた後に再起動します。",

@@ -110,7 +110,7 @@
   "actions.refreshAll": "Refresh all usage",
   "actions.refreshResetCredits": "Refresh reset cards",
   "actions.toolbox": "Toolbox",
-  "actions.chatGpt": "ChatGPT",
+  "actions.chatGpt": "ChatGPT Tools",
   "actions.startChatGpt": "Start ChatGPT",
   "actions.restartChatGpt": "Restart ChatGPT",
   "actions.restartChatGptHint": "Restart after first enabling the proxy or switching while the proxy is off.",

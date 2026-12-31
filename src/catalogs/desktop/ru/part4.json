@@ -118,7 +118,7 @@
   "actions.refreshAll": "Обновить расход всех аккаунтов",
   "actions.refreshResetCredits": "Обновить карты сброса",
   "actions.toolbox": "Инструменты",
-  "actions.chatGpt": "ChatGPT",
+  "actions.chatGpt": "Инструменты ChatGPT",
   "actions.startChatGpt": "Запустить ChatGPT",
   "actions.restartChatGpt": "Перезапустить ChatGPT",
   "actions.restartChatGptHint": "Перезапустите ChatGPT после первого включения прокси или после переключения при выключенном прокси.",
