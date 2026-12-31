@@ -2,6 +2,7 @@ import loungeAttachments from '../src/catalogs/client/zh/loungeAttachments.json'
 import lanWeb from '../src/catalogs/client/zh/lanWeb.json';
 import officialAccounts from '../src/catalogs/client/zh/officialAccounts.json';
 import modelFingerprint from '../src/catalogs/client/zh/modelFingerprint.json';
+import composerModes from '../src/catalogs/client/zh/composerModes.json';
 import antigravity from '../src/catalogs/client/zh/antigravity.json';
 import imageEditor from '../src/catalogs/client/zh/imageEditor.json';
 import cliGui from '../src/catalogs/client/zh/cliGui.json';
@@ -104,6 +105,7 @@ const additions = new Set(['client.chat.usePlugin',
   'client.terminal.openInExternalBrowser',
   ...Object.keys(officialAccounts),
   ...Object.keys(modelFingerprint),
+  ...Object.keys(composerModes),
   ...Object.keys(antigravity),
   ...Object.keys(taskRecovery),
   ...Object.keys(cliGui),
@@ -257,6 +259,19 @@ it('preserves the complete pre-migration Chinese, English and Russian copy', () 
     expect(createHash('sha256').update(JSON.stringify(entries)).digest('hex'))
       .toBe(baselines[module as keyof typeof baselines]);
   }
+});
+
+it('switches composer modes offline and falls back when the selected catalog is missing', () => {
+  const enabledLanguages = ['zh', 'en', 'ja', 'ru'] as const;
+  const app = createI18n({ locale: 'zh', resources: client, enabledLanguages });
+  for (const locale of enabledLanguages) {
+    app.setLocale(locale);
+    expect(app.t('client.composer.plan')).toBe(client[locale]['client.composer.plan']);
+    expect(app.t('client.composer.exitPlan')).not.toBe(app.t('client.composer.exitGoal'));
+    expect(app.t('client.composer.planPlaceholder')).not.toBe(app.t('client.chat.describeYourGoal'));
+  }
+  const fallback = createI18n({ locale: 'ja', resources: { en: client.en } });
+  expect(fallback.t('client.composer.planHint')).toBe(client.en['client.composer.planHint']);
 });
 
 it('localizes offline model comparisons and their request limits', () => {

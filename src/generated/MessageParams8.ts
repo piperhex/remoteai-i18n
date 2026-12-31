@@ -84,6 +84,8 @@ export interface MessageParams8 {
   "client.composer.enterThePathToAFileOrFolderOnThe": Record<string, never>;
   "client.composer.enterToSend": Record<string, never>;
   "client.composer.exitFocusMode": Record<string, never>;
+  "client.composer.exitGoal": Record<string, never>;
+  "client.composer.exitPlan": Record<string, never>;
   "client.composer.expandConversationList": Record<string, never>;
   "client.composer.fileCopiedToTheRemoteComputerSClipboard": Record<string, never>;
   "client.composer.fileCopiedYouCanPasteItIntoAFolder": Record<string, never>;
@@ -110,6 +112,11 @@ export interface MessageParams8 {
   "client.composer.openTheWebAddressProvidedByRemoteAiToStart": Record<string, never>;
   "client.composer.openWith": Record<string, never>;
   "client.composer.pauseGoal": Record<string, never>;
+  "client.composer.plan": Record<string, never>;
+  "client.composer.planHint": Record<string, never>;
+  "client.composer.planMode": Record<string, never>;
+  "client.composer.planPlaceholder": Record<string, never>;
+  "client.composer.planUnavailable": Record<string, never>;
   "client.composer.pleaseDropOneFolderAtATime": Record<string, never>;
   "client.composer.previewFile": Record<string, never>;
   "client.composer.projectName": Record<string, never>;
@@ -193,11 +200,4 @@ export interface MessageParams8 {
   "client.configEditor.mustBeAtLeast": { "value1": string | number };
   "client.configEditor.mustBeAtMost": { "value1": string | number };
   "client.configEditor.newListItemType": Record<string, never>;
-  "client.configEditor.newSettingName": Record<string, never>;
-  "client.configEditor.newSettingType": Record<string, never>;
-  "client.configEditor.noCustomSettingsInThisCategoryYet": Record<string, never>;
-  "client.configEditor.noItemsAddedYet": Record<string, never>;
-  "client.configEditor.noMatchingSettings": Record<string, never>;
-  "client.configEditor.noSettingsAddedYet": Record<string, never>;
-  "client.configEditor.on": Record<string, never>;
 }

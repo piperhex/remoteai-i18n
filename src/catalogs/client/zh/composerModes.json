@@ -1,0 +1,9 @@
+{
+  "client.composer.plan": "计划",
+  "client.composer.planMode": "计划模式",
+  "client.composer.planHint": "先制定计划，确认后再执行",
+  "client.composer.planPlaceholder": "描述任务，先生成计划…",
+  "client.composer.exitPlan": "退出计划模式",
+  "client.composer.exitGoal": "退出目标模式",
+  "client.composer.planUnavailable": "请先更新所连接电脑上的 Remote AI，再使用计划模式。"
+}

@@ -1,0 +1,9 @@
+{
+  "client.composer.plan": "Plan",
+  "client.composer.planMode": "Plan mode",
+  "client.composer.planHint": "Make a plan and wait for approval before starting",
+  "client.composer.planPlaceholder": "Describe the task to plan…",
+  "client.composer.exitPlan": "Exit plan mode",
+  "client.composer.exitGoal": "Exit goal mode",
+  "client.composer.planUnavailable": "Update Remote AI on the connected computer to use plan mode."
+}

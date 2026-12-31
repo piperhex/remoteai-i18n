@@ -1,0 +1,9 @@
+{
+  "client.composer.plan": "計画",
+  "client.composer.planMode": "計画モード",
+  "client.composer.planHint": "まず計画を立て、承認後に実行します",
+  "client.composer.planPlaceholder": "計画を立てたい作業を入力…",
+  "client.composer.exitPlan": "計画モードを終了",
+  "client.composer.exitGoal": "ゴールモードを終了",
+  "client.composer.planUnavailable": "計画モードを使うには、接続先のパソコンで Remote AI を更新してください。"
+}

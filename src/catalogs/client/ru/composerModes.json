@@ -1,0 +1,9 @@
+{
+  "client.composer.plan": "План",
+  "client.composer.planMode": "Режим планирования",
+  "client.composer.planHint": "Составить план и дождаться подтверждения перед началом работы",
+  "client.composer.planPlaceholder": "Опишите задачу для составления плана…",
+  "client.composer.exitPlan": "Выйти из режима планирования",
+  "client.composer.exitGoal": "Выйти из режима цели",
+  "client.composer.planUnavailable": "Чтобы использовать режим планирования, обновите Remote AI на подключённом компьютере."
+}
