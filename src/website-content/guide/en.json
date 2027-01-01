@@ -1,0 +1,305 @@
+{
+  "topics": {
+    "computer": "Enable Computer Use",
+    "appearance": "Change themes and skins",
+    "verification": "Manage two-factor codes (2FA)",
+    "widget": "Use the floating usage widget"
+  },
+  "more": "More tools",
+  "moreDescription": "Learn to use Computer Use, themes, two-factor codes and the floating usage widget.",
+  "contents": "Guide contents",
+  "search": "Search the guide",
+  "clear": "Clear search",
+  "empty": "No chapters found. Try “account” or “checks”.",
+  "previous": "Previous",
+  "next": "Next",
+  "overview": "Guide overview",
+  "begin": "Start with installation",
+  "example": "Example task",
+  "copy": "Copy example",
+  "copied": "Copied",
+  "manualCopy": "Select the example and copy it manually.",
+  "tip": "Tip",
+  "source": "Screenshots show the Chinese interface of Remote AI 2.6.12 and the mobile web client with sample data. Select an image to enlarge it.",
+  "sample": "Ignore case and surrounding spaces in project search. Show all projects for an empty query. Run the relevant tests and explain the changes.",
+  "chapters": {
+    "install": {
+      "title": "Install the app and assistant",
+      "summary": "Install Remote AI on the computer that holds your project. This computer runs commands, reads files and stores conversations, even when you start a task from your phone.",
+      "steps": [
+        {
+          "title": "Choose your platform and assistant",
+          "body": "Choose a download for your operating system and CPU. Install it, open Agent Hub and use the assistant menu below the message box to select Codex GUI, Claude GUI or Gemini GUI."
+        },
+        {
+          "title": "Finish the first launch",
+          "body": "For Codex, choose “Download and start” when prompted. Wait until you can type in a new conversation. Skip this step if the assistant is already available."
+        }
+      ],
+      "note": "You can skip Cloud login for local work. Set up your coding assistant’s account next."
+    },
+    "accounts": {
+      "title": "Add and select an account",
+      "summary": "Use “Accounts” to choose which account the assistant uses for model access. “Cloud login” connects your devices. Get the assistant working on this computer first.",
+      "steps": [
+        {
+          "title": "Add a Codex account",
+          "body": "Open “Accounts” and choose “Official accounts”. Select “Add / update account”, then Codex."
+        },
+        {
+          "title": "Sign in and check your selection",
+          "body": "Choose “Use default browser” or “Sign in inside the app” to authorize access. Return to Agent Hub and click the account below the conversation list. Select your email address, check the mark next to it and open the model list."
+        }
+      ],
+      "note": "For company single sign-on, use your default browser. The ChatGPT web-only sign-in option does not support Codex."
+    },
+    "providers": {
+      "title": "Connect a model provider",
+      "summary": "Use a compatible API service you already have. If your official account gives you the model you need, continue to the next chapter.",
+      "steps": [
+        {
+          "title": "Open the provider form",
+          "body": "Under “Accounts”, choose “Providers”, then “Add” and “Add provider and relay”."
+        },
+        {
+          "title": "Set up the connection",
+          "body": "Enter a name, Base URL and API Key. Select “Load latest” or “Add model”, check the current model and select “Save provider”. Choose the service from the account list in Agent Hub and check the model menu."
+        }
+      ],
+      "note": "Only enter credentials in API Key. Hide them in screenshots and check that your project allows the provider to receive images before enabling uploads."
+    },
+    "projects": {
+      "title": "Choose a project folder",
+      "summary": "Select New conversation in Agent Hub. Check that the host above the message box says Local before choosing a project.",
+      "steps": [
+        {
+          "title": "Find a saved project",
+          "body": "Click “Choose project” above the message box. Pick a project from the list or search for its name."
+        },
+        {
+          "title": "Open an existing folder for the first time",
+          "body": "Choose “New project” and open the drive and parent directory. Select the project root, verify the full path and click “Choose folder”. Back in the conversation, check the project name and Git branch."
+        }
+      ],
+      "note": "No project is fine for a question. Select the correct directory before asking the assistant to read or change files."
+    },
+    "send": {
+      "title": "Set access and send a task",
+      "summary": "Practice with a project that includes a search box. Describe the change, the edge cases and the checks to run.",
+      "steps": [
+        {
+          "title": "Review the model and access",
+          "body": "Select the model at the lower right. Click the model name to switch and use the slider to adjust reasoning effort. In the lower-left menu, choose “Ask for approval” to be prompted for edits outside the project or network access."
+        },
+        {
+          "title": "Describe the expected result",
+          "body": "Adapt the example to your project. Check the folder, branch and access. Click the arrow at the lower right to send. Wait for your message to appear in the conversation."
+        }
+      ],
+      "note": "Full access allows access to computer files and the internet. Choose the access you need and check attachments for credentials."
+    },
+    "activity": {
+      "title": "Handle approvals and inspect activity",
+      "summary": "Review the scope of a pending request. Expand commands in the response to see what the assistant actually ran.",
+      "steps": [
+        {
+          "title": "Decide whether to approve",
+          "body": "Check the action, path and purpose. This separate Claude GUI example asks to update project documentation. Choose “Allow once” only if intended. Otherwise choose “Deny” and clarify your request."
+        },
+        {
+          "title": "Read command output",
+          "body": "In the search task, expand “Activity” and the test command. Here npm test -- search reports six tests passed and exit code 0. For a failure, include the command and relevant error lines in a follow-up."
+        }
+      ],
+      "note": "Stopping a task leaves completed file changes in place. Review the files after stopping."
+    },
+    "review": {
+      "title": "Review file changes",
+      "summary": "Open the edited files below the reply. Check the scope of each change against the original task.",
+      "steps": [
+        {
+          "title": "Open the current changes",
+          "body": "Click a file to inspect it or select “Review” to see all changes from this turn. Here +4 and −1 mean four lines added and one removed."
+        },
+        {
+          "title": "Compare both versions",
+          "body": "Under “File changes”, choose “Changes this turn”. Expand the panel and select “Side by side” or “Unified”. Check the code for trimming spaces, matching case-insensitively and handling blank queries."
+        }
+      ],
+      "note": "In the sample project, remote and REMOTE should match the same project. Surrounding spaces should make no difference. Empty or space-only input should list all projects."
+    },
+    "connect": {
+      "title": "Connect another device",
+      "summary": "Check that Agent Hub works on the computer holding the project. Keep it online, awake and running Remote AI.",
+      "steps": [
+        {
+          "title": "Sign in on the host",
+          "body": "Open “Cloud login” at the top right and choose the first menu item. Check the server, enter your email and password, review and accept the agreement, then sign in. Register first if needed."
+        },
+        {
+          "title": "Select the same computer",
+          "body": "Use the same server and cloud account in the mobile or web app. In “Chats”, choose the computer and reopen your conversation. Desktop remote mode shows the host above the message box."
+        }
+      ],
+      "note": "Minimizing to the system tray keeps access available. Sleep, exiting the app or signing out of the cloud disconnects the host."
+    },
+    "mobile": {
+      "title": "Continue on your phone",
+      "summary": "In your phone browser, choose the computer running the task to access its Agent Hub conversations.",
+      "steps": [
+        {
+          "title": "Reopen the task",
+          "body": "Tap the avatar at the top left, expand the project and open the search task. Read the latest message before replying. Choose “Review” to inspect edits or “Review result” to run checks."
+        },
+        {
+          "title": "Check settings and connectivity",
+          "body": "Tap the sliders beside the message box to verify the computer, account, assistant, model and permissions. If the connection drops, tap the status below the title to open “Connection check” and see which service needs attention."
+        }
+      ],
+      "note": "P2P is a direct connection. Relay routes traffic through a relay server. A working relay lets you continue. Hide addresses and ports before sharing diagnostics."
+    },
+    "checks": {
+      "title": "Run project checks",
+      "summary": "Test results mentioned in chat do not count as independent checks. On the web and phone, project checks run against the host’s current workspace, including changes from other conversations.",
+      "steps": [
+        {
+          "title": "Find the checks",
+          "body": "Choose “Review result” below the reply. Find the check you want, such as test. “Not run” means there is no independent result for that check yet."
+        },
+        {
+          "title": "Confirm a command and read the result",
+          "body": "Choose “Run check”. Scripts can modify files or download dependencies. Inspect the command, then select “Confirm check”. Use “Refresh review” if needed. Open “View check record” to verify revision, output and exit code."
+        }
+      ],
+      "note": "Only one check can run per project at a time. Closing the page leaves it running. Check again after code changes."
+    },
+    "feedback": {
+      "title": "Comment or preview a restore",
+      "summary": "Leave feedback next to a changed line. To undo changes from this turn, preview the affected files first.",
+      "steps": [
+        {
+          "title": "Send feedback to the original chat",
+          "body": "Open “Task review” and expand a file in “This turn’s changes”. Select “Comment” beside a line. Check the path and line number, describe what you expect and choose “Send to original chat”."
+        },
+        {
+          "title": "Preview the impact",
+          "body": "Under “Restore this turn’s changes”, choose “Preview restore”. Inspect the list of files and conflicts. The preview is read-only. Confirming a restore changes the workspace."
+        }
+      ],
+      "note": "If you are unsure whether a comment was sent, check the original conversation. If there is a conflict or another edit, preserve your work and preview again."
+    },
+    "history": {
+      "title": "Find chats and reference files",
+      "summary": "Reopen an earlier conversation or add material from another chat or file to your next message.",
+      "steps": [
+        {
+          "title": "Search for a conversation",
+          "body": "Click the magnifying glass above the conversation list. Search by title and verify the project. If a chat is missing, check the host and “Archived”. Press Esc to close search."
+        },
+        {
+          "title": "Add context",
+          "body": "Click the plus sign in the composer and choose “Files and folders”. Type % to reference a file or @ to find another chat. Check your selections before sending."
+        }
+      ],
+      "note": "Referencing another conversation may share recent messages with the model. Review attachments and remove credentials and unrelated private information."
+    },
+    "usage": {
+      "title": "View usage and downloads",
+      "summary": "Pin a tool from Discover, compare token usage by date and find files downloaded from chat.",
+      "steps": [
+        {
+          "title": "Pin a shortcut",
+          "body": "Open “Discover” and click the pin on the “Token Summary” card. The tool appears in the sidebar. Click the pin again to remove the shortcut."
+        },
+        {
+          "title": "Compare weekly usage",
+          "body": "Open “Token Summary”. Adjust the number of weeks at the upper right and refresh. The heatmap shows daily consumption and the chart compares input and output."
+        },
+        {
+          "title": "Find a download",
+          "body": "Download a file from a chat and open “Downloads”. Search by filename or filter by “Failed” or “Ready”."
+        }
+      ],
+      "note": "The token summary counts proxy traffic only. Percentages on account cards show remaining quota."
+    },
+    "tools": {
+      "title": "Schedule tasks and choose plugins",
+      "summary": "Set up recurring checks for a project. Connect browser or desktop tools if a task requires them.",
+      "steps": [
+        {
+          "title": "Set a schedule",
+          "body": "Open “Scheduled tasks” in Agent Hub. Choose “Create”, then “New task”. Enter instructions, a recurrence pattern and a time. Set the project folder if you need access to files. Check the details and select “Create task”."
+        },
+        {
+          "title": "Select a plugin",
+          "body": "Open “Plugins”, search the marketplace and read the descriptions. Follow the installation or connection prompts. Enable only the tools you need. If a button is unavailable, check whether you need to sign in, install a dependency or use a supported device."
+        }
+      ],
+      "note": "Schedules use the host’s clock. Keep Remote AI running. Open the task conversation if approval is needed."
+    },
+    "troubleshooting": {
+      "title": "Settings and troubleshooting",
+      "summary": "Adjust navigation and text size, or check common causes of missing models and connection issues.",
+      "steps": [
+        {
+          "title": "Change text size and navigation",
+          "body": "Open “Settings” on the desktop and choose “Appearance”. Change your language, global font size or navigation style. To move navigation from the top to the left, select the sidebar layout."
+        },
+        {
+          "title": "No models appear",
+          "body": "Check the assistant and account at the bottom of Agent Hub. For a provider, verify the URL, key and current model, then refresh the model menu."
+        },
+        {
+          "title": "The host is missing on your phone",
+          "body": "Check the server and cloud account on both devices. Keep the computer online and awake, with Remote AI running. If you can see it but chat fails, open “Connection check” and inspect the chat service."
+        },
+        {
+          "title": "Connection lost after sending",
+          "body": "Wait for reconnection and sync. Check history, task status and file changes. Send again only if the message did not arrive."
+        }
+      ],
+      "note": "If you need help, include the app version, steps to reproduce and redacted screenshots. Hide emails, addresses and credentials."
+    }
+  },
+  "captions": {
+    "workspace": "Agent Hub on desktop. Choose a project on the left and send tasks from the lower right.",
+    "engines": "A tick marks the active assistant.",
+    "installation": "Download and start installs Codex. Version and size vary.",
+    "account-full": "Choose Codex from the official account menu.",
+    "signin": "Sign in in a browser or inside the app.",
+    "switcher": "A tick marks the active account.",
+    "provider-menu": "Open the provider form from Add.",
+    "provider": "Connection fields appear above the model list and save button.",
+    "project-menu": "Search for a saved project or add a folder.",
+    "new-project": "Check the full path and Select folder button.",
+    "model-picker": "Choose a model and adjust reasoning effort.",
+    "permissions": "Choose Ask for approval in the access menu.",
+    "compose": "Check the branch and host before sending.",
+    "approval": "A request to update README.md.",
+    "execution": "Expanded test output with the exit code.",
+    "edited": "Select a filename or Review below the reply.",
+    "diff": "The old code is on the left, the new search logic on the right.",
+    "cloud-menu": "Open the cloud menu on the host.",
+    "cloud": "Sign in, register or recover a password.",
+    "remote-bar": "The host is Office PC, the project is remoteai and the branch is main.",
+    "mobile-folders": "Open a conversation under the project.",
+    "mobile-chat": "The reply and Review result are available on the phone.",
+    "phone-settings": "Chat settings include host, account and model.",
+    "health": "Diagnostics report account, computer, connection and chat status.",
+    "accept": "Open Review result under the reply.",
+    "confirm": "Verify npm run test before confirming.",
+    "passed": "Only test passed. Build and lint have not run.",
+    "changes": "Choose the comment action on added line 3.",
+    "feedback": "Verify the file and line before sending.",
+    "recovery": "Preview which files will be affected.",
+    "threads": "Search and archive controls above the chat list.",
+    "search": "Recent conversations appear before you search.",
+    "attach": "Attach files or folders from the plus menu.",
+    "pinned": "The pinned token summary appears in the sidebar.",
+    "usage": "Daily heatmap and trends over the same period.",
+    "downloads": "Filter downloads by name or status.",
+    "plan": "Check the time and project before creating a task.",
+    "plugins": "Choose a plugin by its capabilities.",
+    "settings": "Language, font size and navigation settings."
+  }
+}

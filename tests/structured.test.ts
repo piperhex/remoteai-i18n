@@ -7,6 +7,11 @@ import help from '../src/copy/desktop/help';
 import { threadCopy } from '../src/copy/desktop/threads';
 import { getUserAgreement, agreementCopy } from '../src/legal/agreement';
 import { applications } from '../src/registry';
+import { clientGuide, type GuideChapterId } from '../src/website-content/guide';
+import guideEn from '../src/website-content/guide/en.json';
+import guideJa from '../src/website-content/guide/ja.json';
+import guideRu from '../src/website-content/guide/ru.json';
+import guideZh from '../src/website-content/guide/zh.json';
 import baselines from './structured-baselines.json';
 
 function sorted(value: unknown): unknown {
@@ -34,6 +39,21 @@ it('keeps complete client tables and legal documents available offline in every 
     const agreement = getUserAgreement(language);
     expect(agreement.title).toBeTruthy();
     expect(agreement.sections.length).toBe(getUserAgreement('en').sections.length);
+  }
+});
+
+it('ships the same illustrated guide offline without substituting missing translations', () => {
+  const sources = { zh: guideZh, en: guideEn, ru: guideRu, ja: guideJa };
+  const chapters = Object.keys(guideEn.chapters) as GuideChapterId[];
+  for (const language of applications.website) {
+    const guide = clientGuide(language);
+    expect(guide, language).toStrictEqual(sources[language]);
+    expect(Object.keys(guide.captions).sort()).toEqual(Object.keys(guideEn.captions).sort());
+    for (const id of chapters) {
+      const { steps } = guide.chapters[id];
+      expect(steps.length, language + '/' + id).toBe(guideEn.chapters[id].steps.length);
+      expect(steps.every(step => step.title.trim() && step.body.trim())).toBe(true);
+    }
   }
 });
 

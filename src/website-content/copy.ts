@@ -76,25 +76,25 @@ const zh = {
     note: 'Remote AI 是独立开源项目，与 OpenAI 无隶属关系。模型账号、API 使用和相关费用由对应服务方提供及收取。',
   },
   guide: {
-    label: '入门指南',
-    title: '如何使用 Remote AI',
-    description: '从安装到第一个任务，再到跨设备连接。这里是 Remote AI 的入门路线。',
+    label: '图文指南',
+    title: 'Remote AI 客户端操作指南',
+    description: '跟着示例优化一次项目搜索。在电脑上用 Agent Hub 发送任务、审查代码，再从手机运行验证，逐行提出修改意见。',
     sections: [
       {
-        title: '01 / 安装 Remote AI',
-        body: '前往 GitHub Releases，选择适合操作系统和处理器架构的安装包。安装后打开 Agent Hub，按提示准备 Codex、Claude 或 Gemini。',
+        title: '首次使用',
+        body: '安装编程助手，选择官方账号或接入自己的模型服务。',
       },
       {
-        title: '02 / 准备账号或 Provider',
-        body: '登录所选助手的账号，或配置兼容的模型服务商。确认模型可用，并了解对应服务的额度和费用。',
+        title: '完成项目任务',
+        body: '打开项目，设置权限，发送任务并审查文件改动。',
       },
       {
-        title: '03 / 开始第一个任务',
-        body: '在 Agent Hub 里选择项目，描述希望完成的目标。可以附上图片或引用文件，再查看回复、命令结果和文件改动。',
+        title: '跨设备协作与验收',
+        body: '连接电脑，从手机继续会话，验证项目并对代码留言。',
       },
       {
-        title: '04 / 从另一块屏幕继续',
-        body: '让电脑保持在线并运行 Remote AI。在网页或移动端登录相同云端账号，选择目标电脑，继续已有对话。',
+        title: '日常使用与排查',
+        body: '找回对话、查看用量、设置定时任务，处理常见问题。',
       },
     ],
     factsTitle: '认识 Remote AI',
@@ -222,34 +222,27 @@ const en: typeof zh = {
       'access, API usage, and related charges come from the selected service.',
   },
   guide: {
-    label: 'Quick start',
-    title: 'Get started with Remote AI',
+    label: 'Illustrated guide',
+    title: 'Remote AI client guide',
     description:
-      'From installation to your first task and a connected second screen. Start your ' + 'Remote AI workflow here.',
+      'Follow a project search improvement in Agent Hub, from the first request on your computer to ' +
+      'running checks and leaving line comments on your phone.',
     sections: [
       {
-        title: '01 / Install Remote AI',
-        body:
-          'Visit GitHub Releases and choose a package for your operating system and ' +
-          'processor. Open Agent Hub to set up Codex, Claude or Gemini.',
+        title: 'Getting started',
+        body: 'Set up an assistant and use an official account or connect a model provider.',
       },
       {
-        title: '02 / Prepare an account or Provider',
-        body:
-          'Sign in to the selected assistant or add a compatible provider. ' +
-          'Check model availability, quotas, and service charges.',
+        title: 'Working on a project',
+        body: 'Open a project, choose permissions, send a task and review the changes.',
       },
       {
-        title: '03 / Start your first task',
-        body:
-          'In Agent Hub, select a project, and describe your goal. Attach images or ' +
-          'reference files, then follow replies, command results, and file changes.',
+        title: 'Remote access and review',
+        body: 'Connect to your computer, continue a chat on your phone, run checks and leave comments.',
       },
       {
-        title: '04 / Continue on another screen',
-        body:
-          'Keep the host online with Remote AI running. Sign into the same cloud account on ' +
-          'the browser or mobile client, select the host, and continue the conversation.',
+        title: 'Everyday tools and help',
+        body: 'Find chats, track usage, schedule tasks and troubleshoot common problems.',
       },
     ],
     factsTitle: 'Meet Remote AI',
