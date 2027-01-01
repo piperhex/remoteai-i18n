@@ -17,7 +17,7 @@ export const personalFeatures: Feature[] = [
       sections: [
         {
           title: '从喜欢的风格开始',
-          body: '内置 300 多套主题预设，并兼容 Codex-Dream-Skin。先选择一套接近偏好的主题，再决定是否继续调整。',
+          body: '从兼容 Codex-Dream-Skin 的内置预设中挑选喜欢的主题，再按阅读习惯调整背景和配色。',
           points: ['浏览并选择主题预设。', '一键应用喜欢的风格。', '在不同外观之间切换，找到适合长期使用的方案。'],
         },
         {
@@ -54,7 +54,7 @@ export const personalFeatures: Feature[] = [
         {
           title: 'Start with a style you like',
           body:
-            'Choose from 300+ built-in presets with Codex-Dream-Skin compatibility, then ' +
+            'Choose a built-in preset compatible with Codex-Dream-Skin, then ' +
             'refine the details if needed.',
           points: [
             'Browse theme presets.',

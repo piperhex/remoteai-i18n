@@ -1,3 +1,4 @@
+import { workflowFeatures } from './features-workflow';
 import { workspaceFeatures } from './features-workspace';
 import { managementFeatures } from './features-management';
 import { toolFeatures } from './features-tools';
@@ -7,7 +8,9 @@ import jaFeatures from './ja/features.json';
 import { withEnglishFallback } from './fallback';
 import type { Feature, FeatureContent, Language } from './types';
 
-export const features = [...workspaceFeatures, ...managementFeatures, ...toolFeatures, ...personalFeatures];
+export const features = [
+  ...workspaceFeatures, ...managementFeatures, ...toolFeatures, ...personalFeatures, ...workflowFeatures,
+];
 
 export function findFeature(slug: string) {
   return features.find((feature) => feature.slug === slug);

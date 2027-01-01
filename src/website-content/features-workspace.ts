@@ -5,17 +5,17 @@ export const workspaceFeatures: Feature[] = [
     slug: 'codex-gui',
     number: '01',
     category: 'build',
-    image: 'codex-gui',
+    image: 'agent-hub',
     imageAlt: {
-      zh: 'Remote AI 的 Codex GUI：项目列表、对话工作区与任务输入框',
-      en: 'Codex GUI with projects, conversations, and a task composer',
+      zh: '桌面端 Agent Hub 的项目列表、对话输入框与编程助手菜单',
+      en: 'Desktop Agent Hub showing projects, the message composer and the assistant menu',
     },
     source: 'docs/codex-gui.md',
-    related: ['remote-workspace', 'conversations', 'computer-use'],
+    related: ['remote-workspace', 'task-review', 'conversations'],
     zh: {
-      title: 'Codex GUI',
-      headline: '从一句想法，\n到看得见的实现。',
-      summary: '在一个图形化工作台中与 Codex 对话，把项目、上下文、执行过程和代码改动连在一起。',
+      title: 'Agent Hub',
+      headline: '在 Agent Hub 里\n和编程助手协作',
+      summary: '在同一个项目里选择 Codex、Claude 或 Gemini。附上截图、引用文件，跟进命令、测试结果和代码改动。',
       audience: '适合希望通过自然语言理解代码、实现功能、修复问题，并随时查看执行过程的开发者。',
       sections: [
         {
@@ -47,11 +47,11 @@ export const workspaceFeatures: Feature[] = [
         },
       ],
       steps: [
-        '安装并打开 Remote AI，按首页提示准备 Codex。',
-        '进入 Codex GUI，选择项目和可用账号或 Provider。',
+        '安装并打开 Remote AI，在 Agent Hub 选择 Codex、Claude 或 Gemini。',
+        '按提示安装并登录所选助手，确认项目文件夹与模型。',
         '描述目标，补充上下文，查看执行过程与文件改动。',
       ],
-      note: '使用模型需要可用的 Codex 账号或兼容的 Provider。模型可用性、额度和费用由相应服务提供方决定。',
+      note: '使用模型需要相应账号或兼容的模型服务。模型可用性、额度和费用由相应服务提供方决定。',
       faqs: [
         {
           question: '一定要先选择项目吗？',
@@ -64,11 +64,11 @@ export const workspaceFeatures: Feature[] = [
       ],
     },
     en: {
-      title: 'Codex GUI',
-      headline: 'From an idea.\nTo a visible result.',
+      title: 'Agent Hub',
+      headline: 'Work with coding assistants\nin Agent Hub',
       summary:
-        'Work with Codex in a graphical workspace that connects your project, context, ' +
-        'execution, and code changes.',
+        'Use Codex, Claude or Gemini in a project. Attach screenshots, reference files and ' +
+        'follow commands, test results and code changes.',
       audience: 'For developers who want to understand code, build features, and resolve issues through conversation.',
       sections: [
         {
@@ -106,12 +106,12 @@ export const workspaceFeatures: Feature[] = [
         },
       ],
       steps: [
-        'Install Remote AI and follow the home screen to prepare Codex.',
-        'Open Codex GUI, select a project, and choose an account or Provider.',
+        'Install Remote AI and choose Codex, Claude or Gemini in Agent Hub.',
+        'Follow the prompts to install the assistant and sign in. Select your project and model.',
         'Describe the task and follow execution and file changes.',
       ],
       note:
-        'You need a usable Codex account or compatible Provider. Model availability, ' +
+        'You need an account for the assistant or a compatible provider. Model availability, ' +
         'quotas, and charges depend on that service.',
       faqs: [
         {
@@ -132,13 +132,12 @@ export const workspaceFeatures: Feature[] = [
     number: '02',
     category: 'connect',
     image: 'remote-workspace',
-    imageKind: 'diagram',
     imageAlt: {
-      zh: '电脑运行项目，浏览器和手机连接工作区的示意图',
-      en: 'Diagram of a computer workspace connected to a browser and phone',
+      zh: '网页版 Agent Hub 连接到 Office PC 后的项目对话与已编辑文件',
+      en: 'A project conversation and edited files in the web app connected to Office PC',
     },
-    source: 'docs/codex-gui.md',
-    related: ['codex-gui', 'conversations', 'providers'],
+    source: 'docs/mobile-chat.md',
+    related: ['codex-gui', 'task-review', 'conversations'],
     zh: {
       title: '跨设备工作区',
       headline: '电脑上的工作，\n换个屏幕继续。',
@@ -149,7 +148,7 @@ export const workspaceFeatures: Feature[] = [
           title: '项目留在电脑，入口随你切换',
           body: '远程连接把另一块屏幕变成工作入口。对话和任务属于所选电脑，切换设备不需要重新创建一套项目。',
           points: [
-            '在浏览器中连接电脑，继续使用 Codex 工作区。',
+            '在浏览器中连接电脑，继续使用 Agent Hub。',
             '移动端适配窄屏对话与任务查看。',
             '桌面端可以在本机和其他在线电脑之间切换。',
           ],
@@ -174,7 +173,7 @@ export const workspaceFeatures: Feature[] = [
         },
       ],
       steps: [
-        '在目标电脑安装 Remote AI，完成 Codex 设置并保持运行联网。',
+        '在目标电脑安装 Remote AI，配置好编程助手，保持应用运行和电脑在线。',
         '在网页或移动端登录与电脑相同的 Remote AI 云端账号。',
         '选择在线电脑，打开项目或已有对话。',
       ],
@@ -202,7 +201,7 @@ export const workspaceFeatures: Feature[] = [
             'A remote connection gives you another way into the workspace. Conversations and ' +
             'tasks belong to the selected computer.',
           points: [
-            'Continue Codex work from a connected browser.',
+            'Continue an Agent Hub conversation in a connected browser.',
             'Use mobile layouts for conversations and task progress.',
             'Switch between local and online remote computers on desktop.',
           ],
@@ -231,7 +230,7 @@ export const workspaceFeatures: Feature[] = [
         },
       ],
       steps: [
-        'Install Remote AI and prepare Codex on the host; leave it running and online.',
+        'Install Remote AI and set up an assistant on the host. Keep it running and online.',
         'Sign into the same Remote AI cloud account on the browser or mobile client.',
         'Choose the online computer and open a project or conversation.',
       ],
@@ -260,7 +259,7 @@ export const workspaceFeatures: Feature[] = [
     category: 'build',
     image: 'conversations',
     imageAlt: { zh: 'Remote AI 会话管理界面与会话列表', en: 'Remote AI conversation management and history' },
-    source: 'README.md',
+    source: 'docs/codex-gui.md',
     related: ['codex-gui', 'remote-workspace', 'token-usage'],
     zh: {
       title: '会话管理',
@@ -270,7 +269,7 @@ export const workspaceFeatures: Feature[] = [
       sections: [
         {
           title: '用项目组织讨论',
-          body: '在 Codex GUI 中按项目开展任务，让相关的对话围绕同一个工作目录组织，减少来回寻找上下文的时间。',
+          body: '在 Agent Hub 中按项目开展任务，让相关的对话围绕同一个工作目录组织，减少来回寻找上下文的时间。',
           points: ['从项目入口查看相关对话。', '在新任务和已有讨论之间切换。', '通过清晰的名称区分不同目标。'],
         },
         {
@@ -289,15 +288,15 @@ export const workspaceFeatures: Feature[] = [
         },
       ],
       steps: [
-        '进入 Codex GUI，选择项目或打开历史列表。',
+        '进入 Agent Hub，选择项目或打开历史列表。',
         '搜索目标对话，并按需要重命名或置顶。',
         '补充新的要求继续工作，完成后按需归档。',
       ],
-      note: '截图展示会话管理界面；Codex GUI 同时提供自己的项目对话列表。具体可用操作以所在页面和当前版本为准。',
+      note: '截图展示会话管理界面；Agent Hub 同时提供自己的项目对话列表。具体可用操作以所在页面和当前版本为准。',
       faqs: [
         {
           question: '归档之后还能找回来吗？',
-          answer: 'Codex GUI 支持查看和恢复归档对话，适合暂时收起已经结束的工作。',
+          answer: 'Agent Hub 支持查看和恢复归档对话，适合暂时收起已经结束的工作。',
         },
         {
           question: '远程连接会显示哪台电脑的对话？',
@@ -314,7 +313,7 @@ export const workspaceFeatures: Feature[] = [
         {
           title: 'Organize discussions around projects',
           body:
-            'Codex GUI groups work around a project directory, helping related conversations ' +
+            'Agent Hub groups work around a project directory, helping related conversations ' +
             'stay close to their context.',
           points: [
             'Find conversations through their project.',
@@ -346,17 +345,17 @@ export const workspaceFeatures: Feature[] = [
         },
       ],
       steps: [
-        'Open a project or the conversation list in Codex GUI.',
+        'Open a project or the conversation list in Agent Hub.',
         'Find the conversation, then rename or pin it as useful.',
         'Continue the work and archive it when finished.',
       ],
       note:
-        'The screenshot shows conversation management. Codex GUI also has a project ' +
+        'The screenshot shows conversation management. Agent Hub also has a project ' +
         'conversation list; available actions depend on the page and version.',
       faqs: [
         {
           question: 'Can I bring back archived conversations?',
-          answer: 'Yes. Codex GUI supports viewing and restoring archived conversations.',
+          answer: 'Yes. Agent Hub supports viewing and restoring archived conversations.',
         },
         {
           question: 'Which history does a remote client show?',

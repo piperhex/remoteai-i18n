@@ -16,7 +16,7 @@ const zh = {
     steps: '如何开始',
     faq: '你可能想了解',
     source: '查看项目文档',
-    screenshot: '产品界面 · 实际外观以当前版本为准',
+    screenshot: '产品界面 · 演示数据',
     diagram: '功能流程示意',
     back: '全部功能',
     audience: '适合谁使用',
@@ -27,26 +27,24 @@ const zh = {
     contents: '本页内容',
   },
   home: {
-    badge: '开源的 Codex 图形化工作台',
-    title: ['想法，代码，下一步。', '都在一个工作台。'],
-    description: '用自然语言推进项目，把对话、模型和工具连在一起。从电脑到浏览器和手机，随时接着做。',
+    badge: '开源 AI 编程工作台',
+    title: ['电脑上写代码', '手机上接着做'],
+    description: '在 Agent Hub 里用 Codex、Claude 或 Gemini 开发项目。离开电脑后，仍能用手机或浏览器查看进度、确认权限、审查代码。',
     platforms: 'Windows · macOS · Linux',
-    explore: '看看它如何工作',
-    pillars: ['自然语言编程', '跨设备继续任务', '账号与模型管理', 'Apache-2.0 开源'],
-    remoteLabel: 'PICK UP WHERE YOU LEFT OFF',
-    remoteTitle: '离开书桌，\n不用离开思路。',
-    remoteBody: '电脑运行项目，浏览器和手机连接工作区。换个屏幕查看进展，继续提出下一步要求。',
-    remoteNote: '远程使用需要目标电脑在线，并保持 Remote AI 运行。',
-    remoteLink: '了解跨设备工作区',
-    detailsTitle: '每一处细节，都为日常工作。',
-    detailsBody: '看清用量，选好模型，整理历史，换上喜欢的外观。把工作台调成适合自己的样子。',
-    faqTitle: '开始之前，先了解这些。',
-    finalTitle: '下一个想法，\n现在就开始。',
-    finalBody: '下载 Remote AI，把 Codex 带进你的日常工作。',
+    remoteLabel: '跨设备工作区',
+    remoteTitle: '同一个项目，\n换个屏幕继续',
+    remoteBody: '在手机或浏览器登录与电脑相同的云端账号，选择那台电脑，就能打开原对话。查看命令输出、补充要求，或在已编辑文件里逐行核对代码。',
+    remoteNote: '任务在所选电脑上执行。请保持电脑在线并运行 Remote AI。',
+    remoteLink: '了解连接方式',
+    detailsTitle: '看看工作台里的每一步',
+    detailsBody: '从选择编程助手到审查改动，再到查看账号额度和 Token 消耗。点击截图即可放大。',
+    faqTitle: '常见问题',
+    finalTitle: '从你的第一个项目开始',
+    finalBody: '安装桌面端，选择编程助手，打开项目文件夹。',
   },
   features: {
-    label: 'THE TOOLKIT',
-    title: '把工作的每一面，\n都照顾到。',
+    label: '功能一览',
+    title: '探索 Remote AI 的功能',
     description: '从编程到远程连接，从模型管理到界面个性化。选择一项功能，了解它如何融入你的工作。',
     categories: {
       all: '全部功能',
@@ -57,40 +55,42 @@ const zh = {
     },
   },
   download: {
-    label: 'MAKE IT YOURS',
-    title: '你的下一段工作，\n从这里开始。',
-    description: '选择适合电脑的安装包。首次打开后，按首页提示完成 Codex 设置，再开始你的第一个任务。',
+    label: '选择设备',
+    title: '下载 Remote AI',
+    description: '选择适合电脑的安装包。首次打开 Agent Hub 时，按提示安装并登录 Codex、Claude 或 Gemini。',
     latest: '前往最新版本',
     releases: '全部版本与更新记录',
     platform: '选择你的平台',
     available: '安装包与具体架构以发布页为准。',
     cards: [
-      { name: 'Windows', detail: '在熟悉的桌面上开始工作。', packages: 'x64 / ARM64 · 安装程序' },
-      { name: 'macOS', detail: '让 Codex 融入你的 Mac 工作流。', packages: 'Apple Silicon / Intel · 查看发布包' },
-      { name: 'Linux', detail: '把图形化工作台带到 Linux。', packages: 'x64 · .deb / AppImage（以版本为准）' },
+      { name: 'Windows', detail: '根据系统类型选择 x64 或 ARM64 安装包。', packages: 'x64 / ARM64 · .exe / .msi' },
+      { name: 'macOS', detail: 'M 系列芯片选 aarch64，Intel 芯片选 x64。', packages: 'Apple Silicon / Intel · .dmg' },
+      { name: 'Linux', detail: '在 Debian 或 Ubuntu 上可选 .deb，也可用 AppImage。', packages: 'x64 · .deb / AppImage' },
     ],
-    webTitle: '已经有一台在线电脑？',
-    webBody: '打开 RemoteAI Web，登录与 PC 端相同的云端账号，选择电脑即可继续。目标电脑需要先安装并运行 Remote AI。',
+    webTitle: '在手机或浏览器上继续',
+    webBody: '让电脑保持在线并运行 Remote AI。在手机或浏览器登录相同的云端账号，选择这台电脑，即可继续原来的对话。',
+    mobileLink: '查看移动端版本',
+    mobileNote: 'Android 可安装 APK。iOS 提供未签名的应用包，需要自行签名和配置设备，也可直接使用网页版。',
     helpTitle: '第一次使用？跟着指南走。',
     helpBody: '了解安装、账号与模型配置，以及如何从浏览器连接电脑。',
     note: 'Remote AI 是独立开源项目，与 OpenAI 无隶属关系。模型账号、API 使用和相关费用由对应服务方提供及收取。',
   },
   guide: {
-    label: 'A GOOD PLACE TO START',
-    title: '几步准备，\n开始和 AI 一起工作。',
+    label: '入门指南',
+    title: '如何使用 Remote AI',
     description: '从安装到第一个任务，再到跨设备连接。这里是 Remote AI 的入门路线。',
     sections: [
       {
         title: '01 / 安装 Remote AI',
-        body: '前往 GitHub Releases，选择适合操作系统和处理器架构的安装包。安装后打开应用，按首页提示完成 Codex 准备。',
+        body: '前往 GitHub Releases，选择适合操作系统和处理器架构的安装包。安装后打开 Agent Hub，按提示准备 Codex、Claude 或 Gemini。',
       },
       {
         title: '02 / 准备账号或 Provider',
-        body: '登录可用的 Codex 账号，或添加兼容的第三方 Provider。确认模型可用，并了解对应服务的额度和费用。',
+        body: '登录所选助手的账号，或配置兼容的模型服务商。确认模型可用，并了解对应服务的额度和费用。',
       },
       {
         title: '03 / 开始第一个任务',
-        body: '进入 Codex GUI，选择项目，描述希望完成的目标。可以附上图片或引用文件，再查看回复、命令结果和文件改动。',
+        body: '在 Agent Hub 里选择项目，描述希望完成的目标。可以附上图片或引用文件，再查看回复、命令结果和文件改动。',
       },
       {
         title: '04 / 从另一块屏幕继续',
@@ -100,18 +100,18 @@ const zh = {
     factsTitle: '认识 Remote AI',
     facts: [
       ['产品名称', 'Remote AI（原 Codex Switch）'],
-      ['产品定位', '面向 Codex 的开源图形化 AI 编程工作台'],
+      ['产品定位', '支持 Codex、Claude 和 Gemini 的开源 AI 编程工作台'],
       ['桌面平台', 'Windows、macOS、Linux，具体架构以发布包为准'],
       ['远程入口', '网页版与移动端，连接运行 Remote AI 的电脑'],
       ['开源协议', 'Apache-2.0'],
-      ['模型来源', '用户自己的 Codex 账号或兼容 Provider'],
+      ['模型来源', '所选助手的账号或兼容的模型服务商'],
     ],
     troubleshooting: '遇到问题时',
     troubleshootingBody:
       '先检查当前电脑、账号与模型是否可用。远程连接时，确认两端登录相同云端账号，目标电脑在线。仍有问题，可以查阅仓库文档或提交包含复现步骤的 Issue。',
   },
   footer: {
-    description: '让 AI 编程，融入你的工作。',
+    description: '在电脑上开发，在手机和浏览器里继续。',
     product: '产品',
     resources: '资源',
     community: '社区',
@@ -138,7 +138,7 @@ const en: typeof zh = {
     steps: 'Getting started',
     faq: 'A few useful answers',
     source: 'Read project documentation',
-    screenshot: 'Product interface · Appearance varies by version',
+    screenshot: 'Product interface · Demo data',
     diagram: 'Illustrated workflow',
     back: 'All features',
     audience: 'Who it is for',
@@ -149,37 +149,30 @@ const en: typeof zh = {
     contents: 'On this page',
   },
   home: {
-    badge: 'An open-source workspace for Codex',
-    title: ['Your ideas. Your code.', 'One connected workspace.'],
+    badge: 'Open-source AI coding workspace',
+    title: ['Code at your desk.', 'Continue anywhere.'],
     description:
-      'Build through conversation. Bring your projects, models, and tools together. ' +
-      'Pick up where you left off, from desktop to browser and phone.',
+      'Use Codex, Claude or Gemini in Agent Hub. Check progress, approve requests and review code ' +
+      'from your phone or browser while your computer runs the task.',
     platforms: 'Windows · macOS · Linux',
-    explore: 'See how it works',
-    pillars: [
-      'Build through conversation',
-      'Continue across devices',
-      'Manage accounts & models',
-      'Apache-2.0 open source',
-    ],
-    remoteLabel: 'PICK UP WHERE YOU LEFT OFF',
-    remoteTitle: 'Leave the desk.\nKeep the momentum.',
+    remoteLabel: 'Connected workspaces',
+    remoteTitle: 'One project, any screen',
     remoteBody:
-      'Your computer runs the project. Your browser and phone connect to its workspace. ' +
-      'Check progress and take the next step on another screen.',
-    remoteNote: 'Remote access requires the host to stay online with Remote AI running.',
-    remoteLink: 'Explore connected workspaces',
-    detailsTitle: 'The details that make it yours.',
+      'Sign in with the same cloud account on your phone or in a browser. Select your computer and ' +
+      'reopen the chat to check command output, refine the task or review changes line by line.',
+    remoteNote: 'Tasks run on the selected computer. Keep it online with Remote AI running.',
+    remoteLink: 'How to connect',
+    detailsTitle: 'Inside the workspace',
     detailsBody:
-      'Understand usage, choose models, organize history, and find a look you love. ' +
-      'Shape the workspace around your day.',
-    faqTitle: 'A little clarity before you start.',
-    finalTitle: 'Your next idea.\nStart here.',
-    finalBody: 'Download Remote AI and bring Codex into your everyday work.',
+      'Choose an assistant, review a diff or check account quotas and token usage. Select a ' +
+      'screenshot to enlarge it.',
+    faqTitle: 'Frequently asked questions',
+    finalTitle: 'Start with your project',
+    finalBody: 'Install the desktop app, choose an assistant and open a project folder.',
   },
   features: {
-    label: 'THE TOOLKIT',
-    title: 'Every side of\nyour workflow.',
+    label: 'Feature catalog',
+    title: 'Explore Remote AI features',
     description:
       'From coding to remote access, model management to a personal look. Explore how ' +
       'each feature fits into your work.',
@@ -192,32 +185,36 @@ const en: typeof zh = {
     },
   },
   download: {
-    label: 'MAKE IT YOURS',
-    title: 'Your next chapter\nstarts here.',
+    label: 'Choose your device',
+    title: 'Download Remote AI',
     description:
-      'Choose the package for your computer. On first launch, follow the home screen to ' +
-      'prepare Codex and start your first task.',
+      'Choose a desktop package. In Agent Hub, follow the prompts to install and sign in to ' +
+      'Codex, Claude or Gemini.',
     latest: 'View latest release',
     releases: 'All releases & changelog',
     platform: 'Choose your platform',
     available: 'Check the release page for available packages and architectures.',
     cards: [
-      { name: 'Windows', detail: 'Start from the desktop you know.', packages: 'x64 / ARM64 · Installer' },
+      { name: 'Windows', detail: 'Pick x64 or ARM64 to match your system.', packages: 'x64 / ARM64 · .exe / .msi' },
       {
         name: 'macOS',
-        detail: 'Bring Codex into your Mac workflow.',
-        packages: 'Apple Silicon / Intel · See release assets',
+        detail: 'Choose aarch64 for Apple silicon or x64 for an Intel Mac.',
+        packages: 'Apple Silicon / Intel · .dmg',
       },
       {
         name: 'Linux',
-        detail: 'A graphical workspace for Linux.',
-        packages: 'x64 · .deb / AppImage, depending on release',
+        detail: 'Use the .deb package on Debian or Ubuntu, or choose AppImage.',
+        packages: 'x64 · .deb / AppImage',
       },
     ],
-    webTitle: 'Already have a computer online?',
+    webTitle: 'Continue on a phone or in a browser',
     webBody:
-      'Open RemoteAI Web, sign into the same cloud account as the PC, and select your ' +
-      'computer. The host must have Remote AI installed and running.',
+      'Keep your computer online with Remote AI running. Sign in with the same cloud account on your phone ' +
+      'or in your browser, then select the computer to resume your chat.',
+    mobileLink: 'View mobile releases',
+    mobileNote:
+      'Install the APK on Android. The iOS build requires signing and device provisioning. ' +
+      'You can also use the web app on either platform.',
     helpTitle: 'First time here? Follow the guide.',
     helpBody: 'Learn how to install, prepare accounts and models, and connect from a browser.',
     note:
@@ -225,8 +222,8 @@ const en: typeof zh = {
       'access, API usage, and related charges come from the selected service.',
   },
   guide: {
-    label: 'A GOOD PLACE TO START',
-    title: 'A few steps.\nThen build with AI.',
+    label: 'Quick start',
+    title: 'Get started with Remote AI',
     description:
       'From installation to your first task and a connected second screen. Start your ' + 'Remote AI workflow here.',
     sections: [
@@ -234,18 +231,18 @@ const en: typeof zh = {
         title: '01 / Install Remote AI',
         body:
           'Visit GitHub Releases and choose a package for your operating system and ' +
-          'processor. Open the app and follow its home screen to prepare Codex.',
+          'processor. Open Agent Hub to set up Codex, Claude or Gemini.',
       },
       {
         title: '02 / Prepare an account or Provider',
         body:
-          'Sign into an available Codex account or add a compatible third-party Provider. ' +
+          'Sign in to the selected assistant or add a compatible provider. ' +
           'Check model availability, quotas, and service charges.',
       },
       {
         title: '03 / Start your first task',
         body:
-          'Open Codex GUI, select a project, and describe your goal. Attach images or ' +
+          'In Agent Hub, select a project, and describe your goal. Attach images or ' +
           'reference files, then follow replies, command results, and file changes.',
       },
       {
@@ -258,11 +255,11 @@ const en: typeof zh = {
     factsTitle: 'Meet Remote AI',
     facts: [
       ['Product', 'Remote AI, formerly Codex Switch'],
-      ['Purpose', 'An open-source graphical AI coding workspace for Codex'],
+      ['Purpose', 'An open-source AI coding workspace for Codex, Claude and Gemini'],
       ['Desktop platforms', 'Windows, macOS, Linux; architectures depend on release assets'],
       ['Remote access', 'Browser and mobile clients connected to a computer running Remote AI'],
       ['License', 'Apache-2.0'],
-      ['Model access', 'Your own Codex account or compatible Provider'],
+      ['Model access', 'An account for your assistant or a compatible provider'],
     ],
     troubleshooting: 'If something needs a closer look',
     troubleshootingBody:
@@ -271,7 +268,7 @@ const en: typeof zh = {
       'docs or open an Issue with reproduction steps if needed.',
   },
   footer: {
-    description: 'Make AI coding part of your flow.',
+    description: 'Code on your computer and pick up on your phone or in a browser.',
     product: 'Product',
     resources: 'Resources',
     community: 'Community',
@@ -297,52 +294,74 @@ export const homeFaqs = {
     {
       question: 'Remote AI 是什么？',
       answer:
-        'Remote AI（原 Codex Switch）是一款面向 Codex 的开源图形化 AI 编程工作台，整合项目对话、账号与模型管理、用量分析和跨设备连接。',
+        'Remote AI（原 Codex Switch）是支持 Codex、Claude 和 Gemini 的开源 AI 编程工作台。你可以在 Agent Hub 管理项目对话、检查命令和代码改动，' +
+        '也能从手机或浏览器继续电脑上的任务。',
+    },
+    {
+      question: '手机和网页版能独立运行项目吗？',
+      answer:
+        '任务在运行 Remote AI 的电脑上执行。让电脑保持在线，在手机或网页上登录相同的云端账号，再选择这台电脑。电脑休眠或退出应用后，远程连接会断开。',
+    },
+    {
+      question: '可以用哪些编程助手？',
+      answer:
+        'Agent Hub 支持 Codex、Claude 和 Gemini。打开助手菜单，选择要使用的工具，按提示安装并登录。可用模型取决于账号和服务商设置。',
     },
     {
       question: '使用 Remote AI 需要付费吗？',
       answer:
-        'Remote AI 以 Apache-2.0 协议开源。使用 Codex 或第三方模型仍需相应账号或 API 服务，模型额度和费用由对应服务方决定。',
-    },
-    {
-      question: '可以只打开网页就开始吗？',
-      answer:
-        '远程网页版需要连接一台已安装并运行 Remote AI 的电脑。先在电脑上准备 Codex，再用相同云端账号登录网页并选择电脑。',
+        'Remote AI 以 Apache-2.0 协议开源，可免费下载。模型调用需要你自己的账号或兼容的 API 服务，额度和费用由对应服务商决定。',
     },
     {
       question: '支持哪些操作系统？',
       answer:
-        '桌面端提供 Windows、macOS 和 Linux 发布包，具体架构以 Releases 为准。电脑助手等系统功能有各自的平台要求。',
+        '桌面端支持 Windows、macOS 和 Linux。安装包和处理器架构请以发布页为准。远程使用可通过手机或浏览器连接到桌面端。',
+    },
+    {
+      question: '项目和凭据存在哪里？',
+      answer:
+        '项目文件保存在执行任务的电脑上，模型请求会发送给所选服务商。开启云同步后，完整凭据会发送至配置的服务器。请仅连接可信服务器，并妥善保管包含凭据的 .cs 备份。',
     },
   ],
   en: [
     {
       question: 'What is Remote AI?',
       answer:
-        'Remote AI, formerly Codex Switch, is an open-source graphical AI coding ' +
-        'workspace for Codex. It combines project conversations, account and model ' +
-        'management, usage analytics, and remote access.',
+        'Remote AI, formerly Codex Switch, is an open-source AI coding workspace for Codex, Claude and Gemini. ' +
+        'Use Agent Hub to manage project chats, check commands and review code. Continue a task from your ' +
+        'phone or browser.',
     },
     {
-      question: 'Do I need to pay for Remote AI?',
+      question: 'Can the phone or web app run a project on its own?',
       answer:
-        'Remote AI is open source under Apache-2.0. Codex and third-party models still ' +
-        'require the appropriate account or API service; those providers determine quotas ' +
-        'and charges.',
+        'Tasks run on a computer running Remote AI. Keep it online, sign in with the same cloud account on ' +
+        'your phone or in a browser and select that computer. Sleep or quitting the app disconnects the ' +
+        'session.',
     },
     {
-      question: 'Can I start with just the website?',
+      question: 'Which coding assistants can I use?',
       answer:
-        'The remote web app connects to a computer with Remote AI installed and running. ' +
-        'Prepare Codex there, then sign into the same cloud account on the web and select ' +
-        'that computer.',
+        'Agent Hub supports Codex, Claude and Gemini. Pick a tool from the assistant menu, then follow the ' +
+        'prompts to install it and sign in. Available models depend on your account and provider settings.',
+    },
+    {
+      question: 'Does Remote AI cost money?',
+      answer:
+        'Remote AI is free to download and open source under Apache-2.0. Bring your own account or compatible ' +
+        'API service for model access. Your provider sets the quotas and fees.',
     },
     {
       question: 'Which operating systems are supported?',
       answer:
-        'Desktop releases are available for Windows, macOS, and Linux; check Releases for ' +
-        'architectures. System features such as Computer Use have their own platform ' +
-        'requirements.',
+        'The desktop app supports Windows, macOS and Linux. See the releases for packages and processor ' +
+        'architectures. Connect remotely from a phone or browser.',
+    },
+    {
+      question: 'Where are projects and credentials stored?',
+      answer:
+        'Your files stay on the computer running the task. Model requests go to your chosen provider. Cloud ' +
+        'sync sends full credentials to the configured server. Only use trusted servers and protect your .cs ' +
+        'backups, which contain credentials.',
     },
   ],
   ru: ruHomeFaqs,

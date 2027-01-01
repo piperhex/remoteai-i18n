@@ -38,11 +38,11 @@ export const managementFeatures: Feature[] = [
         },
         {
           title: '管理配置，也保留控制权',
-          body: '可以通过备份包导出和恢复本地账号与服务商配置。GUI 对话使用独立记忆的账号选择，方便分别安排使用场景。',
+          body: '可以通过备份包导出和恢复本地账号与服务商配置。Agent Hub 会单独记住你为 Codex 选择的账号。',
           points: [
             '支持常见账号 JSON 格式导入。',
             '通过 .cs 备份包迁移或恢复配置。',
-            '留意 GUI 账号和其他应用所用账号的区别。',
+            '核对 Agent Hub 和其他应用各自选用的账号。',
           ],
         },
       ],
@@ -54,8 +54,8 @@ export const managementFeatures: Feature[] = [
       note: '自动切号需要主动启用并配置。账号卡片展示服务提供方返回的信息，不能保证额度或服务持续可用。',
       faqs: [
         {
-          question: '自动切号会改变正在使用的 GUI 账号吗？',
-          answer: 'Codex GUI 独立记忆所选账号；共享自动回退和并发路由不会自动替换 GUI 当前选择。',
+          question: '自动切号会改变 Agent Hub 里的 Codex 账号吗？',
+          answer: '不会。Agent Hub 单独保存所选的 Codex 账号。共享的自动回退和并发路由不会替换这一选择。',
         },
         {
           question: '能导入已有账号配置吗？',
@@ -95,11 +95,11 @@ export const managementFeatures: Feature[] = [
           title: 'Keep control of your configuration',
           body:
             'Export and restore local account and Provider settings with a backup package. ' +
-            'Codex GUI remembers its own account selection.',
+            'Agent Hub remembers your choice of Codex account separately.',
           points: [
             'Import supported account JSON formats.',
             'Move or restore configuration with a .cs backup.',
-            'Distinguish the GUI account from the account selected for other applications.',
+            'Check which account Agent Hub and your other apps use.',
           ],
         },
       ],
@@ -113,9 +113,9 @@ export const managementFeatures: Feature[] = [
         'availability depend on the account provider.',
       faqs: [
         {
-          question: 'Does automatic switching change my GUI account?',
+          question: 'Does automatic switching affect my Codex account in Agent Hub?',
           answer:
-            'Codex GUI remembers its selection independently. Shared fallback and concurrent ' +
+            'No. Agent Hub saves your choice separately. Shared fallback and concurrent ' +
             'routing do not replace that selection.',
         },
         {
@@ -159,7 +159,7 @@ export const managementFeatures: Feature[] = [
           points: [
             '通过本机代理连接已配置的模型服务。',
             '在官方账号与第三方 Provider 之间切换。',
-            'GUI 可以独立选择可用账号或 Provider。',
+            '在 Agent Hub 中单独为 Codex 选择账号或 Provider。',
           ],
         },
         {
@@ -171,7 +171,7 @@ export const managementFeatures: Feature[] = [
       steps: [
         '在 Provider 页面添加服务地址和你持有的凭据。',
         '配置可用模型，确认服务接口兼容。',
-        '在 GUI 中选择该服务，或启用本地代理供相应应用使用。',
+        '在 Agent Hub 中选择该服务，或启用本地代理供相应应用使用。',
       ],
       note: 'Remote AI 不提供模型额度。第三方服务的价格、数据处理方式和可用能力由该服务方决定。',
       faqs: [
@@ -180,8 +180,8 @@ export const managementFeatures: Feature[] = [
           answer: '需要服务接口与所选模式兼容。模型工具能力、图片支持和返回格式可能不同，请以实际服务为准。',
         },
         {
-          question: 'GUI 使用 Provider 必须先打开外部代理吗？',
-          answer: 'GUI 连接会自动准备自己的访问入口，不要求先启用供其他应用使用的外部代理。',
+          question: '在 Agent Hub 使用 Provider 需要先启用外部代理吗？',
+          answer: '不需要。Agent Hub 会自动建立连接。其他应用使用的代理可以保持关闭。',
         },
       ],
     },
@@ -211,7 +211,7 @@ export const managementFeatures: Feature[] = [
           points: [
             'Connect configured services through a local proxy.',
             'Switch between official accounts and third-party Providers.',
-            'Select a GUI account or Provider independently.',
+            'Choose an account or provider separately for Codex in Agent Hub.',
           ],
         },
         {
@@ -229,7 +229,7 @@ export const managementFeatures: Feature[] = [
       steps: [
         'Add the service address and your credentials on the Provider page.',
         'Configure models and confirm API compatibility.',
-        'Select the service in GUI or enable the local proxy for another application.',
+        'Select the service in Agent Hub or enable the local proxy for another application.',
       ],
       note:
         'Remote AI does not supply model credits. Pricing, data handling, availability, ' +
@@ -242,10 +242,9 @@ export const managementFeatures: Feature[] = [
             'response formats vary between services.',
         },
         {
-          question: 'Must I enable the external proxy for GUI?',
+          question: 'Does Agent Hub require the external proxy?',
           answer:
-            'No. GUI prepares its own connection and does not require enabling the proxy used ' +
-            'by other applications.',
+            'No. Agent Hub sets up its own connection. You can leave the proxy for other apps off.',
         },
       ],
     },
@@ -284,7 +283,7 @@ export const managementFeatures: Feature[] = [
         },
       ],
       steps: [
-        '通过 Remote AI 的 GUI 或代理开展任务。',
+        '在 Agent Hub 中处理任务，或通过本地代理使用模型。',
         '打开 Token 分析，查看趋势和分类排行。',
         '需要排查时，结合代理会话查看具体请求。',
       ],
@@ -339,7 +338,7 @@ export const managementFeatures: Feature[] = [
         },
       ],
       steps: [
-        'Run tasks through Remote AI GUI or its proxy.',
+        'Run tasks in Agent Hub or through the local proxy.',
         'Open Token analytics to review trends and breakdowns.',
         'Use proxy sessions to investigate individual requests.',
       ],

@@ -122,12 +122,12 @@ export const toolFeatures: Feature[] = [
     zh: {
       title: 'Computer Use 电脑助手',
       headline: '从理解需求，\n到操作你的应用。',
-      summary: '让 Codex GUI 使用电脑助手查看应用、操作控件，并通过截图和界面信息确认结果。',
+      summary: '在 Agent Hub 里让 Codex 查看和操作桌面应用，通过截图和界面信息核对结果。',
       audience: '适合需要让 AI 协助完成桌面操作，并希望保留清晰任务目标与权限边界的用户。',
       sections: [
         {
           title: '把目标说清楚，让助手执行',
-          body: '在支持的电脑上打开 Codex GUI，用自然语言描述任务，例如打开计算器并确认计算结果。',
+          body: '在本机 Agent Hub 里打开 Codex 对话，用自然语言描述任务，例如打开计算器并确认计算结果。',
           points: ['发现可用应用并读取界面信息。', '操作支持的窗口和控件。', '在对话中查看返回的截图和工具结果。'],
         },
         {
@@ -137,7 +137,7 @@ export const toolFeatures: Feature[] = [
         },
         {
           title: '按自己的环境启用',
-          body: 'Windows 和受支持的 macOS 上，GUI 首次连接会准备电脑助手。其他 Codex Home 可以从插件页安装，也可停用、修复或卸载。',
+          body: '首次在本机打开 Codex 对话时，Agent Hub 会安装电脑助手。远程连接不会触发安装。你可以在插件页管理和修复插件。',
           points: [
             '支持 Windows x64 / ARM64。',
             '支持 macOS 13 及以上的 Intel 与 Apple Silicon。',
@@ -146,7 +146,7 @@ export const toolFeatures: Feature[] = [
         },
       ],
       steps: [
-        '在受支持的 Windows 或 Mac 上打开 Codex GUI。',
+        '在受支持的 Windows 或 Mac 电脑上，从 Agent Hub 打开 Codex 对话。',
         '等待助手准备完成，并按系统提示授予必要权限。',
         '描述一个清晰的操作目标，查看执行结果。',
       ],
@@ -166,14 +166,14 @@ export const toolFeatures: Feature[] = [
       title: 'Computer Use',
       headline: 'From a request.\nTo an action on screen.',
       summary:
-        'Let Codex GUI inspect applications, operate controls, and check results through ' +
+        'Ask Codex in Agent Hub to inspect apps, operate controls and check results using ' +
         'screenshots and interface information.',
       audience: 'For people delegating desktop tasks with clear goals and explicit system permissions.',
       sections: [
         {
           title: 'Describe the outcome you need',
           body:
-            'On a supported computer, ask Codex GUI to perform a concrete task, such as ' +
+            'In Agent Hub, give Codex a specific desktop task, such as ' +
             'opening the calculator and checking a result.',
           points: [
             'Discover applications and read interface information.',
@@ -195,8 +195,8 @@ export const toolFeatures: Feature[] = [
         {
           title: 'Enable it for your environment',
           body:
-            'Supported Windows and macOS installations prepare the assistant on the first GUI ' +
-            'connection. Manage other Codex Homes from the plugin page.',
+            'Agent Hub installs the assistant when you first open a local Codex chat. A remote ' +
+            'connection does not trigger setup. Manage or repair the assistant on the plugins page.',
           points: [
             'Windows x64 and ARM64 support.',
             'macOS 13+ on Intel and Apple Silicon.',
@@ -205,7 +205,7 @@ export const toolFeatures: Feature[] = [
         },
       ],
       steps: [
-        'Open Codex GUI on a supported Windows or Mac computer.',
+        'Open a Codex chat in Agent Hub on a supported Windows PC or Mac.',
         'Wait for setup and grant the required system permissions.',
         'Describe a concrete task and review its outcome.',
       ],
