@@ -135,7 +135,7 @@
   "table.personal": "个人账户",
   "table.fiveHours": "主用量窗口",
   "table.oneWeek": "次用量窗口",
-  "table.credits": "额度",
+  "table.credits": "额度点数",
   "table.refreshCredits": "刷新额度",
   "table.creditsUnlimited": "不限额",
   "table.creditsUnknown": "暂未获取到额度，请刷新后重试。",
